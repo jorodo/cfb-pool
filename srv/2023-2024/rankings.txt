@@ -1,25 +1,31 @@
-| *Last updated:  2024-01-09 08:30:37*
+| *Final standings*
 | *Last bowl scored:  Sugar (Texas vs. Washington)*
 
-| 1. **Barkside Ballers (Wylie & Flapjack) 46.75**
-| 2. **SEC Shipley 41.25**
-| 3. **The New Guy 40.25**
-| 4. Sascha Picks Dogs 38.75
-| 5. bugabugaroo 38.0
-| 6. Dbo 36.75
-| 6. GlamKam 36.75
-| 8. #MamaBear 36.0
-| 9. COOKIES 34.5
-| 9. Kylo Bad Dog 34.5
-| 11. em&em 32.5
-| 12. Manda Panda 31.5
-| 13. Badgers Rock! 31.25
-| 14. Bear-in-Law 30.25
-| 14. Sir Fluffy McFlufferson 30.25
-| 16. LadyLonghorn 29.75
-| 16. MamaDAWG 29.75
-| 18. Rando Cal Rece Ian 29.5
-| 19. WD50 29.25
-| 20. Aggie Austin 28.75
-| 21. Big 12 Bibby 27.75
-| 22. **Dazed & Confoosballed 22.0**
+.. csv-table::
+   :header: "#", "Entry", "Pts", "Max"
+   :class: rankings
+
+   "1", "`Barkside Ballers (Wylie & Flapjack) <entrants/barkside-ballers-wylie-flapjack.html>`__", "46.75", "46.75"
+   "2", "`SEC Shipley <entrants/sec-shipley.html>`__", "41.25", "41.25"
+   "3", "`The New Guy <entrants/the-new-guy.html>`__", "40.25", "40.25"
+   "4", "`Sascha Picks Dogs <entrants/sascha-picks-dogs.html>`__", "38.75", "38.75"
+   "5", "`bugabugaroo <entrants/bugabugaroo.html>`__", "38", "38"
+   "6", "`Dbo <entrants/dbo.html>`__", "36.75", "36.75"
+   "6", "`GlamKam <entrants/glamkam.html>`__", "36.75", "36.75"
+   "8", "`#MamaBear <entrants/mamabear.html>`__", "36", "36"
+   "9", "`COOKIES <entrants/cookies.html>`__", "34.5", "34.5"
+   "9", "`Kylo Bad Dog <entrants/kylo-bad-dog.html>`__", "34.5", "34.5"
+   "11", "`em&em <entrants/em-em.html>`__", "32.5", "32.5"
+   "12", "`Manda Panda <entrants/manda-panda.html>`__", "31.5", "31.5"
+   "13", "`Badgers Rock! <entrants/badgers-rock.html>`__", "31.25", "31.25"
+   "14", "`Bear-in-Law <entrants/bear-in-law.html>`__", "30.25", "30.25"
+   "14", "`Sir Fluffy McFlufferson <entrants/sir-fluffy-mcflufferson.html>`__", "30.25", "30.25"
+   "16", "`LadyLonghorn <entrants/ladylonghorn.html>`__", "29.75", "29.75"
+   "16", "`MamaDAWG <entrants/mamadawg.html>`__", "29.75", "29.75"
+   "18", "`Rando Cal Rece Ian <entrants/rando-cal-rece-ian.html>`__", "29.5", "29.5"
+   "19", "`WD50 <entrants/wd50.html>`__", "29.25", "29.25"
+   "20", "`Aggie Austin <entrants/aggie-austin.html>`__", "28.75", "28.75"
+   "21", "`Big 12 Bibby <entrants/big-12-bibby.html>`__", "27.75", "27.75"
+   "22", "`Dazed & Confoosballed <entrants/dazed-confoosballed.html>`__", "22", "22"
+
+*Max* is the most points an entry can still finish with.

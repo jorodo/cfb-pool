@@ -1,0 +1,19 @@
+**Gigi**
+
+| Rank 2 of 10 · 6 pts · max 6
+| `All rankings <../rankings.html>`__
+
+.. csv-table::
+   :header: "#", "Game", "Pick", "Pts"
+   :class: entrant
+
+   "1", "National Championship (Georgia −12.5 vs. TCU)", "Georgia", "✓ 2"
+   "B1", "Who will score the first touchdown?", "Georgia", "✓ 1"
+   "B2", "Will Brock Bowers score at least one touchdown?", "Yes", "✓ 1"
+   "B3", "Will Max Duggan score at least one rushing touchdown?", "Yes", "✓ 1"
+   "B4", "Which quarterback will have more total offense?", "Stetson Bennett", "✓ 1"
+   "B5", "Will at least 63 points be scored in the final?", "No", "✗"
+   "T1", "How many points will Georgia score?", "28", "✗"
+   "T2", "How many points will TCU score?", "21", "✗"
+
+★ sure thing (+1 if it wins) · ✓ points won · ✗ missed · *out*: team already eliminated

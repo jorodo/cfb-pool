@@ -1,16 +1,29 @@
 **2025-2026 Bowl Pool**
 
-| *Last updated:  2026-01-04 12:18:52*
-| *Last bowl scored:  HOLIDAY BOWL (Arizona vs. SMU)*
+| *Final standings*
 
-
-- `Rankings <rankings.html>`_ (`csv <rankings.csv>`__)
+- `Rankings <rankings.html>`_ (`csv <rankings.csv>`__) — tap a name to see that entry's picks
 - `Results <results.html>`_ (`csv <results.csv>`__)
 - `Picks <picks.html>`_ (`csv <picks.csv>`__)
 
-Analysis
+Points trajectories
+~~~~~~~~~~~~~~~~~~~
 
-- `Score distribution <scoresHistogram.png>`_
-- `Points trajectories <pointsTrajectories.png>`_
-- `Rankings trajectories <rankingsTrajectories.png>`_
+.. image:: pointsTrajectories.png
+   :alt: Points trajectories
+   :target: pointsTrajectories.png
+
+Rankings trajectories
+~~~~~~~~~~~~~~~~~~~~~
+
+.. image:: rankingsTrajectories.png
+   :alt: Rankings trajectories
+   :target: rankingsTrajectories.png
+
+Score distribution
+~~~~~~~~~~~~~~~~~~
+
+.. image:: scoresHistogram.png
+   :alt: Score distribution
+   :target: scoresHistogram.png
 

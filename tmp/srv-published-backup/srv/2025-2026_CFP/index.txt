@@ -1,0 +1,16 @@
+**2025-2026_CFP Bowl Pool**
+
+| *Last updated:  2026-01-26 15:30:20*
+| *Last bowl scored:  CFP Semifinal (Peach) (Oregon vs. Indiana)*
+
+
+- `Rankings <rankings.html>`_ (`csv <rankings.csv>`__)
+- `Results <results.html>`_ (`csv <results.csv>`__)
+- `Picks <picks.html>`_ (`csv <picks.csv>`__)
+
+Analysis
+
+- `Score distribution <scoresHistogram.png>`_
+- `Points trajectories <pointsTrajectories.png>`_
+- `Rankings trajectories <rankingsTrajectories.png>`_
+

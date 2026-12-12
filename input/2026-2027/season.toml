@@ -1,0 +1,52 @@
+# 2026-2027 bowl pool settings.
+#
+# util/fetch_espn.py uses [espn] and [points] to write bowlResults.csv.
+# util/make_form.py uses everything here to write the Google Form script.
+# util/parse_form.py uses [bonus] to write bonusResults.csv.
+
+name = "2026-2027"
+title = "2026-27 Bowl Pool"
+entry_fee = 10                 # dollars per entry
+payouts = [0.50, 0.30, 0.20]   # share of the pot for 1st, 2nd, 3rd; ties split the combined places
+picks_due = "Tuesday, Dec 15, 12:00 pm ET"   # shown on the form; first game kicks off Dec 15, 5:30 pm ET
+picks_due_iso = "2026-12-15T12:00:00-05:00"  # parse_form.py flags entries submitted after this
+payment = "Send $10 per entry to John before the first game."   # shown on the form; edit me
+sure_things = 3                # exactly this many, non-CFP bowls only; +1 each if the pick wins
+
+[espn]
+year = 2026                    # ESPN "season" year (the fall the season starts)
+
+[points]
+default = 1
+new_years = 2                  # non-CFP bowls kicking off in the window below (Eastern time)
+new_years_window = ["2026-12-31", "2027-01-02"]
+cfp_first_round = 2
+cfp_quarterfinal = 3
+cfp_semifinal = 4
+cfp_championship = 5
+
+# Bonus questions are multiple choice, so the answers parse exactly.
+# `after_game` is the game number (row ID in bowlResults.csv) after which the
+# answer is known; the trajectory plots add the points at that game.
+# Edit freely before running `make form`.
+
+[[bonus]]
+id = "B1"
+question = "How many of the 36 non-playoff bowls will the underdog win?"
+points = 1
+after_game = "last-bowl"
+choices = ["12 or fewer", "13-15", "16-18", "19-21", "22 or more"]
+
+[[bonus]]
+id = "B2"
+question = "How many of the 4 CFP first-round games will the road team win?"
+points = 1
+after_game = "last-cfp-first-round"
+choices = ["0", "1", "2", "3", "4"]
+
+[[bonus]]
+id = "B3"
+question = "Will the national championship be decided by 7 points or fewer?"
+points = 1
+after_game = "championship"
+choices = ["Yes", "No"]

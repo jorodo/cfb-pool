@@ -1,30 +1,36 @@
-| *Last updated:  2026-01-04 12:18:52*
-| *Last bowl scored:  HOLIDAY BOWL (Arizona vs. SMU)*
+| *Final standings*
+| *Last bowl scored:  NATIONAL CHAMPIONSHIP (Indiana vs. Miami)*
 
-| 1. **Sherrone Moore's Bad Day 40.5**
-| 2. **Battered Austin Syndrome 39.25**
-| 3. Barkside Ballers 34.0
-| 4. **Vibe-free since '73 33.75**
-| 5. BlueOrRed 33.0
-| 6. Arandas legacy Year 32.75
-| 6. Eclipse 32.75
-| 8. Wisconsin shoud've been here 32.5
-| 9. Dazed and Confoosballed 32.0
-| 10. Upside 31.25
-| 11. Just Call Me Dr. 30.5
-| 11. Not So New Guy 30.5
-| 13. #MamaBear 30.0
-| 14. Down 29.5
-| 15. bugaroo 28.75
-| 15. Sierra LeCat Dowdle 28.75
-| 15. NoNND-Bo 1 28.75
-| 15. Bearly Watching 28.75
-| 19. Mama Dawg 28.25
-| 19. NoNND-Bo 2 28.25
-| 19. First Round SIL 28.25
-| 22. Sascha Picks Dogs 27.25
-| 23. We Pay Players 27.0
-| 23. Game of Throws 27.0
-| 25. Momma Longhorn 25.5
-| 26. Call Me An Optimist 25.25
-| 27. **The New Mendoza Line 20.25**
+.. csv-table::
+   :header: "#", "Entry", "Pts", "Max"
+   :class: rankings
+
+   "**1**", "`Vibe-free since '73 <entrants/vibe-free-since-73.html>`__", "**42.75**", "42.75"
+   "2", "`Arandas legacy Year <entrants/arandas-legacy-year.html>`__", "41.75", "41.75"
+   "**3**", "`Sherrone Moore's Bad Day <entrants/sherrone-moore-s-bad-day.html>`__", "**40.5**", "40.5"
+   "**4**", "`Battered Austin Syndrome <entrants/battered-austin-syndrome.html>`__", "**39.25**", "39.25"
+   "5", "`#MamaBear <entrants/mamabear.html>`__", "39", "39"
+   "**6**", "`Down <entrants/down.html>`__", "**38.5**", "38.5"
+   "7", "`Eclipse <entrants/eclipse.html>`__", "36.75", "36.75"
+   "8", "`Upside <entrants/upside.html>`__", "35.25", "35.25"
+   "9", "`Not So New Guy <entrants/not-so-new-guy.html>`__", "34.5", "34.5"
+   "10", "`Barkside Ballers <entrants/barkside-ballers.html>`__", "34", "34"
+   "11", "`BlueOrRed <entrants/blueorred.html>`__", "33", "33"
+   "12", "`Wisconsin shoud've been here <entrants/wisconsin-shoud-ve-been-here.html>`__", "32.5", "32.5"
+   "13", "`First Round SIL <entrants/first-round-sil.html>`__", "32.25", "32.25"
+   "14", "`Dazed and Confoosballed <entrants/dazed-and-confoosballed.html>`__", "32", "32"
+   "15", "`Just Call Me Dr. <entrants/just-call-me-dr.html>`__", "30.5", "30.5"
+   "16", "`bugaroo <entrants/bugaroo.html>`__", "28.75", "28.75"
+   "16", "`Sierra LeCat Dowdle <entrants/sierra-lecat-dowdle.html>`__", "28.75", "28.75"
+   "16", "`NoNND-Bo 1 <entrants/nonnd-bo-1.html>`__", "28.75", "28.75"
+   "16", "`Bearly Watching <entrants/bearly-watching.html>`__", "28.75", "28.75"
+   "20", "`Mama Dawg <entrants/mama-dawg.html>`__", "28.25", "28.25"
+   "20", "`NoNND-Bo 2 <entrants/nonnd-bo-2.html>`__", "28.25", "28.25"
+   "22", "`Sascha Picks Dogs <entrants/sascha-picks-dogs.html>`__", "27.25", "27.25"
+   "23", "`We Pay Players <entrants/we-pay-players.html>`__", "27", "27"
+   "23", "`Game of Throws <entrants/game-of-throws.html>`__", "27", "27"
+   "25", "`Momma Longhorn <entrants/momma-longhorn.html>`__", "25.5", "25.5"
+   "26", "`Call Me An Optimist <entrants/call-me-an-optimist.html>`__", "25.25", "25.25"
+   "**27**", "`The New Mendoza Line <entrants/the-new-mendoza-line.html>`__", "**20.25**", "20.25"
+
+*Max* is the most points an entry can still finish with.

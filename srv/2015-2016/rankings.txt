@@ -1,73 +1,79 @@
-| *Last updated:  2016-01-12 07:28:21*
+| *Final standings*
 | *Last bowl scored:  CACTUS BOWL (West Virginia vs. Arizona State)*
 
-| 1. **Eclipse 38.5**
-| 2. **Rocket Surgeon 38.25**
-| 3. FIELDS OF WHEAT 36.5
-| 4. GUAC BOYZ 36.25
-| 5. Spiker 36.0
-| 6. Corgidawg 35.75
-| 6. Jake & the Neverland Pirates 35.75
-| 6. Santa Cruz Bill 35.75
-| 6. Texsons 35.75
-| 10. **JessePinkman 35.25**
-| 11. Beaver Believer 35.0
-| 11. Cowboy 35.0
-| 13. Team Aaron 34.75
-| 14. POPO 34.5
-| 14. Texas Women 34.5
-| 16. "Steve Harvey's ""Columbia""" 34.0
-| 17. Devil's Tower 33.75
-| 18. BUBBA 33.0
-| 19. Slave Darby 32.75
-| 20. BROCOHLI !!!!! 32.5
-| 21. Beach Bum 32.0
-| 21. West Coast Bias 32.0
-| 23. Yellowstone  31.75
-| 23. Yoda 31.75
-| 25. HAM BEAST 31.5
-| 25. Lucky in 2016 31.5
-| 27. Sure Thing 31.25
-| 28. Blondy 31.0
-| 28. Frog Man 4Ever 31.0
-| 28. Julia 31.0
-| 28. Magnitogorsk 31.0
-| 32. **D-bo 30.5**
-| 32. GODIVA 30.5
-| 32. Hunter 55 30.5
-| 35. **Captain 30.25**
-| 35. Go Frogs 30.25
-| 35. The Force Awakens 30.25
-| 35. Trojans 30.25
-| 39. KROB15 30.0
-| 40. Going Bowling 29.75
-| 40. Tan Mei yi  29.75
-| 42. Texas State 29.5
-| 43. Blind Prognosticators 29.0
-| 43. FF  29.0
-| 45. **Mama Bear 28.5**
-| 46. LumberSexual 28.25
-| 46. Shi boa 28.25
-| 48. Spartans 28.0
-| 49. Clairvoyantsmith 27.75
-| 49. COUGAR 27.75
-| 49. HALF DOME 27.75
-| 49. Hui Mama 27.75
-| 53. Trollotopia 27.5
-| 54. Hou Dat 27.25
-| 55. EL CAPITAN 26.75
-| 55. Perfect Spiral 26.75
-| 55. **Surf 26.75**
-| 58. Bernie Trump 26.5
-| 58. Oregon Okie 26.5
-| 60. Aggies 26.0
-| 60. Billy Bad 2nd 26.0
-| 60. TTRedRaider09 26.0
-| 63. Gussysue 25.75
-| 64. Billy Bad 25.5
-| 65. Opposite of Dad 24.75
-| 66. Cotton Headed Ninny Muggins 23.0
-| 67. Deakins 22.0
-| 68. GMen 21.75
-| 69. **Groodle 20.5**
-| 70. Pooh 19.0
+.. csv-table::
+   :header: "#", "Entry", "Pts", "Max"
+   :class: rankings
+
+   "1", "`Eclipse <entrants/eclipse.html>`__", "38.5", "38.5"
+   "2", "`Rocket Surgeon <entrants/rocket-surgeon.html>`__", "38.25", "38.25"
+   "3", "`FIELDS OF WHEAT <entrants/fields-of-wheat.html>`__", "36.5", "36.5"
+   "4", "`GUAC BOYZ <entrants/guac-boyz.html>`__", "36.25", "36.25"
+   "5", "`Spiker <entrants/spiker.html>`__", "36", "36"
+   "6", "`Corgidawg <entrants/corgidawg.html>`__", "35.75", "35.75"
+   "6", "`Jake & the Neverland Pirates <entrants/jake-the-neverland-pirates.html>`__", "35.75", "35.75"
+   "6", "`Santa Cruz Bill <entrants/santa-cruz-bill.html>`__", "35.75", "35.75"
+   "6", "`Texsons <entrants/texsons.html>`__", "35.75", "35.75"
+   "10", "`JessePinkman <entrants/jessepinkman.html>`__", "35.25", "35.25"
+   "11", "`Beaver Believer <entrants/beaver-believer.html>`__", "35", "35"
+   "11", "`Cowboy <entrants/cowboy.html>`__", "35", "35"
+   "13", "`Team Aaron <entrants/team-aaron.html>`__", "34.75", "34.75"
+   "14", "`POPO <entrants/popo.html>`__", "34.5", "34.5"
+   "14", "`Texas Women <entrants/texas-women.html>`__", "34.5", "34.5"
+   "16", "`Steve Harvey's ""Columbia"" <entrants/steve-harvey-s-columbia.html>`__", "34", "34"
+   "17", "`Devil's Tower <entrants/devil-s-tower.html>`__", "33.75", "33.75"
+   "18", "`BUBBA <entrants/bubba.html>`__", "33", "33"
+   "19", "`Slave Darby <entrants/slave-darby.html>`__", "32.75", "32.75"
+   "20", "`BROCOHLI !!!!! <entrants/brocohli.html>`__", "32.5", "32.5"
+   "21", "`Beach Bum <entrants/beach-bum.html>`__", "32", "32"
+   "21", "`West Coast Bias <entrants/west-coast-bias.html>`__", "32", "32"
+   "23", "`Yellowstone <entrants/yellowstone.html>`__", "31.75", "31.75"
+   "23", "`Yoda <entrants/yoda.html>`__", "31.75", "31.75"
+   "25", "`HAM BEAST <entrants/ham-beast.html>`__", "31.5", "31.5"
+   "25", "`Lucky in 2016 <entrants/lucky-in-2016.html>`__", "31.5", "31.5"
+   "27", "`Sure Thing <entrants/sure-thing.html>`__", "31.25", "31.25"
+   "28", "`Blondy <entrants/blondy.html>`__", "31", "31"
+   "28", "`Frog Man 4Ever <entrants/frog-man-4ever.html>`__", "31", "31"
+   "28", "`Julia <entrants/julia.html>`__", "31", "31"
+   "28", "`Magnitogorsk <entrants/magnitogorsk.html>`__", "31", "31"
+   "32", "`D-bo <entrants/d-bo.html>`__", "30.5", "30.5"
+   "32", "`GODIVA <entrants/godiva.html>`__", "30.5", "30.5"
+   "32", "`Hunter 55 <entrants/hunter-55.html>`__", "30.5", "30.5"
+   "35", "`Captain <entrants/captain.html>`__", "30.25", "30.25"
+   "35", "`Go Frogs <entrants/go-frogs.html>`__", "30.25", "30.25"
+   "35", "`The Force Awakens <entrants/the-force-awakens.html>`__", "30.25", "30.25"
+   "35", "`Trojans <entrants/trojans.html>`__", "30.25", "30.25"
+   "39", "`KROB15 <entrants/krob15.html>`__", "30", "30"
+   "40", "`Going Bowling <entrants/going-bowling.html>`__", "29.75", "29.75"
+   "40", "`Tan Mei yi <entrants/tan-mei-yi.html>`__", "29.75", "29.75"
+   "42", "`Texas State <entrants/texas-state.html>`__", "29.5", "29.5"
+   "43", "`Blind Prognosticators <entrants/blind-prognosticators.html>`__", "29", "29"
+   "43", "`FF <entrants/ff.html>`__", "29", "29"
+   "45", "`Mama Bear <entrants/mama-bear.html>`__", "28.5", "28.5"
+   "46", "`LumberSexual <entrants/lumbersexual.html>`__", "28.25", "28.25"
+   "46", "`Shi boa <entrants/shi-boa.html>`__", "28.25", "28.25"
+   "48", "`Spartans <entrants/spartans.html>`__", "28", "28"
+   "49", "`Clairvoyantsmith <entrants/clairvoyantsmith.html>`__", "27.75", "27.75"
+   "49", "`COUGAR <entrants/cougar.html>`__", "27.75", "27.75"
+   "49", "`HALF DOME <entrants/half-dome.html>`__", "27.75", "27.75"
+   "49", "`Hui Mama <entrants/hui-mama.html>`__", "27.75", "27.75"
+   "53", "`Trollotopia <entrants/trollotopia.html>`__", "27.5", "27.5"
+   "54", "`Hou Dat <entrants/hou-dat.html>`__", "27.25", "27.25"
+   "55", "`EL CAPITAN <entrants/el-capitan.html>`__", "26.75", "26.75"
+   "55", "`Perfect Spiral <entrants/perfect-spiral.html>`__", "26.75", "26.75"
+   "55", "`Surf <entrants/surf.html>`__", "26.75", "26.75"
+   "58", "`Bernie Trump <entrants/bernie-trump.html>`__", "26.5", "26.5"
+   "58", "`Oregon Okie <entrants/oregon-okie.html>`__", "26.5", "26.5"
+   "60", "`Aggies <entrants/aggies.html>`__", "26", "26"
+   "60", "`Billy Bad 2nd <entrants/billy-bad-2nd.html>`__", "26", "26"
+   "60", "`TTRedRaider09 <entrants/ttredraider09.html>`__", "26", "26"
+   "63", "`Gussysue <entrants/gussysue.html>`__", "25.75", "25.75"
+   "64", "`Billy Bad <entrants/billy-bad.html>`__", "25.5", "25.5"
+   "65", "`Opposite of Dad <entrants/opposite-of-dad.html>`__", "24.75", "24.75"
+   "66", "`Cotton Headed Ninny Muggins <entrants/cotton-headed-ninny-muggins.html>`__", "23", "23"
+   "67", "`Deakins <entrants/deakins.html>`__", "22", "22"
+   "68", "`GMen <entrants/gmen.html>`__", "21.75", "21.75"
+   "69", "`Groodle <entrants/groodle.html>`__", "20.5", "20.5"
+   "70", "`Pooh <entrants/pooh.html>`__", "19", "19"
+
+*Max* is the most points an entry can still finish with.

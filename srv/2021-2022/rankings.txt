@@ -1,22 +1,28 @@
-| *Last updated:  2022-01-11 16:10:23*
+| *Final standings*
 | *Last bowl scored:  TEXAS BOWL (Kansas State vs. LSU)*
 
-| 1. **#RealMamaBear 25.25**
-| 1. **Bear-in-Law 25.25**
-| 1. **GlamKam 25.25**
-| 4. Panda 24.0
-| 4. The Dood 24.0
-| 6. Gigi 23.25
-| 7. Blue Orred 23.0
-| 8. Can't Stop a Badger! 21.5
-| 9. Bopper 21.0
-| 10. Sweet Lou 20.5
-| 11. Knights of Ren 20.0
-| 12. D-Bo 19.25
-| 12. TransferPortal 19.25
-| 14. Ms. Snuffleupagus 18.5
-| 15. The Aggie 16.75
-| 16. SaschaPicksDogs 15.75
-| 17. Bumblerooski 15.5
-| 18. Leeerroyyy Jeennkinns!! 13.75
-| 19. **The Dood's Nemesis 9.75**
+.. csv-table::
+   :header: "#", "Entry", "Pts", "Max"
+   :class: rankings
+
+   "1", "`#RealMamaBear <entrants/realmamabear.html>`__", "25.25", "25.25"
+   "1", "`Bear-in-Law <entrants/bear-in-law.html>`__", "25.25", "25.25"
+   "1", "`GlamKam <entrants/glamkam.html>`__", "25.25", "25.25"
+   "4", "`Panda <entrants/panda.html>`__", "24", "24"
+   "4", "`The Dood <entrants/the-dood.html>`__", "24", "24"
+   "6", "`Gigi <entrants/gigi.html>`__", "23.25", "23.25"
+   "7", "`Blue Orred <entrants/blue-orred.html>`__", "23", "23"
+   "8", "`Can't Stop a Badger! <entrants/can-t-stop-a-badger.html>`__", "21.5", "21.5"
+   "9", "`Bopper <entrants/bopper.html>`__", "21", "21"
+   "10", "`Sweet Lou <entrants/sweet-lou.html>`__", "20.5", "20.5"
+   "11", "`Knights of Ren <entrants/knights-of-ren.html>`__", "20", "20"
+   "12", "`D-Bo <entrants/d-bo.html>`__", "19.25", "19.25"
+   "12", "`TransferPortal <entrants/transferportal.html>`__", "19.25", "19.25"
+   "14", "`Ms. Snuffleupagus <entrants/ms-snuffleupagus.html>`__", "18.5", "18.5"
+   "15", "`The Aggie <entrants/the-aggie.html>`__", "16.75", "16.75"
+   "16", "`SaschaPicksDogs <entrants/saschapicksdogs.html>`__", "15.75", "15.75"
+   "17", "`Bumblerooski <entrants/bumblerooski.html>`__", "15.5", "15.5"
+   "18", "`Leeerroyyy Jeennkinns!! <entrants/leeerroyyy-jeennkinns.html>`__", "13.75", "13.75"
+   "19", "`The Dood's Nemesis <entrants/the-dood-s-nemesis.html>`__", "9.75", "9.75"
+
+*Max* is the most points an entry can still finish with.

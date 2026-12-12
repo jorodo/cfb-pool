@@ -1,5 +1,6 @@
 .. csv-table:: 
-   :header: "ID", "Bowl Name", "Favorite", "Underdog", "Spread", #RealMamaBear, Bear-in-Law, Blue Orred, Bopper, Bumblerooski, Can't Stop a Badger!, D-Bo, Gigi, GlamKam, Knights of Ren, Leeerroyyy Jeennkinns!!, Ms. Snuffleupagus, Panda, SaschaPicksDogs, Sweet Lou, The Aggie, The Dood, The Dood's Nemesis, TransferPortal
+   :class: wide
+   :header: "ID", "Bowl Name", "Favorite", "Underdog", "Spread", "#RealMamaBear", "Bear-in-Law", "Blue Orred", "Bopper", "Bumblerooski", "Can't Stop a Badger!", "D-Bo", "Gigi", "GlamKam", "Knights of Ren", "Leeerroyyy Jeennkinns!!", "Ms. Snuffleupagus", "Panda", "SaschaPicksDogs", "Sweet Lou", "The Aggie", "The Dood", "The Dood's Nemesis", "TransferPortal"
 
    "1", "QUICK LANE BOWL", "Western Michigan", "Nevada", "7.5", "1.0", "1.0", "0.0", "1.0", "0.0", "0.0", "1.0", "1.0", "1.0", "1.0", "0.0", "0.0", "1.0", "0.0", "0.0", "1.0", "1.0", "0.0", "1.0"
    "2", "BIRMINGHAM BOWL", "Auburn", "Houston", "2.5", "1.25", "1.25", "0.0", "0.0", "0.0", "0.0", "1.25", "1.25", "1.25", "0.0", "1.25", "0.0", "0.0", "1.25", "0.0", "1.25", "0.0", "1.25", "1.25"
@@ -12,9 +13,9 @@
    "9", "DUKE'S MAYO BOWL", "North Carolina", "South Carolina", "9.0", "0.0", "0.0", "2.0", "0.0", "2.0", "2.0", "0.0", "0.0", "0.0", "0.0", "2.0", "0.0", "0.0", "2.0", "0.0", "0.0", "0.0", "2.0", "0.0"
    "10", "MUSIC CITY BOWL", "Tennessee", "Purdue", "5.0", "0.0", "0.0", "0.0", "0.0", "1.5", "2.5\ :sup:`*`", "0.0", "0.0", "0.0", "0.0", "1.5", "1.5", "0.0", "1.5", "1.5", "1.5", "0.0", "1.5", "0.0"
    "11", "PEACH BOWL", "Michigan State", "Pittsburgh", "2.5", "2.0", "2.0", "2.0", "2.0", "2.0", "2.0", "0.0", "2.0", "2.0", "2.0", "0.0", "2.0", "2.0", "0.0", "2.0", "2.0", "2.0", "0.0", "2.0"
-   "12", "LAS VEGAS BOWL", "Wisconsin ", "Arizona State", "6.5", "2.0\ :sup:`*`", "1.0", "1.0", "1.0", "0.0", "2.0\ :sup:`*`", "1.0", "1.0", "2.0\ :sup:`*`", "1.0", "0.0", "0.0", "1.0", "0.0", "1.0", "1.0", "1.0", "0.0", "1.0"
+   "12", "LAS VEGAS BOWL", "Wisconsin", "Arizona State", "6.5", "2.0\ :sup:`*`", "1.0", "1.0", "1.0", "0.0", "2.0\ :sup:`*`", "1.0", "1.0", "2.0\ :sup:`*`", "1.0", "0.0", "0.0", "1.0", "0.0", "1.0", "1.0", "1.0", "0.0", "1.0"
    "13", "GATOR BOWL", "Wake Forest", "Rutgers", "11.5", "2.0\ :sup:`*`", "2.0\ :sup:`*`", "1.0", "1.0", "1.0", "2.0\ :sup:`*`", "2.0\ :sup:`*`", "1.0", "1.0", "2.0\ :sup:`*`", "0.0", "2.0\ :sup:`*`", "2.0\ :sup:`*`", "0.0", "2.0\ :sup:`*`", "1.0", "2.0\ :sup:`*`", "0.0", "2.0\ :sup:`*`"
-   "14", "COTTON BOWL ", "Alabama", "Cincinnati", "13.5", "2.0", "2.0", "3.0\ :sup:`*`", "3.0\ :sup:`*`", "0.0", "2.0", "3.0\ :sup:`*`", "3.0\ :sup:`*`", "3.0\ :sup:`*`", "3.0\ :sup:`*`", "0.0", "3.0\ :sup:`*`", "3.0\ :sup:`*`", "0.0", "3.0\ :sup:`*`", "3.0\ :sup:`*`", "3.0\ :sup:`*`", "0.0", "3.0\ :sup:`*`"
+   "14", "COTTON BOWL", "Alabama", "Cincinnati", "13.5", "2.0", "2.0", "3.0\ :sup:`*`", "3.0\ :sup:`*`", "0.0", "2.0", "3.0\ :sup:`*`", "3.0\ :sup:`*`", "3.0\ :sup:`*`", "3.0\ :sup:`*`", "0.0", "3.0\ :sup:`*`", "3.0\ :sup:`*`", "0.0", "3.0\ :sup:`*`", "3.0\ :sup:`*`", "3.0\ :sup:`*`", "0.0", "3.0\ :sup:`*`"
    "15", "ORANGE BOWL", "Georgia", "Michigan", "7.5", "2.0", "2.0", "3.0\ :sup:`*`", "2.0", "0.0", "0.0", "0.0", "2.0", "2.0", "2.0", "0.0", "0.0", "2.0", "0.0", "0.0", "0.0", "2.0", "0.0", "2.0"
    "16", "OUTBACK BOWL", "Penn State", "Arkansas", "1.0", "1.0", "1.0", "0.0", "1.0", "0.0", "1.0", "1.0", "1.0", "1.0", "0.0", "1.0", "0.0", "1.0", "1.0", "1.0", "0.0", "1.0", "0.0", "1.0"
    "17", "CITRUS BOWL", "Kentucky", "Iowa", "3.0", "1.0", "0.0", "0.0", "0.0", "1.0", "0.0", "0.0", "0.0", "1.0", "1.0", "0.0", "1.0", "0.0", "0.0", "0.0", "0.0", "1.0", "0.0", "0.0"

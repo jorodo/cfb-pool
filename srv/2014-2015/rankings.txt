@@ -1,80 +1,86 @@
-| *Last updated:  2015-01-14 21:23:51*
+| *Final standings*
 | *Last bowl scored:  GODADDY.COM BOWL (Toledo vs. Arkasas State)*
 
-| 1. Hapa Girl 35.75
-| 2. Oh Pooh 32.5
-| 2. Iron Man 32.5
-| 4. Everest 32.25
-| 5. Blindhog2015 31.75
-| 6. **Mr. Gamblerer 30.25**
-| 6. Hamburger 30.25
-| 8. Perfect Spiral 28.75
-| 9. Father Knowsw Best 28.5
-| 9. Aggie Fan 28.5
-| 11. Colonel Kurtz 28.0
-| 12. OSUKristi 27.75
-| 13. Optimus Prime 27.25
-| 13. Just4Fun 27.25
-| 13. HarbaughComeHome 27.25
-| 16. Teach Rachel 26.75
-| 16. Hilltopers 26.75
-| 18. Santa Cruz Bill  26.5
-| 19. EVITA 26.0
-| 19. Detroit Lions 26.0
-| 19. Brock 26.0
-| 22. Blaster 25.75
-| 23. Islandman 3 25.5
-| 24. Lauren.e.f 25.25
-| 25. Team Underdog 25.0
-| 26. West Coast Bias 24.75
-| 26. **Panda Bear 24.75**
-| 26. AshSenders 24.75
-| 29. Jake & The Neverland Pirates 24.5
-| 30. Jewels on Fire 24.0
-| 31. Yoda 23.75
-| 31. Troll Doctor 23.75
-| 31. TDub10% 23.75
-| 31. Oceans 11 23.75
-| 31. Deakins 23.75
-| 31. **D-Bo 23.75**
-| 31. Casa S and S 23.75
-| 38. War Beaver 23.5
-| 38. Tyler Rose 23.5
-| 38. The Interview (Sony Pictures) 23.5
-| 38. Tequila Mockingbird 23.5
-| 38. Hula Gal 23.5
-| 43. Supplemental Income 23.0
-| 43. SoCalGal 23.0
-| 43. Seahawk 12 Fan 23.0
-| 43. Gusstsue 23.0
-| 43. **Eclipse 23.0**
-| 43. **A Real Quandre 23.0**
-| 49. Virgil Cain 2 22.75
-| 49. Colt45 22.75
-| 49. C+C Music Factory 22.75
-| 52. SuperGrammyMops 22.5
-| 52. Endless Shrimp 22.5
-| 54. Griswald 22.25
-| 55. Positive Vibrations 22.0
-| 55. poodlypoodlehair 22.0
-| 55. Bobcats 22.0
-| 55. Beaver Believer? 22.0
-| 59. **Coin Toss 21.75**
-| 59. **#Mama Bear 21.75**
-| 61. Cutie Pie 21.5
-| 62. **Mimi 21.25**
-| 62. **Gigi-Dawg 21.25**
-| 64. KZ 21.0
-| 64. **Admiral Akbar 21.0**
-| 66. Cowboy 20.5
-| 67. War Eagle 20.0
-| 68. **Mrs. Gamblerer 19.25**
-| 69. Dallas Cowboys 19.0
-| 70. Always Lucky 18.25
-| 71. The Winning Formula 18.0
-| 72. The Spiderman 17.75
-| 73. Virgil Cain 1 17.25
-| 74. #blamejameis 16.25
-| 75. Mango Sorbet 16.0
-| 76. Repo Man 15.75
-| 77. Bears 12.75
+.. csv-table::
+   :header: "#", "Entry", "Pts", "Max"
+   :class: rankings
+
+   "1", "`Hapa Girl <entrants/hapa-girl.html>`__", "35.75", "35.75"
+   "2", "`Iron Man <entrants/iron-man.html>`__", "32.5", "32.5"
+   "2", "`Oh Pooh <entrants/oh-pooh.html>`__", "32.5", "32.5"
+   "4", "`Everest <entrants/everest.html>`__", "32.25", "32.25"
+   "5", "`Blindhog2015 <entrants/blindhog2015.html>`__", "31.75", "31.75"
+   "6", "`Hamburger <entrants/hamburger.html>`__", "30.25", "30.25"
+   "6", "`Mr. Gamblerer <entrants/mr-gamblerer.html>`__", "30.25", "30.25"
+   "8", "`Perfect Spiral <entrants/perfect-spiral.html>`__", "28.75", "28.75"
+   "9", "`Aggie Fan <entrants/aggie-fan.html>`__", "28.5", "28.5"
+   "9", "`Father Knowsw Best <entrants/father-knowsw-best.html>`__", "28.5", "28.5"
+   "11", "`Colonel Kurtz <entrants/colonel-kurtz.html>`__", "28", "28"
+   "12", "`OSUKristi <entrants/osukristi.html>`__", "27.75", "27.75"
+   "13", "`HarbaughComeHome <entrants/harbaughcomehome.html>`__", "27.25", "27.25"
+   "13", "`Just4Fun <entrants/just4fun.html>`__", "27.25", "27.25"
+   "13", "`Optimus Prime <entrants/optimus-prime.html>`__", "27.25", "27.25"
+   "16", "`Hilltopers <entrants/hilltopers.html>`__", "26.75", "26.75"
+   "16", "`Teach Rachel <entrants/teach-rachel.html>`__", "26.75", "26.75"
+   "18", "`Santa Cruz Bill <entrants/santa-cruz-bill.html>`__", "26.5", "26.5"
+   "19", "`Brock <entrants/brock.html>`__", "26", "26"
+   "19", "`Detroit Lions <entrants/detroit-lions.html>`__", "26", "26"
+   "19", "`EVITA <entrants/evita.html>`__", "26", "26"
+   "22", "`Blaster <entrants/blaster.html>`__", "25.75", "25.75"
+   "23", "`Islandman 3 <entrants/islandman-3.html>`__", "25.5", "25.5"
+   "24", "`Lauren.e.f <entrants/lauren-e-f.html>`__", "25.25", "25.25"
+   "25", "`Team Underdog <entrants/team-underdog.html>`__", "25", "25"
+   "26", "`AshSenders <entrants/ashsenders.html>`__", "24.75", "24.75"
+   "26", "`Panda Bear <entrants/panda-bear.html>`__", "24.75", "24.75"
+   "26", "`West Coast Bias <entrants/west-coast-bias.html>`__", "24.75", "24.75"
+   "29", "`Jake & The Neverland Pirates <entrants/jake-the-neverland-pirates.html>`__", "24.5", "24.5"
+   "30", "`Jewels on Fire <entrants/jewels-on-fire.html>`__", "24", "24"
+   "31", "`Casa S and S <entrants/casa-s-and-s.html>`__", "23.75", "23.75"
+   "31", "`D-Bo <entrants/d-bo.html>`__", "23.75", "23.75"
+   "31", "`Deakins <entrants/deakins.html>`__", "23.75", "23.75"
+   "31", "`Oceans 11 <entrants/oceans-11.html>`__", "23.75", "23.75"
+   "31", "`TDub10% <entrants/tdub10.html>`__", "23.75", "23.75"
+   "31", "`Troll Doctor <entrants/troll-doctor.html>`__", "23.75", "23.75"
+   "31", "`Yoda <entrants/yoda.html>`__", "23.75", "23.75"
+   "38", "`Hula Gal <entrants/hula-gal.html>`__", "23.5", "23.5"
+   "38", "`Tequila Mockingbird <entrants/tequila-mockingbird.html>`__", "23.5", "23.5"
+   "38", "`The Interview (Sony Pictures) <entrants/the-interview-sony-pictures.html>`__", "23.5", "23.5"
+   "38", "`Tyler Rose <entrants/tyler-rose.html>`__", "23.5", "23.5"
+   "38", "`War Beaver <entrants/war-beaver.html>`__", "23.5", "23.5"
+   "43", "`A Real Quandre <entrants/a-real-quandre.html>`__", "23", "23"
+   "43", "`Eclipse <entrants/eclipse.html>`__", "23", "23"
+   "43", "`Gusstsue <entrants/gusstsue.html>`__", "23", "23"
+   "43", "`Seahawk 12 Fan <entrants/seahawk-12-fan.html>`__", "23", "23"
+   "43", "`SoCalGal <entrants/socalgal.html>`__", "23", "23"
+   "43", "`Supplemental Income <entrants/supplemental-income.html>`__", "23", "23"
+   "49", "`C+C Music Factory <entrants/c-c-music-factory.html>`__", "22.75", "22.75"
+   "49", "`Colt45 <entrants/colt45.html>`__", "22.75", "22.75"
+   "49", "`Virgil Cain 2 <entrants/virgil-cain-2.html>`__", "22.75", "22.75"
+   "52", "`Endless Shrimp <entrants/endless-shrimp.html>`__", "22.5", "22.5"
+   "52", "`SuperGrammyMops <entrants/supergrammymops.html>`__", "22.5", "22.5"
+   "54", "`Griswald <entrants/griswald.html>`__", "22.25", "22.25"
+   "55", "`Beaver Believer? <entrants/beaver-believer.html>`__", "22", "22"
+   "55", "`Bobcats <entrants/bobcats.html>`__", "22", "22"
+   "55", "`poodlypoodlehair <entrants/poodlypoodlehair.html>`__", "22", "22"
+   "55", "`Positive Vibrations <entrants/positive-vibrations.html>`__", "22", "22"
+   "59", "`#Mama Bear <entrants/mama-bear.html>`__", "21.75", "21.75"
+   "59", "`Coin Toss <entrants/coin-toss.html>`__", "21.75", "21.75"
+   "61", "`Cutie Pie <entrants/cutie-pie.html>`__", "21.5", "21.5"
+   "62", "`Gigi-Dawg <entrants/gigi-dawg.html>`__", "21.25", "21.25"
+   "62", "`Mimi <entrants/mimi.html>`__", "21.25", "21.25"
+   "64", "`Admiral Akbar <entrants/admiral-akbar.html>`__", "21", "21"
+   "64", "`KZ <entrants/kz.html>`__", "21", "21"
+   "66", "`Cowboy <entrants/cowboy.html>`__", "20.5", "20.5"
+   "67", "`War Eagle <entrants/war-eagle.html>`__", "20", "20"
+   "68", "`Mrs. Gamblerer <entrants/mrs-gamblerer.html>`__", "19.25", "19.25"
+   "69", "`Dallas Cowboys <entrants/dallas-cowboys.html>`__", "19", "19"
+   "70", "`Always Lucky <entrants/always-lucky.html>`__", "18.25", "18.25"
+   "71", "`The Winning Formula <entrants/the-winning-formula.html>`__", "18", "18"
+   "72", "`The Spiderman <entrants/the-spiderman.html>`__", "17.75", "17.75"
+   "73", "`Virgil Cain 1 <entrants/virgil-cain-1.html>`__", "17.25", "17.25"
+   "74", "`#blamejameis <entrants/blamejameis.html>`__", "16.25", "16.25"
+   "75", "`Mango Sorbet <entrants/mango-sorbet.html>`__", "16", "16"
+   "76", "`Repo Man <entrants/repo-man.html>`__", "15.75", "15.75"
+   "77", "`Bears <entrants/bears.html>`__", "12.75", "12.75"
+
+*Max* is the most points an entry can still finish with.

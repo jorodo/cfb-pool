@@ -1,0 +1,36 @@
+| *Final standings*
+| *Last bowl scored:  HOLIDAY BOWL (Arizona vs. SMU)*
+
+.. csv-table::
+   :header: "#", "Entry", "Pts", "Max"
+   :class: rankings
+
+   "**1**", "`Battered Austin Syndrome <entrants/battered-austin-syndrome.html>`__", "**24.75**", "25.75"
+   "2", "`Barkside Ballers <entrants/barkside-ballers.html>`__", "24.5", "25.5"
+   "**3**", "`Sherrone Moore's Bad Day <entrants/sherrone-moore-s-bad-day.html>`__", "**24**", "25"
+   "4", "`Dazed and Confoosballed <entrants/dazed-and-confoosballed.html>`__", "23", "24"
+   "4", "`Wisconsin shoud've been here <entrants/wisconsin-shoud-ve-been-here.html>`__", "23", "24"
+   "6", "`Arandas legacy Year <entrants/arandas-legacy-year.html>`__", "22.75", "23.75"
+   "6", "`Eclipse <entrants/eclipse.html>`__", "22.75", "23.75"
+   "8", "`NoNND-Bo 1 <entrants/nonnd-bo-1.html>`__", "21.75", "22.75"
+   "**9**", "`Vibe-free since '73 <entrants/vibe-free-since-73.html>`__", "**21.25**", "22.25"
+   "9", "`Upside <entrants/upside.html>`__", "21.25", "22.25"
+   "11", "`BlueOrRed <entrants/blueorred.html>`__", "21", "22"
+   "12", "`Just Call Me Dr. <entrants/just-call-me-dr.html>`__", "20.5", "21.5"
+   "12", "`Not So New Guy <entrants/not-so-new-guy.html>`__", "20.5", "21.5"
+   "14", "`Sierra LeCat Dowdle <entrants/sierra-lecat-dowdle.html>`__", "20.25", "21.25"
+   "14", "`Bearly Watching <entrants/bearly-watching.html>`__", "20.25", "21.25"
+   "16", "`Game of Throws <entrants/game-of-throws.html>`__", "20", "21"
+   "17", "`Mama Dawg <entrants/mama-dawg.html>`__", "19.75", "20.75"
+   "18", "`Momma Longhorn <entrants/momma-longhorn.html>`__", "19.5", "20.5"
+   "19", "`We Pay Players <entrants/we-pay-players.html>`__", "19", "20"
+   "20", "`bugaroo <entrants/bugaroo.html>`__", "18.75", "19.75"
+   "20", "`NoNND-Bo 2 <entrants/nonnd-bo-2.html>`__", "18.75", "19.75"
+   "22", "`Sascha Picks Dogs <entrants/sascha-picks-dogs.html>`__", "17.75", "18.75"
+   "**23**", "`The New Mendoza Line <entrants/the-new-mendoza-line.html>`__", "**17.25**", "18.25"
+   "24", "`#MamaBear <entrants/mamabear.html>`__", "17", "18"
+   "25", "`Call Me An Optimist <entrants/call-me-an-optimist.html>`__", "16.75", "17.75"
+   "26", "`First Round SIL <entrants/first-round-sil.html>`__", "16.25", "17.25"
+   "**27**", "`Down <entrants/down.html>`__", "**16**", "17"
+
+*Max* is the most points an entry can still finish with.

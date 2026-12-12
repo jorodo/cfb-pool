@@ -1,0 +1,51 @@
+**Clairvoyantsmith**
+
+| Rank 49 of 70 · 27.75 pts · max 27.75
+| `All rankings <../rankings.html>`__
+
+.. csv-table::
+   :header: "#", "Game", "Pick", "Pts"
+   :class: entrant
+
+   "1", "POTATO BOWL (Utah State −6.5 vs. Akron)", "Akron", "✓ 1.5"
+   "2", "BOCA RATON BOWL (Temple −2 vs. Toledo)", "Temple", "✗"
+   "3", "POINSETTIA BOWL (Boise State −8.5 vs. Northern Ilinois)", "Northern Ilinois", "✗"
+   "4", "GODADDY.COM BOWL (Bowling Green −7.5 vs. Georgia Southern)", "Bowling Green", "✗"
+   "5", "BAHAMAS BOWL (Western Michigan −4.5 vs. Middle Tennesee)", "Middle Tennesee", "✗"
+   "6", "HAWAII BOWL (Cincinnati −1.5 vs. San Diego State)", "San Diego State", "✓ 1"
+   "7", "ST PETERSBURG BOWL (Marshall −4 vs. Connecticut)", "Marshall", "✓ 1"
+   "8", "SUN BOWL (Washington State −2.5 vs. Miami)", "Washington State", "✓ 1"
+   "9", "HEART OF DALLAS (Washington −8.5 vs. Sourthern Miss)", "Washington", "✓ 1"
+   "10", "PINSTRIPE BOWL (Indiana −2 vs. Duke)", "Duke", "✓ 1.25"
+   "11", "INDEPENDENCE BOWL (Virginia Tech −13.5 vs. Tulsa)", "Virginia Tech ★", "✓ 2"
+   "12", "FOSTER FARMS BOWL (UCLA −6.5 vs. Nebraska)", "UCLA", "✗"
+   "13", "MILITARY BOWL (Navy −3.5 vs. Pittsbourgh)", "Navy", "✓ 1"
+   "14", "QUICK LANE BOWL (Minnesota −6 vs. Central Michigan)", "Central Michigan", "✗"
+   "15", "ARMED FORCES BOWL (California −7 vs. Air Force)", "California", "✓ 1"
+   "16", "RUSSELL ATHLETIC BOWL (Baylor −2 vs. North Carolina)", "North Carolina ★", "✗"
+   "17", "ARIZONA BOWL (Colorado State −3 vs. Nevada)", "Nevada", "✓ 1.25"
+   "18", "TEXAS BOWL (LSU −7 vs. Texas Tech)", "Texas Tech", "✗"
+   "19", "BIRMINGHAM BOWL (Auburn −2.5 vs. Memphis)", "Memphis", "✗"
+   "20", "BELK BOWL (Mississippi St −5.5 vs. NC State)", "Mississippi St", "✓ 1"
+   "21", "MUSIC CITY BOWL (Louisville −4.5 vs. Texas A&M)", "Louisville", "✓ 1"
+   "22", "HOLIDAY BOWL (USC −3 vs. Wisconsin)", "Wisconsin", "✓ 1.25"
+   "23", "PEACH BOWL (Florida State −7 vs. Houston)", "Houston", "✓ 1.5"
+   "24", "ORANGE BOWL (Oklahoma −3.5 vs. Clemson)", "Oklahoma", "✗"
+   "25", "COTTON BOWL (Alabama −9.5 vs. Michigan State)", "Alabama", "✓ 2"
+   "26", "OUTBACK BOWL (Tennessee −8.5 vs. Northwestern)", "Northwestern", "✗"
+   "27", "FIESTA BOWL (Ohio State −6.5 vs. Notre Dame)", "Ohio State", "✓ 2"
+   "28", "CITRUS BOWL (Michigan −4.5 vs. Florida)", "Florida", "✗"
+   "29", "ROSE BOWL (Stanford −6.5 vs. Iowa)", "Stanford", "✓ 2"
+   "30", "SUGAR BOWL (Ole Miss −7 vs. Oklahoma State)", "Oklahoma State", "✗"
+   "31", "TAXSLAYER.COM GATOR (Georgia −6.5 vs. Penn State)", "Penn State", "✗"
+   "32", "LIBERTY BOWL (Arkansas −13 vs. Kansas State)", "Arkansas ★", "✓ 2"
+   "33", "ALAMO BOWL (Oregon vs. TCU)", "TCU", "✓ 1"
+   "34", "CACTUS BOWL (West Virginia −1 vs. Arizona State)", "West Virginia", "✓ 1"
+   "T1", "Total points for BOTH semifinal games", "78", ""
+   "B1", "Who will win the National Championship", "O", "✗"
+   "B2", "Deshaun Watson > total yards than Baker Mayfield", "N", "✗"
+   "B3", "Baker Mayfield more than 40 yard NET rushing", "Y", "✗"
+   "B4", "Tide holds Sparty to less than 320 total yards", "Y", "✓ 1"
+   "B5", "Derrick Henry runs for more than 120 yards", "Y", "✗"
+
+★ sure thing (+1 if it wins) · ✓ points won · ✗ missed · *out*: team already eliminated

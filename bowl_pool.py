@@ -1,15 +1,97 @@
-#!/usr/bin/env python
+#!/usr/bin/env python3
 
 import os
 import sys
 import numpy as np
-import datetime
 import csv
-from operator import itemgetter, attrgetter
+import datetime
+from operator import itemgetter
 import matplotlib as mpl
 mpl.use('Agg')
 import matplotlib.pyplot as plt
-import fitz.misc
+
+
+def _readText(path):
+    """Read a UTF-8 input file (BOM tolerated, CRLF normalized).
+
+    A few early seasons were saved from Excel as Windows-1252; read those as is.
+    """
+    try:
+        with open(path, encoding='utf-8-sig') as f:
+            return f.read()
+    except UnicodeDecodeError:
+        with open(path, encoding='cp1252') as f:
+            return f.read()
+
+
+def _readRows(path, header=False):
+    """Read a CSV file into lists of stripped cells, skipping blank rows."""
+    rows = []
+    for row in csv.reader(_readText(path).splitlines()):
+        if any(c.strip() for c in row) or (header and not rows):
+            rows.append([c.strip() for c in row])
+    return rows
+
+
+def _q(text):
+    """Quote a cell for an RST csv-table."""
+    return '"%s"'%str(text).replace('"', '""')
+
+
+def _csvq(text):
+    """Quote a cell for a plain CSV file only when needed."""
+    text = str(text)
+    return '"%s"'%text.replace('"', '""') if any(c in text for c in ',"\n') else text
+
+
+def _rstEscape(text):
+    """Backslash-escape characters that RST would read as inline markup."""
+    for c in '\\`*_|<>[]':
+        text = text.replace(c, '\\' + c)
+    return text
+
+
+def _norm(answer):
+    """Normalize a bonus answer for comparison ('Yes ' == 'YES').
+
+    A lone 'T' (true) counts as 'Y': a few 2014-15 entrants answered the
+    Y/N questions that way, and the published scores accepted it.
+    """
+    a = ' '.join(str(answer).split()).casefold()
+    return 'y' if a == 't' else a
+
+
+def _slug(name, taken):
+    base = ''.join(c if c.isalnum() else '-' for c in name.lower()).strip('-') or 'entry'
+    while '--' in base:
+        base = base.replace('--', '-')
+    slug, n = base, 2
+    while slug in taken:
+        slug, n = '%s-%d'%(base, n), n + 1
+    taken.add(slug)
+    return slug
+
+
+def _fmtPts(x):
+    """42.0 -> '42', 40.5 -> '40.5'."""
+    x = float(x)
+    return '%d'%x if x == int(x) else '%g'%x
+
+
+def _money(x):
+    return '$%d'%round(x) if abs(x - round(x)) < 0.005 else '$%.2f'%x
+
+
+def _isPlaceholder(team):
+    """True for not-yet-known CFP teams such as 'BYU/Indiana' or 'Peach winner'."""
+    t = team.strip().lower()
+    return '/' in t or 'winner' in t or t in ('', 'tbd')
+
+
+def _openOut(path):
+    """Open an output file as UTF-8 with LF line endings on every platform."""
+    return open(path, 'w', encoding='utf-8', newline='')
+
 
 class BowlPool():
     """
@@ -38,6 +120,7 @@ class BowlPool():
         self._bonusPicksFileName = os.path.join(input_dir,bonusPicksFileName)
         self._dogScoreFileName = os.path.join(input_dir,dogScoreFileName)
         self._highlightList = highlightList
+        self._final = False   # completed season: say so instead of a rebuild timestamp
         self._nBowls = None
         self._nBonus = None
         self._nTeams = None
@@ -78,21 +161,18 @@ class BowlPool():
         self._sortedScoresList = []
         self._parseResultsFile()
         self._parseBonusFile()
-        self._parseBowlPicksFile()
-        self._parseBowlPickStringsFile()
+        self._parsePicksFiles()
         self._parseSTPicksFile()
         self._parseBonusPicksFile()
         self._parseDogScoreFile()
+        taken = set()
+        self._slugs = {t: _slug(t, taken) for t in self._teamList}
 
     # ---- file parsing -------------------------------------------------
 
     def _parseResultsFile(self):
-        """Load the bowl info and results from the text file."""
-        lines = file(self._bowlResultsFileName).read().strip().split('\n')
-        self._nBowls = len(lines)
-        self._resultsVector = -1.*np.ones(self._nBowls)
-        for i,line in enumerate(lines):
-            line_data = line.split(',')
+        """Load the bowl info and results (columns 1-7; extras are ignored)."""
+        for i, line_data in enumerate(_readRows(self._bowlResultsFileName)):
             self._bowlList.append(line_data[1])
             self._spreadList.append(float(line_data[2]))
             self._favList.append(line_data[3])
@@ -100,74 +180,74 @@ class BowlPool():
             self._favPointsList.append(float(line_data[5]))
             favWon = line_data[6]
             self._resultsList.append(int(favWon))
-            self._resultsVector[i] = float(favWon)
             if float(favWon) >= 0:
                 self._nResults += 1
                 self._resultsIdxs.append(i)
+        self._nBowls = len(self._bowlList)
+        self._resultsVector = np.array(self._resultsList, dtype=float)
 
-    def _parseBowlPicksFile(self):
-        lines = file(self._bowlPicksFileName).read().strip().split('\n')
-        for team in lines[0].split(','):
-            if team != '': self._teamList.append(team)
-        self._nTeams = len(self._teamList)
-        self._picksArray = np.zeros((self._nBowls, self._nTeams))
-
-        for i,line in enumerate(lines[1:]):
-            line_data = line.split(',')[:self._nTeams]
-            for j,pick in enumerate(line_data):  # FIXME: don't let csv line end in ','
-                self._picksArray[i,j] = float(pick)
-
-    def _parseBowlPickStringsFile(self):
-        lines = file(self._bowlPickStringsFileName).read().strip().split('\n')
-        self._pickStringsDict = {}
-        for teamName in self._teamList:
-            self._pickStringsDict[teamName]=[]
-
-        for i,line in enumerate(lines[1:]):
-            line_data = line.split(',')[:self._nTeams]
-            for j,pick in enumerate(line_data):  # FIXME: don't let csv line end in ','
-                self._pickStringsDict[self._teamList[j]].append(pick)
+    def _parsePicksFiles(self):
+        """
+        Load the picks. bowlPickStrings.csv (team names) is the source of
+        truth: the fav/dog 0/1 pick is derived from it against the current
+        fav/dog in bowlResults.csv, so bracket picks made before a CFP
+        matchup was known score correctly once the teams are filled in.
+        Seasons without a strings file fall back to the 0/1 bowlPicks.csv.
+        """
+        if os.path.exists(self._bowlPickStringsFileName):
+            rows = _readRows(self._bowlPickStringsFileName, header=True)
+            self._teamList = [t for t in rows[0] if t != '']
+            self._nTeams = len(self._teamList)
+            self._pickStringsDict = {t: [] for t in self._teamList}
+            self._picksArray = np.zeros((self._nBowls, self._nTeams))
+            for i, line_data in enumerate(rows[1:]):
+                for j, pick in enumerate(line_data[:self._nTeams]):
+                    self._pickStringsDict[self._teamList[j]].append(pick)
+                    self._picksArray[i, j] = 1. if pick == self._favList[i] else 0.
+        else:
+            rows = _readRows(self._bowlPicksFileName, header=True)
+            self._teamList = [t for t in rows[0] if t != '']
+            self._nTeams = len(self._teamList)
+            self._pickStringsDict = {t: [] for t in self._teamList}
+            self._picksArray = np.zeros((self._nBowls, self._nTeams))
+            for i, line_data in enumerate(rows[1:]):
+                for j, pick in enumerate(line_data[:self._nTeams]):
+                    self._picksArray[i, j] = float(pick)
+                    name = self._favList[i] if float(pick) else self._dogList[i]
+                    self._pickStringsDict[self._teamList[j]].append(name)
 
     def _parseSTPicksFile(self):
-        lines = file(self._STPicksFileName).read().strip().split('\n')
         self._stbArray = np.zeros((self._nBowls, self._nTeams))
-
-        for i, line in enumerate(lines[1:]):
-            line_data = line.split(',')[:self._nTeams]
-            for j, pick in enumerate(line_data):  # FIXME: don't let csv line end in ','
+        rows = _readRows(self._STPicksFileName, header=True)
+        for i, line_data in enumerate(rows[1:]):
+            for j, pick in enumerate(line_data[:self._nTeams]):
                 self._stbArray[i,j] = float(pick)
 
     def _parseBonusFile(self):
-        """Load the bonus info the text file."""
-        lines = file(self._bonusResultsFileName).read().strip().split('\n')
-        self._nBonus = len(lines)
-        for i,line in enumerate(lines):
-            line_data = line.split(',')
+        """Load the bonus questions and results."""
+        rows = _readRows(self._bonusResultsFileName)
+        self._nBonus = len(rows)
+        for i, line_data in enumerate(rows):
             self._bonusIDList.append(line_data[0])
             self._bonusList.append(line_data[1])
             self._bonusPointsList.append(float(line_data[2]))
             bonusResult = line_data[3].strip()
             self._bonusResultsList.append(bonusResult)
             # bonusBowlList identifies the bowl game at which to apply the
-            # particular bonus result (used in make trajectories).
-            self._bonusBowlList.append(int(line_data[4]) - 1)
+            # particular bonus result (used in make trajectories). 2014-15
+            # has no such column; count those answers after the last game.
+            after = int(line_data[4]) if len(line_data) > 4 and line_data[4] else self._nBowls
+            self._bonusBowlList.append(after - 1)
             if bonusResult != 'None':
                 self._nBonusResults += 1
                 self._bonusResultsIdxs.append(i)
 
     def _parseBonusPicksFile(self):
-        lines = file(self._bonusPicksFileName).read().strip().split('\n')
-        self._bonusPicksArray = []
-        
-        for i, line in enumerate(lines[1:]):
-            line_data = line.split(',')[:self._nTeams]
-            self._bonusPicksArray.append([])
-            for j, pick in enumerate(line_data):   # FIXME: don't let csv line end in ','
-                # FIXME: Need to check for invalid entries here.
-                self._bonusPicksArray[i].append(pick)
+        rows = _readRows(self._bonusPicksFileName, header=True)
+        self._bonusPicksArray = [list(r[:self._nTeams]) for r in rows[1:]]
 
     def _parseDogScoreFile(self):
-        lines = file(self._dogScoreFileName).read().strip().split('\n')
+        lines = _readText(self._dogScoreFileName).strip().split('\n')
         self._dogScoreArray = np.zeros((len(lines),3))
         
         for i, line in enumerate(lines):
@@ -207,7 +287,7 @@ class BowlPool():
         self._dogPointsArray = np.zeros(self._resultsArray.shape)
         self._pointsArray = np.zeros(self._resultsArray.shape)
         self._favPointsArray = np.array([np.array(self._favPointsList),]*self._nTeams).transpose()
-        self._dogPointsList = [self._scoreBowl(i, (0,0), False) for i in xrange(self._nBowls)]
+        self._dogPointsList = [self._scoreBowl(i, (0,0), False) for i in range(self._nBowls)]
         self._dogPointsArray = np.array([np.array(self._dogPointsList),]*self._nTeams).transpose()
         self._pointsArray = self._resultsArray*self._favPointsArray \
                              + (1-self._resultsArray)*self._dogPointsArray
@@ -228,20 +308,19 @@ class BowlPool():
                 fav = self._favList[i]
                 dog = self._dogList[i]
                 if pick not in [fav,dog]:
-                    print(pick,fav, dog)
                     self._validPicksArray[i,j] = 0
         
     def _rankTeams(self):
         results_list = []
-        for j in xrange(self._nTeams):
+        for j in range(self._nTeams):
             teamName = self._teamList[j]
             results_list.append((teamName,self._scoreTotals[j]))
 
         self._sortedScoresList = sorted(results_list, key=itemgetter(1), reverse=True)
         rank = 1
         pvsScore = 0.
-        self._rankingsList = [None for i in xrange(self._nTeams)]
-        for i in xrange(self._nTeams):
+        self._rankingsList = [None for i in range(self._nTeams)]
+        for i in range(self._nTeams):
             teamName = self._sortedScoresList[i][0]
             teamIndex = self._getTeamIndex(teamName)
             score = self._sortedScoresList[i][1]
@@ -256,7 +335,7 @@ class BowlPool():
             self._resultsIdxs = resultsIdxs[:i+1]
             self.computeResults()
             pointsTrajectories[i,:] = self._scoreTotals.copy()
-            for j in xrange(self._nTeams):
+            for j in range(self._nTeams):
                 teamName = self._sortedScoresList[j][0]
                 teamIndex = self._getTeamIndex(teamName)
                 rank = self._rankingsList[teamIndex]
@@ -270,7 +349,7 @@ class BowlPool():
 
 
         """
-        if favWon==None: favWon = self._resultsList[bowlID]
+        if favWon is None: favWon = self._resultsList[bowlID]
         dogWon = not favWon
         points = 0.
         if favWon < 0: return 0.
@@ -297,14 +376,14 @@ class BowlPool():
         spread = self._spreadList[bowlID]
         favPoints = self._favPointsList[bowlID]
         dogPoints = None
-        for i in xrange(len(self._dogScoreArray)):
+        for i in range(len(self._dogScoreArray)):
             lowerBound = self._dogScoreArray[i,0]
             upperBound = self._dogScoreArray[i,1]
             bonusFactor = self._dogScoreArray[i,2]
             if spread >= lowerBound and spread < upperBound:
                 dogPoints = bonusFactor*favPoints
                 
-        if dogPoints == None:
+        if dogPoints is None:
             sys.stderr.write('error: could not assign dogPoints')
             sys.exit()
 
@@ -312,11 +391,11 @@ class BowlPool():
 
     def _loadBonusScoreArray(self):
         self._bonusScoreArray = np.zeros((self._nBonus, self._nTeams))
-        # for i in xrange(self._nBonus):
+        # for i in range(self._nBonus):
         for i in self._bonusResultsIdxs:
             if self._bonusBowlList[i] in self._resultsIdxs:
-                for j in xrange(self._nTeams):
-                    if self._bonusPicksArray[i][j] == self._bonusResultsList[i]:
+                for j in range(self._nTeams):
+                    if _norm(self._bonusPicksArray[i][j]) == _norm(self._bonusResultsList[i]):
                         self._bonusScoreArray[i][j] = self._bonusPointsList[i]
 
         return
@@ -325,41 +404,66 @@ class BowlPool():
 
     # ---- file I/O ----------------------------------------------------
 
-    def writeScoreTotals(self, printScoreTotals=False):
+    def writeScoreTotals(self, printScoreTotals=False, entryFee=None, payoutShares=None):
+        """
+        Write rankings.txt: a narrow table that reads well on a phone. Each
+        entry links to its own picks page (see writeEntrantPages). With an
+        entry fee and payout shares, show the pot and current prize money.
+
+        """
         outfilename=os.path.join(self._output_dir, 'rankings.txt')
         fmt = "%Y-%m-%d %H:%M:%S"
-        lastBowlIdx = self._nResults - 1
         today = datetime.datetime.today()
-        fout = open(outfilename,'w')
-        # fout.write('| *Last updated:  %s %s*\n'%(today.strftime(fmt), ' CST'))
-        fout.write('| *Last updated:  %s*\n'%today.strftime(fmt))
-        fout.write('| *Last bowl scored:  %s (%s vs. %s)*\n\n'%(self._bowlList[lastBowlIdx],
-                                                                self._favList[lastBowlIdx],
-                                                                self._dogList[lastBowlIdx]))
-        for i in xrange(self._nTeams):
+        maxPts = self.computeMaxPossible()
+        showPrize = bool(entryFee and payoutShares) and self._nResults > 0
+        fout = _openOut(outfilename)
+        if self._final:
+            fout.write('| *Final standings*\n')
+        else:
+            fout.write('| *Last updated:  %s*\n'%today.strftime(fmt))
+        fout.write('| *Last bowl scored:  %s*\n'%self.lastBowlScored())
+        if entryFee and payoutShares:
+            pot, _ = self.computePayouts(entryFee, payoutShares)
+            places = ' · '.join('%s %s'%(p, _money(pot*x)) for p, x in
+                                zip(['1st', '2nd', '3rd', '4th', '5th'], payoutShares))
+            fout.write('| *Pot:  %s (%d entries) · %s · ties split*\n'%(
+                _money(pot), self._nTeams, places))
+        fout.write('\n')
+        header = '"#", "Entry", "Pts", "Max"' + (', "Prize"' if showPrize else '')
+        fout.write('.. csv-table::\n')
+        fout.write('   :header: %s\n'%header)
+        fout.write('   :class: rankings\n')
+        fout.write('\n')
+        if showPrize:
+            _, prizes = self.computePayouts(entryFee, payoutShares)
+        for i in range(self._nTeams):
             teamName = self._sortedScoresList[i][0]
             score = self._sortedScoresList[i][1]
-            teamIndex = self._getTeamIndex(teamName)
-            rank = self._rankingsList[teamIndex]
-            if printScoreTotals: print '%s. %s %s'%(rank, teamName, score)
+            j = self._getTeamIndex(teamName)
+            rank = self._rankingsList[j]
+            if printScoreTotals: print('%s. %s %s'%(rank, teamName, score))
+            link = '`%s <entrants/%s.html>`__'%(_rstEscape(teamName), self._slugs[teamName])
             if teamName in self._highlightList:
-                fout.write('| %s. **%s %s**\n'%(rank, teamName, score))
+                rankCell, ptsCell = '**%s**'%rank, '**%s**'%_fmtPts(score)
             else:
-                fout.write('| %s. %s %s\n'%(rank, teamName, score))
+                rankCell, ptsCell = str(rank), _fmtPts(score)
+            row = [rankCell, link, ptsCell, _fmtPts(maxPts[j])]
+            if showPrize:
+                row.append(_money(prizes[j]) if prizes[j] else '')
+            fout.write('   %s\n'%', '.join(_q(x) for x in row))
+        fout.write('\n')
+        fout.write('*Max* is the most points an entry can still finish with.\n')
         fout.close()
 
     def writeScoreTotalsCSVFile(self):
         outfilename=os.path.join(self._output_dir, 'rankings.csv')
         fmt = "%Y-%m-%d %H:%M:%S"
-        lastBowlIdx = self._nResults - 1
         today = datetime.datetime.today()
-        fout = open(outfilename,'w')
+        fout = _openOut(outfilename)
         # fout.write('| *Last updated:  %s %s*\n'%(today.strftime(fmt), ' CST'))
         fout.write('Last updated:  %s\n'%today.strftime(fmt))
-        fout.write('Last bowl scored:  %s (%s vs. %s)\n\n'%(self._bowlList[lastBowlIdx],
-                                                            self._favList[lastBowlIdx],
-                                                            self._dogList[lastBowlIdx]))
-        for i in xrange(self._nTeams):
+        fout.write('Last bowl scored:  %s\n\n'%self.lastBowlScored())
+        for i in range(self._nTeams):
             teamName = self._sortedScoresList[i][0]
             score = self._sortedScoresList[i][1]
             teamIndex = self._getTeamIndex(teamName)
@@ -371,45 +475,33 @@ class BowlPool():
         outfilename=os.path.join(self._output_dir, 'picks.txt')
         emptyCell = ' '
         headerString = '"ID", "Bowl Name", "Favorite", "Underdog", "Spread"'
-        picksMap = {}
-        for j in xrange(self._nTeams):
-            picksMap[j] = []
-            for i in xrange(self._nBowls):
-                if int(round(self._picksArray[i][j])):
-                    pick = self._favList[i]
-                else:
-                    pick = self._dogList[i]
-                picksMap[j].append(pick)
-            headerString += ', %s'%self._teamList[j]
-        fout = open(outfilename, 'w')
+        for j in range(self._nTeams):
+            headerString += ', %s'%_q(self._teamList[j])
+        fout = _openOut(outfilename)
         fout.write('.. csv-table:: \n')
+        fout.write('   :class: wide\n')
         fout.write('   :header: %s\n'%headerString)
         fout.write('\n')
-        for i in xrange(self._nBowls):
+        for i in range(self._nBowls):
             fout.write('   "%s", "%s", "%s", "%s", "%s"'%(i+1, self._bowlList[i],
                                                           self._favList[i],
                                                           self._dogList[i],
                                                           self._spreadList[i]))
-            for j in xrange(self._nTeams):
-#                if self._stbArray[i][j]:
-#                    pick = picksMap[j][i] + '\ :sup:`*`'
-#                else:
-#                    pick = picksMap[j][i]
-#                fout.write(', "%s"'%pick)
+            for j in range(self._nTeams):
                 teamName = self._teamList[j]
                 pick = self._pickStringsDict[teamName][i]
-                fout.write(', "%s"'%pick)
+                fout.write(', %s'%_q(pick))
             fout.write('\n')
 
-        for i in xrange(self._nBonus):
+        for i in range(self._nBonus):
             fout.write('   "%s", "%s", "%s", "%s", "%s"'%(self._bonusIDList[i], self._bonusList[i],
                                                           emptyCell, emptyCell, emptyCell))
-            for j in xrange(self._nTeams):
-                fout.write(', "%s"'%self._bonusPicksArray[i][j])
+            for j in range(self._nTeams):
+                fout.write(', %s'%_q(self._bonusPicksArray[i][j]))
             fout.write('\n')
             
         fout.write('\n')
-        fout.write('\* *Denotes sure thing bowl*\n')
+        fout.write('\\* *Denotes sure thing bowl*\n')
         fout.write('\n')
         fout.close()
 
@@ -417,25 +509,18 @@ class BowlPool():
         outfilename=os.path.join(self._output_dir, 'picks.csv')
         emptyCell = ' '
         headerString = '#,Bowl Name,Favorite,Underdog,Spread'
-        picksMap = {}
-        for j in xrange(self._nTeams):
-            picksMap[j] = []
-            for i in xrange(self._nBowls):
-                if int(round(self._picksArray[i][j])):
-                    pick = self._favList[i]
-                else:
-                    pick = self._dogList[i]
-                picksMap[j].append(pick)
-            headerString += ',%s'%self._teamList[j]
-        fout = open(outfilename, 'w')
+        picksMap = [self._pickStringsDict[t] for t in self._teamList]
+        for j in range(self._nTeams):
+            headerString += ',%s'%_csvq(self._teamList[j])
+        fout = _openOut(outfilename)
         fout.write('%s\n'%headerString)
         fout.write('\n')
-        for i in xrange(self._nBowls):
+        for i in range(self._nBowls):
             fout.write('%s,%s,%s,%s,%s'%(i+1, self._bowlList[i],
                                          self._favList[i],
                                          self._dogList[i],
                                          self._spreadList[i]))
-            for j in xrange(self._nTeams):
+            for j in range(self._nTeams):
                 if self._stbArray[i][j]:
                     pick = picksMap[j][i] + '*'
                 else:
@@ -443,10 +528,10 @@ class BowlPool():
                 fout.write(',%s'%pick)
             fout.write('\n')
 
-        for i in xrange(self._nBonus):
+        for i in range(self._nBonus):
             fout.write('%s,%s,%s,%s,%s'%(self._bonusIDList[i], self._bonusList[i],
                                          emptyCell, emptyCell, emptyCell))
-            for j in xrange(self._nTeams):
+            for j in range(self._nTeams):
                 fout.write(',%s'%self._bonusPicksArray[i][j])
             fout.write('\n')
             
@@ -457,30 +542,31 @@ class BowlPool():
         outfilename=os.path.join(self._output_dir, 'results.txt')
         emptyCell = ' '
         headerString = '"ID", "Bowl Name", "Favorite", "Underdog", "Spread"'
-        for j in xrange(self._nTeams):
-            headerString += ', %s'%self._teamList[j]
-        fout = open(outfilename, 'w')
+        for j in range(self._nTeams):
+            headerString += ', %s'%_q(self._teamList[j])
+        fout = _openOut(outfilename)
         fout.write('.. csv-table:: \n')
+        fout.write('   :class: wide\n')
         fout.write('   :header: %s\n'%headerString)
         fout.write('\n')
-        # for i in xrange(self._nResults):
+        # for i in range(self._nResults):
         for i in self._resultsIdxs:
             fout.write('   "%s", "%s", "%s", "%s", "%s"'%(i+1, self._bowlList[i],
                                                           self._favList[i],
                                                           self._dogList[i],
                                                           self._spreadList[i]))
-            for j in xrange(self._nTeams):
+            for j in range(self._nTeams):
                 if self._stbArray[i][j] and (self._scoreArray[i][j] > 0):
-                    fout.write(', "%s\ :sup:`*`"'%self._scoreArray[i][j])
+                    fout.write(', "%s\\ :sup:`*`"'%self._scoreArray[i][j])
                 else:
                     fout.write(', "%s"'%self._scoreArray[i][j])
             fout.write('\n')
 
-        # for i in xrange(self._nBonus):
+        # for i in range(self._nBonus):
         for i in self._bonusResultsIdxs:
             fout.write('   "%s", "%s", "%s", "%s", "%s"'%(self._bonusIDList[i], self._bonusList[i],
                                                           emptyCell, emptyCell, emptyCell))
-            for j in xrange(self._nTeams):
+            for j in range(self._nTeams):
                 fout.write(', "%s"'%self._bonusScoreArray[i][j])
             fout.write('\n')
             
@@ -488,12 +574,12 @@ class BowlPool():
                                                       emptyCell,
                                                       emptyCell,
                                                       emptyCell))
-        for j in xrange(self._nTeams):
+        for j in range(self._nTeams):
             fout.write(', "**%s**"'%self._scoreTotals[j])
         fout.write('\n')
         
         fout.write('\n')
-        fout.write('\* *Includes sure thing bowl bonus point*\n')
+        fout.write('\\* *Includes sure thing bowl bonus point*\n')
         fout.write('\n')
         fout.close()
 
@@ -501,25 +587,25 @@ class BowlPool():
         outfilename=os.path.join(self._output_dir, 'results.csv')
         emptyCell = ' '
         headerString = '#,Bowl Name,Favorite,Underdog,Spread'
-        for j in xrange(self._nTeams):
-            headerString += ',%s'%self._teamList[j]
-        fout = open(outfilename, 'w')
+        for j in range(self._nTeams):
+            headerString += ',%s'%_csvq(self._teamList[j])
+        fout = _openOut(outfilename)
         fout.write('%s\n'%headerString)
-        # for i in xrange(self._nResults):
+        # for i in range(self._nResults):
         for i in self._resultsIdxs:
             fout.write('%s,%s,%s,%s,%s'%(i+1, self._bowlList[i],
                                          self._favList[i],
                                          self._dogList[i],
                                          self._spreadList[i]))
-            for j in xrange(self._nTeams):
+            for j in range(self._nTeams):
                 fout.write(',%s'%self._scoreArray[i][j])
             fout.write('\n')
     
-        # for i in xrange(self._nBonus):
+        # for i in range(self._nBonus):
         for i in self._bonusResultsIdxs:
             fout.write('%s,%s,%s,%s,%s'%(self._bonusIDList[i], self._bonusList[i],
                                          emptyCell, emptyCell, emptyCell))
-            for j in xrange(self._nTeams):
+            for j in range(self._nTeams):
                 fout.write(',%s'%self._bonusScoreArray[i][j])
             fout.write('\n')
             
@@ -527,29 +613,134 @@ class BowlPool():
                                      emptyCell,
                                      emptyCell,
                                      emptyCell))
-        for j in xrange(self._nTeams):
+        for j in range(self._nTeams):
             fout.write(',%s'%self._scoreTotals[j])
         fout.write('\n')
         
         fout.close()
 
+    def computeMaxPossible(self):
+        """
+        Points each entry could still finish with if every live pick wins.
+        A pick is dead once its team has lost a game, or when the game's
+        teams are set and the pick is neither of them.
+
+        """
+        played = set(self._resultsIdxs)
+        eliminated = set()
+        for i in self._resultsIdxs:
+            eliminated.add(self._dogList[i] if self._resultsList[i] == 1 else self._favList[i])
+        maxPts = np.array(self._scoreTotals, dtype=float)
+        for i in range(self._nBowls):
+            if i in played:
+                continue
+            fav, dog = self._favList[i], self._dogList[i]
+            settled = not (_isPlaceholder(fav) or _isPlaceholder(dog))
+            for j, team in enumerate(self._teamList):
+                pick = self._pickStringsDict[team][i]
+                if pick in eliminated or (settled and pick not in (fav, dog)):
+                    continue
+                pts = self._dogPointsList[i] if pick == dog else self._favPointsList[i]
+                maxPts[j] += pts + self._stbArray[i, j]
+        for i in range(self._nBonus):
+            if not (i in self._bonusResultsIdxs and self._bonusBowlList[i] in played):
+                maxPts += self._bonusPointsList[i]
+        return maxPts
+
+    def computePayouts(self, entryFee, shares):
+        """
+        Return (pot, prizes): prizes[j] is entry j's current winnings. Tied
+        entries split the combined shares of the places they occupy.
+
+        """
+        pot = entryFee*self._nTeams
+        prizes = [0.]*self._nTeams
+        order = [self._getTeamIndex(t) for t, _ in self._sortedScoresList]
+        k = 0
+        while k < len(order):
+            rank = self._rankingsList[order[k]]
+            group = [j for j in order if self._rankingsList[j] == rank]
+            share = sum(shares[p] for p in range(k, k + len(group)) if p < len(shares))
+            for j in group:
+                prizes[j] = pot*share/len(group)
+            k += len(group)
+        return pot, prizes
+
+    def writeEntrantPages(self):
+        """
+        Write entrants/<slug>.txt: one entry's picks as a 4-column list
+        (game, pick, points), the view people want on a phone.
+
+        """
+        outdir = os.path.join(self._output_dir, 'entrants')
+        os.makedirs(outdir, exist_ok=True)
+        played = set(self._resultsIdxs)
+        eliminated = set()
+        for i in self._resultsIdxs:
+            eliminated.add(self._dogList[i] if self._resultsList[i] == 1 else self._favList[i])
+        maxPts = self.computeMaxPossible()
+        for j, team in enumerate(self._teamList):
+            fout = _openOut(os.path.join(outdir, self._slugs[team] + '.txt'))
+            fout.write('**%s**\n\n'%_rstEscape(team))
+            fout.write('| Rank %s of %d · %s pts · max %s\n'%(
+                self._rankingsList[j], self._nTeams, _fmtPts(self._scoreTotals[j]),
+                _fmtPts(maxPts[j])))
+            fout.write('| `All rankings <../rankings.html>`__\n\n')
+            fout.write('.. csv-table::\n')
+            fout.write('   :header: "#", "Game", "Pick", "Pts"\n')
+            fout.write('   :class: entrant\n\n')
+            for i in range(self._nBowls):
+                pick = self._pickStringsDict[team][i]
+                if self._spreadList[i]:
+                    game = '%s (%s −%s vs. %s)'%(self._bowlList[i], self._favList[i],
+                                                _fmtPts(self._spreadList[i]), self._dogList[i])
+                else:
+                    game = '%s (%s vs. %s)'%(self._bowlList[i], self._favList[i], self._dogList[i])
+                pickCell = pick + (' ★' if self._stbArray[i, j] else '')
+                if i in played:
+                    pts = self._scoreArray[i, j]
+                    ptsCell = '✓ %s'%_fmtPts(pts) if pts > 0 else '✗'
+                elif pick in eliminated:
+                    ptsCell = 'out'
+                else:
+                    ptsCell = ''
+                fout.write('   %s\n'%', '.join(_q(x) for x in (i + 1, game, pickCell, ptsCell)))
+            for i in range(self._nBonus):
+                answer = self._bonusPicksArray[i][j]
+                if i in self._bonusResultsIdxs and self._bonusBowlList[i] in played:
+                    pts = self._bonusScoreArray[i][j]
+                    ptsCell = '✓ %s'%_fmtPts(pts) if pts > 0 else '✗'
+                else:
+                    ptsCell = ''
+                fout.write('   %s\n'%', '.join(_q(x) for x in (
+                    self._bonusIDList[i], self._bonusList[i], answer, ptsCell)))
+            fout.write('\n★ sure thing (+1 if it wins) · ✓ points won · ✗ missed · '
+                       '*out*: team already eliminated\n')
+            fout.close()
+
     # ---- end file I/O ------------------------------------------------
 
     # ---- utilities ---------------------------------------------------
     
+    def lastBowlScored(self):
+        """'Bowl (fav vs. dog)' for the latest scored game (rows are in kickoff order)."""
+        if not self._resultsIdxs:
+            return 'none yet'
+        i = max(self._resultsIdxs)
+        return '%s (%s vs. %s)'%(self._bowlList[i], self._favList[i], self._dogList[i])
+
     def _getTeamIndex(self, teamName):
-        #print self._teamList
         return self._teamList.index(teamName)
 
     def listBowlData(self):
         """Print out all the bowl info.
 
         """
-        print 'ID, Name, Spread, Favorite, Dog, Result'
-        print '~'*40
-        for i in xrange(self._nBowls):
-            print i, self._bowlList[i], self._spreadList[i], self._favList[i], \
-                self._dogList[i], self._resultsList[i]
+        print('ID, Name, Spread, Favorite, Dog, Result')
+        print('~'*40)
+        for i in range(self._nBowls):
+            print(i, self._bowlList[i], self._spreadList[i], self._favList[i],
+                  self._dogList[i], self._resultsList[i])
 
     def printPicks(self, teamName, printResults=True):
         """
@@ -560,27 +751,22 @@ class BowlPool():
 
         nameStr = teamName
         if printResults: nameStr += '  (%s)'%self._scoreTotals[j]
-        print nameStr
-        print '~'*20
+        print(nameStr)
+        print('~'*20)
 
-        for i in xrange(self._nBowls):
-            teamstr = ''
-            if int(round(self._picksArray[i][j])):
-                teamstr += '(STB) ' if int(round(self._stbArray[i][j])) else ''
-                teamstr += self._favList[i]
-            else:
-                teamstr += '(STB) ' if int(round(self._stbArray[i][j])) else ''
-                teamstr += self._dogList[i]
+        for i in range(self._nBowls):
+            teamstr = '(STB) ' if int(round(self._stbArray[i][j])) else ''
+            teamstr += self._pickStringsDict[teamName][i]
             if self._resultsVector[i] >=0 and printResults:
                 teamstr += '  (%s)'%str(self._scoreArray[i][j])
-            print '%s.'%i, teamstr
+            print('%s.'%i, teamstr)
 
-        for i in xrange(self._nBonus):
+        for i in range(self._nBonus):
             bonusstr = '%s %s'%(self._bonusList[i],
                                 self._bonusPicksArray[i][j])
             if self._bonusResultsList[i] != 'None' and printResults:
                 bonusstr += '  (%s)'%str(self._bonusScoreArray[i][j])
-            print 'B%s.'%i, bonusstr
+            print('B%s.'%i, bonusstr)
 
     def checkSTBowls(self):
         """
@@ -589,9 +775,9 @@ class BowlPool():
         """
         stbSums = self._stbArray.sum(axis=0)
         if (stbSums != 3.0).any():
-            print 'The following teams do not have 3 sure thing bowls:'
+            print('The following teams do not have 3 sure thing bowls:')
             for i in np.where(stbSums != 3.0)[0]:
-                print i, self._teamList[i], stbSums[i]
+                print(i, self._teamList[i], stbSums[i])
 
     # ---- end utilities -------------------------------------------------
 

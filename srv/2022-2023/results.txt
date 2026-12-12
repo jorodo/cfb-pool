@@ -1,5 +1,6 @@
 .. csv-table:: 
-   :header: "ID", "Bowl Name", "Favorite", "Underdog", "Spread", #mamabear, Aggie Austin, Amanda, Bad News Bibby, Badgers, Bear-in-Law, blue orred, bopper, Bugaroo, D-bo, Gigi, GlamKam, MamaLonghorn, NIL, Sure Thing Shipley, W2D2
+   :class: wide
+   :header: "ID", "Bowl Name", "Favorite", "Underdog", "Spread", "#mamabear", "Aggie Austin", "Amanda", "Bad News Bibby", "Badgers", "Bear-in-Law", "blue orred", "bopper", "Bugaroo", "D-bo", "Gigi", "GlamKam", "MamaLonghorn", "NIL", "Sure Thing Shipley", "W2D2"
 
    "1", "Myrtle Beach Bowl", "Marshall", "UCONN", "11.0", "1.0", "1.0", "2.0\ :sup:`*`", "0.0", "1.0", "2.0\ :sup:`*`", "0.0", "0.0", "1.0", "1.0", "1.0", "1.0", "1.0", "2.0\ :sup:`*`", "1.0", "0.0"
    "2", "Famous Idaho Potato Bowl", "San Jose State", "Eastern Michigan", "4.0", "0.0", "0.0", "1.5", "1.5", "0.0", "1.5", "1.5", "1.5", "1.5", "0.0", "0.0", "1.5", "0.0", "0.0", "0.0", "0.0"

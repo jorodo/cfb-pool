@@ -1,0 +1,38 @@
+**SaschaPicksDogs**
+
+| Rank 16 of 19 · 15.75 pts · max 15.75
+| `All rankings <../rankings.html>`__
+
+.. csv-table::
+   :header: "#", "Game", "Pick", "Pts"
+   :class: entrant
+
+   "1", "QUICK LANE BOWL (Western Michigan −7.5 vs. Nevada)", "Nevada", "✗"
+   "2", "BIRMINGHAM BOWL (Auburn −2.5 vs. Houston)", "Houston", "✓ 1.25"
+   "3", "FIRST RESPONDER BOWL (Louisville −1.5 vs. Air Force)", "Air Force", "✓ 1"
+   "4", "LIBERTY BOWL (Mississippi State −9.5 vs. Texas Tech)", "Texas Tech ★", "✓ 3"
+   "5", "GUARANTEED RATE BOWL (Minnesota −1.5 vs. West Virginia)", "West Virginia", "✗"
+   "6", "PINSTRIPE BOWL (Maryland −3.5 vs. Virginia Tech)", "Virginia Tech", "✗"
+   "7", "CHEEZ-IT BOWL (Clemson −1 vs. Iowa State)", "Iowa State", "✗"
+   "8", "ALAMO BOWL (Oklahoma −4.5 vs. Oregon)", "Oregon", "✗"
+   "9", "DUKE'S MAYO BOWL (North Carolina −9 vs. South Carolina)", "South Carolina", "✓ 2"
+   "10", "MUSIC CITY BOWL (Tennessee −5 vs. Purdue)", "Purdue", "✓ 1.5"
+   "11", "PEACH BOWL (Michigan State −2.5 vs. Pittsburgh)", "Pittsburgh", "✗"
+   "12", "LAS VEGAS BOWL (Wisconsin −6.5 vs. Arizona State)", "Arizona State ★", "✗"
+   "13", "GATOR BOWL (Wake Forest −11.5 vs. Rutgers)", "Rutgers ★", "✗"
+   "14", "COTTON BOWL (Alabama −13.5 vs. Cincinnati)", "Cincinnati", "✗"
+   "15", "ORANGE BOWL (Georgia −7.5 vs. Michigan)", "Michigan", "✗"
+   "16", "OUTBACK BOWL (Penn State −1 vs. Arkansas)", "Arkansas", "✓ 1"
+   "17", "CITRUS BOWL (Kentucky −3 vs. Iowa)", "Iowa", "✗"
+   "18", "FIESTA BOWL (Notre Dame −1.5 vs. Oklahoma State)", "Oklahoma State", "✓ 2"
+   "19", "ROSE BOWL (Ohio State −6.5 vs. Utah)", "Utah", "✗"
+   "20", "SUGAR BOWL (Ole Miss −1 vs. Baylor)", "Baylor", "✓ 2"
+   "21", "TEXAS BOWL (Kansas State −3.5 vs. LSU)", "LSU", "✗"
+   "B1", "Who will win the National Championship?", "Michigan", "✗"
+   "B2", "How many of these teams will cancel their bowl game?", "4", "✗"
+   "B3", "Will Baylor hold Ole Miss to under their season average of 36 points?", "Yes", "✓ 1"
+   "B4", "How many of these games will the Big 12 win?", "3", "✗"
+   "B5", "How many of these games will the SEC win?", "5", "✓ 1"
+   "T1", "Total points for BOTH semifinal games", "145", "✗"
+
+★ sure thing (+1 if it wins) · ✓ points won · ✗ missed · *out*: team already eliminated

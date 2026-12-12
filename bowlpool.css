@@ -1,0 +1,63 @@
+/* Bowl pool site: phone-first tweaks on top of docutils minimal.css + plain.css.
+ * Embedded into every page by main.py, so the site has no external files. */
+
+body {
+  margin: 0 auto;
+  padding: 0 0.75rem 2rem;
+  max-width: 64rem;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.45;
+}
+main { padding: 0; }
+a { color: #0b5cad; }
+img { max-width: 100%; height: auto; }
+.line-block { margin: 0.5rem 0; color: #444; }
+
+table.docutils { border-collapse: separate; border-spacing: 0; font-size: 0.92rem; margin: 0.75rem 0; }
+table.docutils th, table.docutils td { padding: 0.35em 0.55em; border: 0; border-bottom: 1px solid #ddd; vertical-align: top; }
+table.docutils thead th { background: #f0f2f5; text-align: left; }
+table.docutils tbody tr:nth-child(even) td { background: #fafafa; }
+
+/* Rankings and per-entry pages: narrow tables that fill the phone width. */
+table.rankings, table.entrant { width: 100%; }
+table.rankings td:nth-child(1), table.rankings td:nth-child(n+3) { white-space: nowrap; text-align: right; }
+table.rankings td:nth-child(2) { width: 100%; }
+table.entrant td:nth-child(1), table.entrant td:nth-child(4) { white-space: nowrap; }
+table.entrant td:nth-child(2) { font-size: 0.85em; color: #333; }
+table.entrant td:nth-child(3) { font-weight: 600; }
+h1 { font-size: 1.35rem; }
+h2, h1.section { font-size: 1.15rem; margin: 1.25rem 0 0.25rem; }
+section h1, section h2 { font-size: 1.15rem; }
+
+/* Picks and results grids (one column per entry): scroll inside the box,
+ * with the header row and the bowl-name column frozen in place. */
+table.wide {
+  display: block;
+  overflow: auto;
+  max-width: 100%;
+  max-height: 85vh;
+  -webkit-overflow-scrolling: touch;
+  border: 1px solid #ddd;
+}
+table.wide th, table.wide td { white-space: nowrap; }
+table.wide thead th { position: sticky; top: 0; z-index: 2; }
+table.wide td:nth-child(2), table.wide th:nth-child(2) {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  background: #fff;
+  white-space: normal;
+  min-width: 9em;
+  max-width: 12em;
+  box-shadow: 1px 0 0 #ccc;
+}
+table.wide tbody tr:nth-child(even) td:nth-child(2) { background: #fafafa; }
+table.wide thead th:nth-child(2) { z-index: 3; background: #f0f2f5; }
+
+@media (max-width: 40rem) {
+  body { padding: 0 0.5rem 2rem; font-size: 0.95rem; }
+  table.docutils { font-size: 0.85rem; }
+  /* The game number column wastes width on a phone. */
+  table.wide td:nth-child(1), table.wide th:nth-child(1) { display: none; }
+}

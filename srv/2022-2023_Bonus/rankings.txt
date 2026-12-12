@@ -1,13 +1,19 @@
-| *Last updated:  2023-01-09 21:54:44*
+| *Final standings*
 | *Last bowl scored:  National Championship (Georgia vs. TCU)*
 
-| 1. **Sure Thing Shipley 7.0**
-| 2. Gigi 6.0
-| 2. MamaLonghorn 6.0
-| 4. #mamabear 5.0
-| 4. Badgers 5.0
-| 4. Bugaroo 5.0
-| 7. Amanda 4.0
-| 7. Bear in Law 4.0
-| 7. NIL 4.0
-| 10. Bad New Bibby 0.0
+.. csv-table::
+   :header: "#", "Entry", "Pts", "Max"
+   :class: rankings
+
+   "1", "`Sure Thing Shipley <entrants/sure-thing-shipley.html>`__", "7", "7"
+   "2", "`Gigi <entrants/gigi.html>`__", "6", "6"
+   "2", "`MamaLonghorn <entrants/mamalonghorn.html>`__", "6", "6"
+   "4", "`#mamabear <entrants/mamabear.html>`__", "5", "5"
+   "4", "`Badgers <entrants/badgers.html>`__", "5", "5"
+   "4", "`Bugaroo <entrants/bugaroo.html>`__", "5", "5"
+   "7", "`Amanda <entrants/amanda.html>`__", "4", "4"
+   "7", "`Bear in Law <entrants/bear-in-law.html>`__", "4", "4"
+   "7", "`NIL <entrants/nil.html>`__", "4", "4"
+   "10", "`Bad New Bibby <entrants/bad-new-bibby.html>`__", "0", "0"
+
+*Max* is the most points an entry can still finish with.

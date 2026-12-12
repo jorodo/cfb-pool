@@ -1,0 +1,19 @@
+**Bad New Bibby**
+
+| Rank 10 of 10 · 0 pts · max 0
+| `All rankings <../rankings.html>`__
+
+.. csv-table::
+   :header: "#", "Game", "Pick", "Pts"
+   :class: entrant
+
+   "1", "National Championship (Georgia −12.5 vs. TCU)", "TCU", "✗"
+   "B1", "Who will score the first touchdown?", "TCU", "✗"
+   "B2", "Will Brock Bowers score at least one touchdown?", "No", "✗"
+   "B3", "Will Max Duggan score at least one rushing touchdown?", "No", "✗"
+   "B4", "Which quarterback will have more total offense?", "Max Duggan", "✗"
+   "B5", "Will at least 63 points be scored in the final?", "No", "✗"
+   "T1", "How many points will Georgia score?", "27", "✗"
+   "T2", "How many points will TCU score?", "30", "✗"
+
+★ sure thing (+1 if it wins) · ✓ points won · ✗ missed · *out*: team already eliminated

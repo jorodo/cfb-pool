@@ -1,0 +1,51 @@
+**Katyusa**
+
+| Rank 14 of 58 · 30.5 pts · max 30.5
+| `All rankings <../rankings.html>`__
+
+.. csv-table::
+   :header: "#", "Game", "Pick", "Pts"
+   :class: entrant
+
+   "1", "MIAMI BEACH BOWL (Tulsa −11.5 vs. Central Michigan)", "Tulsa ★", "✓ 2"
+   "2", "BOCA RATON BOWL (Western Kentucky −4.5 vs. Memphis)", "Western Kentucky", "✓ 1"
+   "3", "POINSETTIA BOWL (BYU −8.5 vs. Wyoming)", "BYU", "✓ 1"
+   "4", "IDAHO PATATO BOWL (Colorado State −13.5 vs. Idaho)", "Colorado State", "✗"
+   "5", "BAHAMAS BOWL (Old Dominion −3.5 vs. Eastern Michigan)", "Old Dominion", "✓ 1"
+   "6", "ARMED FORCES BOWL (Navy −1 vs. Louisiana Tech)", "Navy", "✗"
+   "7", "DOLLAR GENERAL BOWL (Troy −3.5 vs. Ohio)", "Ohio", "✗"
+   "8", "HAWAII BOWL (Hawaii vs. Middle Tenn State)", "Middle Tenn State", "✗"
+   "9", "ST PETERSBURG BOWL (Mississippi St −12.5 vs. Miami (Ohio))", "Mississippi St", "✓ 1"
+   "10", "QUICK LANE BOWL (Maryland −1.5 vs. Boston College)", "Boston College", "✓ 1"
+   "11", "INDEPENDENCE BOWL (North Carolina State −4 vs. Vanderbilt)", "Vanderbilt", "✗"
+   "12", "HEART OF DALLAS (Army −10 vs. North Texas)", "Army", "✓ 1"
+   "13", "MILITARY BOWL (Temple −13 vs. Wake Forest)", "Temple", "✗"
+   "14", "HOLIDAY BOWL (Washington State −6.5 vs. Minnesota)", "Washington State", "✗"
+   "15", "CACTUS BOWL (Boise State −8 vs. Baylor)", "Boise State", "✗"
+   "16", "PINSTRIPE BOWL (Pittsburgh −5 vs. Northwestern)", "Pittsburgh", "✗"
+   "17", "RUSSELL ATHLETIC BOWL (Miami −3 vs. West Virginia)", "Miami", "✓ 1"
+   "18", "FOSTER FARMS BOWL (Utah −7.5 vs. Indiana)", "Utah", "✓ 1"
+   "19", "TEXAS BOWL (Texas A&M −2 vs. Kansas State)", "Texas A&M", "✗"
+   "20", "BIRMINGHAM BOWL (South Florida −10.5 vs. South Carolina)", "South Florida", "✓ 1"
+   "21", "BELK BOWL (Virginia Tech −7 vs. Arkansas)", "Virginia Tech", "✓ 1"
+   "22", "ALAMO BOWL (Colorado −3 vs. Oklahoma State)", "Colorado", "✗"
+   "23", "LIBERTY BOWL (Georgia −1 vs. TCU)", "TCU", "✗"
+   "24", "SUN BOWL (Stanford −3.5 vs. North Carolina)", "Stanford", "✓ 1"
+   "25", "MUSIC CITY BOWL (Tennessee −3 vs. Nebraska)", "Tennessee", "✓ 1"
+   "26", "ARIZONA BOWL (Air Force −13 vs. South Alabama)", "Air Force", "✓ 1"
+   "27", "ORANGE BOWL (Michigan −6.5 vs. Florida State)", "Michigan", "✗"
+   "28", "CITRUS BOWL (LSU −3 vs. Louisville)", "LSU", "✓ 1"
+   "29", "TAXSLAYER.COM GATOR (Georgia Tech −4 vs. Kentucky)", "Georgia Tech", "✓ 1"
+   "30", "PEACH BOWL (Alabama −16 vs. Washington)", "Alabama ★", "✓ 3"
+   "31", "FIESTA BOWL (Ohio State −3 vs. Clemson)", "Clemson", "✓ 2.5"
+   "32", "OUTBACK BOWL (Florida −2.5 vs. Iowa)", "Florida", "✓ 1"
+   "33", "COTTON BOWL (Wisconsin −7.5 vs. Western Michigan)", "Wisconsin", "✓ 2"
+   "34", "ROSE BOWL (USC −7 vs. Penn State)", "USC ★", "✓ 3"
+   "35", "SUGAR BOWL (Oklahoma −4.5 vs. Auburn)", "Oklahoma", "✓ 2"
+   "B1", "Who will win the National Championship", "A", "✗"
+   "B2", "Washington more than 345 yards total offense?", "Y", "✗"
+   "B3", "JT Barret more than 50 yards NET rushing?", "Y", "✗"
+   "B4", "Will SEC have more bowl victories than Big10?", "N", "✗"
+   "T1", "Total points for BOTH semifinal games", "0", ""
+
+★ sure thing (+1 if it wins) · ✓ points won · ✗ missed · *out*: team already eliminated

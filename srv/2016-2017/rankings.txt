@@ -1,61 +1,67 @@
-| *Last updated:  2017-01-10 09:58:20*
+| *Final standings*
 | *Last bowl scored:  SUGAR BOWL (Oklahoma vs. Auburn)*
 
-| 1. Zena 37.5
-| 2. **The force is strong with this one 35.0**
-| 3. **Eclipse 34.5**
-| 4. Gussysue 33.75
-| 5. Blind Dog's Bluff 33.5
-| 6. Cjepson 33.0
-| 7. OSUX3 Fan 32.25
-| 8. **Do. Or do not. 32.0**
-| 9. Jake and the Neverland Pirates 31.5
-| 9. Maine Chic 31.5
-| 9. Thetis 31.5
-| 12. Gkid7 31.25
-| 13. **Red Five 30.75**
-| 14. Katyusa 30.5
-| 15. **#MamaBear 30.25**
-| 15. Krazy Koochies 30.25
-| 17. ADTESQ 30.0
-| 17. Amy Senders 30.0
-| 17. Corgidawg 30.0
-| 17. EVA 30.0
-| 17. Godiva 30.0
-| 22. **GlamKam 29.75**
-| 22. The Dude 29.75
-| 24. Aaron's Team 29.5
-| 24. **You are my only hope 29.5**
-| 26. Blindhog 2017 29.0
-| 27. GoForBones 28.75
-| 27. Putin's Dog 28.75
-| 27. SantaCruzBill 28.75
-| 27. Spiker 28.75
-| 31. 12th Man 28.0
-| 31. ConflictofInterest 28.0
-| 31. CUTIE PIE 28.0
-| 31. Texas Giants 28.0
-| 35. **EM43 27.5**
-| 35. Fake News 27.5
-| 37. Biscuit's Ball 27.25
-| 37. **D-bo 27.25**
-| 39. Backroom Deals 26.5
-| 39. **Bumblerooski 26.5**
-| 39. Dirk Diggler 26.5
-| 42. Team Ellie Mae 26.0
-| 42. West Coast Bias 26.0
-| 44. After Further Review 25.5
-| 45. O'Pooh 25.0
-| 45. T-Bone 25.0
-| 47. Doc 24.5
-| 48. #NeverBama1 24.0
-| 48. Tyrone Swoopes 24.0
-| 50. Invanka Trump 23.0
-| 51. Best Logo Wins 20.0
-| 51. Trollmaster 20.0
-| 53. LaDolceVida 19.25
-| 53. LUCKY IN 2017 19.25
-| 55. Troll Factory Inc 19.0
-| 56. Spem in perpetuum 18.0
-| 57. THE BEAVERS WON THE CIVIL WAR AND THAT IS ALL THAT MATTERS 17.25
-| 58. Cowboy 17.0
+.. csv-table::
+   :header: "#", "Entry", "Pts", "Max"
+   :class: rankings
+
+   "1", "`Zena <entrants/zena.html>`__", "37.5", "37.5"
+   "2", "`The force is strong with this one <entrants/the-force-is-strong-with-this-one.html>`__", "35", "35"
+   "3", "`Eclipse <entrants/eclipse.html>`__", "34.5", "34.5"
+   "4", "`Gussysue <entrants/gussysue.html>`__", "33.75", "33.75"
+   "5", "`Blind Dog's Bluff <entrants/blind-dog-s-bluff.html>`__", "33.5", "33.5"
+   "6", "`Cjepson <entrants/cjepson.html>`__", "33", "33"
+   "7", "`OSUX3 Fan <entrants/osux3-fan.html>`__", "32.25", "32.25"
+   "8", "`Do. Or do not. <entrants/do-or-do-not.html>`__", "32", "32"
+   "9", "`Jake and the Neverland Pirates <entrants/jake-and-the-neverland-pirates.html>`__", "31.5", "31.5"
+   "9", "`Maine Chic <entrants/maine-chic.html>`__", "31.5", "31.5"
+   "9", "`Thetis <entrants/thetis.html>`__", "31.5", "31.5"
+   "12", "`Gkid7 <entrants/gkid7.html>`__", "31.25", "31.25"
+   "13", "`Red Five <entrants/red-five.html>`__", "30.75", "30.75"
+   "14", "`Katyusa <entrants/katyusa.html>`__", "30.5", "30.5"
+   "15", "`#MamaBear <entrants/mamabear.html>`__", "30.25", "30.25"
+   "15", "`Krazy Koochies <entrants/krazy-koochies.html>`__", "30.25", "30.25"
+   "17", "`ADTESQ <entrants/adtesq.html>`__", "30", "30"
+   "17", "`Amy Senders <entrants/amy-senders.html>`__", "30", "30"
+   "17", "`Corgidawg <entrants/corgidawg.html>`__", "30", "30"
+   "17", "`EVA <entrants/eva.html>`__", "30", "30"
+   "17", "`Godiva <entrants/godiva.html>`__", "30", "30"
+   "22", "`GlamKam <entrants/glamkam.html>`__", "29.75", "29.75"
+   "22", "`The Dude <entrants/the-dude.html>`__", "29.75", "29.75"
+   "24", "`Aaron's Team <entrants/aaron-s-team.html>`__", "29.5", "29.5"
+   "24", "`You are my only hope <entrants/you-are-my-only-hope.html>`__", "29.5", "29.5"
+   "26", "`Blindhog 2017 <entrants/blindhog-2017.html>`__", "29", "29"
+   "27", "`GoForBones <entrants/goforbones.html>`__", "28.75", "28.75"
+   "27", "`Putin's Dog <entrants/putin-s-dog.html>`__", "28.75", "28.75"
+   "27", "`SantaCruzBill <entrants/santacruzbill.html>`__", "28.75", "28.75"
+   "27", "`Spiker <entrants/spiker.html>`__", "28.75", "28.75"
+   "31", "`12th Man <entrants/12th-man.html>`__", "28", "28"
+   "31", "`ConflictofInterest <entrants/conflictofinterest.html>`__", "28", "28"
+   "31", "`CUTIE PIE <entrants/cutie-pie.html>`__", "28", "28"
+   "31", "`Texas Giants <entrants/texas-giants.html>`__", "28", "28"
+   "35", "`EM43 <entrants/em43.html>`__", "27.5", "27.5"
+   "35", "`Fake News <entrants/fake-news.html>`__", "27.5", "27.5"
+   "37", "`Biscuit's Ball <entrants/biscuit-s-ball.html>`__", "27.25", "27.25"
+   "37", "`D-bo <entrants/d-bo.html>`__", "27.25", "27.25"
+   "39", "`Backroom Deals <entrants/backroom-deals.html>`__", "26.5", "26.5"
+   "39", "`Bumblerooski <entrants/bumblerooski.html>`__", "26.5", "26.5"
+   "39", "`Dirk Diggler <entrants/dirk-diggler.html>`__", "26.5", "26.5"
+   "42", "`Team Ellie Mae <entrants/team-ellie-mae.html>`__", "26", "26"
+   "42", "`West Coast Bias <entrants/west-coast-bias.html>`__", "26", "26"
+   "44", "`After Further Review <entrants/after-further-review.html>`__", "25.5", "25.5"
+   "45", "`O'Pooh <entrants/o-pooh.html>`__", "25", "25"
+   "45", "`T-Bone <entrants/t-bone.html>`__", "25", "25"
+   "47", "`Doc <entrants/doc.html>`__", "24.5", "24.5"
+   "48", "`#NeverBama1 <entrants/neverbama1.html>`__", "24", "24"
+   "48", "`Tyrone Swoopes <entrants/tyrone-swoopes.html>`__", "24", "24"
+   "50", "`Invanka Trump <entrants/invanka-trump.html>`__", "23", "23"
+   "51", "`Best Logo Wins <entrants/best-logo-wins.html>`__", "20", "20"
+   "51", "`Trollmaster <entrants/trollmaster.html>`__", "20", "20"
+   "53", "`LaDolceVida <entrants/ladolcevida.html>`__", "19.25", "19.25"
+   "53", "`LUCKY IN 2017 <entrants/lucky-in-2017.html>`__", "19.25", "19.25"
+   "55", "`Troll Factory Inc <entrants/troll-factory-inc.html>`__", "19", "19"
+   "56", "`Spem in perpetuum <entrants/spem-in-perpetuum.html>`__", "18", "18"
+   "57", "`THE BEAVERS WON THE CIVIL WAR AND THAT IS ALL THAT MATTERS <entrants/the-beavers-won-the-civil-war-and-that-is-all-that-matters.html>`__", "17.25", "17.25"
+   "58", "`Cowboy <entrants/cowboy.html>`__", "17", "17"
+
+*Max* is the most points an entry can still finish with.

@@ -1,16 +1,29 @@
 **2017-2018 Bowl Pool**
 
-| *Last updated:  2018-01-08 23:23:54*
-| *Last bowl scored:  Sugar Bowl (playoff semifinal) (Alabama vs. Clemson)*
+| *Final standings*
 
-
-- `Rankings <rankings.html>`_ (`csv <rankings.csv>`__)
+- `Rankings <rankings.html>`_ (`csv <rankings.csv>`__) — tap a name to see that entry's picks
 - `Results <results.html>`_ (`csv <results.csv>`__)
 - `Picks <picks.html>`_ (`csv <picks.csv>`__)
 
-Analysis
+Points trajectories
+~~~~~~~~~~~~~~~~~~~
 
-- `Score distribution <scoresHistogram.png>`_
-- `Points Trajectories <pointsTrajectories.png>`_
-- `Rankings Trajectories <rankingsTrajectories.png>`_
+.. image:: pointsTrajectories.png
+   :alt: Points trajectories
+   :target: pointsTrajectories.png
+
+Rankings trajectories
+~~~~~~~~~~~~~~~~~~~~~
+
+.. image:: rankingsTrajectories.png
+   :alt: Rankings trajectories
+   :target: rankingsTrajectories.png
+
+Score distribution
+~~~~~~~~~~~~~~~~~~
+
+.. image:: scoresHistogram.png
+   :alt: Score distribution
+   :target: scoresHistogram.png
 

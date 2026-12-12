@@ -1,0 +1,42 @@
+**Wisconsin shoud've been here**
+
+| Rank 4 of 27 · 23 pts · max 24
+| `All rankings <../rankings.html>`__
+
+.. csv-table::
+   :header: "#", "Game", "Pick", "Pts"
+   :class: entrant
+
+   "1", "MYRTLE BEACH BOWL (Western Michigan −4.5 vs. Kennesaw State)", "Kennesaw State", "✗"
+   "2", "UNION HOME MORTGAGE GASPARILLA BOWL (NC State −6 vs. Memphis)", "Memphis", "✗"
+   "3", "FAMOUS IDAHO POTATO BOWL (Utah State −3 vs. Washington State)", "Washington State", "✓ 1.25"
+   "4", "BUSH'S BOCA RATON BOWL (Louisville −8.5 vs. Toledo)", "Louisville ★", "✓ 2"
+   "5", "NEW ORLEANS BOWL (Western Kentucky −4 vs. Southern Miss)", "Western Kentucky", "✓ 1"
+   "6", "SCOOTER'S COFFEE FRISCO BOWL (UNLV −4.5 vs. Ohio (Bobcats))", "UNLV", "✗"
+   "7", "SHERATON HAWAIʻI BOWL (California −1.5 vs. Hawaii)", "Hawaii", "✓ 1"
+   "8", "GAMEABOVE SPORTS BOWL (Northwestern −10.5 vs. Central Michigan)", "Northwestern", "✓ 1"
+   "9", "RATE BOWL (Minnesota −2.5 vs. New Mexico)", "New Mexico", "✗"
+   "10", "FIRST RESPONDER BOWL (UTSA −8.5 vs. Florida International)", "UTSA", "✓ 1"
+   "11", "MILITARY BOWL (Pittsburgh −4.5 vs. East Carolina)", "Pittsburgh", "✗"
+   "12", "PINSTRIPE BOWL (Clemson −4.5 vs. Penn State)", "Clemson", "✗"
+   "13", "FENWAY BOWL (Army −6.5 vs. Uconn)", "Uconn", "✗"
+   "14", "SNOOP DOG ARIZONA BOWL (Fresno State −3.5 vs. Miami (OH))", "Fresno State", "✓ 1"
+   "15", "POP-TARTS BOWL (BYU −4.5 vs. Georgia Tech)", "BYU", "✓ 1"
+   "16", "NEW MEXICO BOWL (North Texas −3.5 vs. San Diego State)", "North Texas", "✓ 1"
+   "17", "GATOR BOWL (Missouri −6.5 vs. Virginia)", "Virginia", "✓ 1.5"
+   "18", "TEXAS BOWL (Houston −3 vs. LSU)", "Houston ★", "✓ 2"
+   "19", "BIRMINGHAM BOWL (Georgia Southern −4 vs. Appalachain State)", "Georgia Southern", "✓ 1"
+   "20", "INDEPENDENCE BOWL (Louisiana Tech −6.5 vs. Coastal Carolina)", "Coastal Carolina", "✗"
+   "21", "MUSIC CITY BOWL (Tennessee −4.5 vs. Illiniois)", "Tennessee", "✗"
+   "22", "ALAMO BOWL (USC −6.5 vs. TCU)", "TCU", "✓ 1.5"
+   "23", "RELIAQUEST BOWL (Vanderbilt −5.5 vs. Iowa)", "Vanderbilt", "✗"
+   "24", "SUN BOWL (Duke −1.5 vs. Arizona State)", "Duke", "✓ 1"
+   "25", "CITRUS BOWL (Texas −7.5 vs. Michigan)", "Texas", "✓ 1"
+   "26", "LAS VEGAS BOWL (Utah −16.5 vs. Nebraska)", "Utah", "✓ 1"
+   "27", "ARMED FORCES BOWL (Texas State −10.5 vs. Rice)", "Texas State", "✓ 1"
+   "28", "LIBERTY BOWL (Cincinnati −4.5 vs. Navy)", "Navy", "✓ 1.5"
+   "29", "DUKE'S MAYO BOWL (Mississippi State −2.5 vs. Wake Forest)", "Mississippi State ★", "✗"
+   "30", "HOLIDAY BOWL (Arizona −3 vs. SMU)", "SMU", "✓ 1.25"
+   "B1", "None", "None", ""
+
+★ sure thing (+1 if it wins) · ✓ points won · ✗ missed · *out*: team already eliminated

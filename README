@@ -1,3 +1,62 @@
 This is a python implementation of a college football bowl pool.  The scoring
 system is based on awarding bonus points for correctly picking underdogs, with
 the bonus increasing with the spread.
+
+Setup (Python 3 via uv):  `uv sync`, then `make check` to run the tests.
+
+Season workflow
+---------------
+
+A season (input/<season>/) holds the games, spreads, results and bonus
+answers.  Several pools can play the same season (family, co-workers,
+friends): each pool is its own folder, input/<season>_<Pool>/, with a short
+season.toml that names the season (`season = "2026-2027"`) and overrides any
+setting (title, entry_fee, payouts, payment).  Each pool gets its own form,
+picks and standings page; results are entered once, in the season.  A pool
+with `unlisted = true` is left off the front page and marked noindex, but
+anyone with its link can open it, so give it a folder name that is hard to
+guess.
+
+ 1. Make input/<season>/ with season.toml (copy last year's and edit) and
+    dogScoreBonus.csv, and a folder per pool.  Add the pools to BOWL_POOLS in
+    main.py, and set SEASON and POOLS in the makefile.
+
+ 2. `make fetch`: ESPN bowls, kickoffs, and spreads go to bowlResults.csv.
+    Check the CFP bracket it prints against the official one, and the point
+    values (1; 2 for the New Year's window; 2/3/4/5 for the CFP rounds).
+    Bowl names can be shortened by hand.
+
+ 3. `make forms`: writes input/<pool>/form/make_form.gs for every pool.  For
+    each one, at script.google.com: New project, paste the file, Save, Run
+    `buildForm`, and approve the prompt.  The log shows the edit link and the
+    link to send out.  The playoff is a bracket: branching sections offer only
+    teams the entrant has advanced (about 90 sections in the editor; each
+    entrant sees 6 playoff pages).  Submit a few test entries, try the edit
+    link, then delete them on the Responses tab before sending the link.  In
+    the form's Settings you can turn off "Accepting responses" at the
+    deadline.
+
+ 4. After the deadline, for each pool: Responses tab, then "Download responses
+    (.csv)" into input/<pool>/private/responses.csv (git-ignored), and
+    `make picks POOL=<pool>`.  It validates every answer, including that each
+    bracket is consistent, and writes the pick files; if anything is wrong it
+    lists the problems and writes nothing.  `make test` previews the site in
+    srv/test/.
+
+ 5. During the season: `make results` fills in winners (and CFP matchups)
+    from ESPN, then `make site` (or `make all` to publish).  Bonus answers go
+    in the season's bonusResults.csv by hand (replace None with the winning
+    choice).
+
+`make past` rebuilds every pool, completed seasons included, after a change
+to the page layout.  `make check` confirms their scores still match.
+
+Files per season (input/<season>/)
+----------------------------------
+
+  season.toml             points, fee, payouts, deadline, bonus questions
+  bowlResults.csv         games; see util/common.py for the columns
+  bowlPickStrings.csv     picks by team name (one column per entry)
+  bowlPicksSureThing.csv  1 where an entry chose a sure thing
+  bonusPicks.csv / bonusResults.csv
+  dogScoreBonus.csv       spread band -> underdog multiplier

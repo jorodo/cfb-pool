@@ -1,16 +1,29 @@
 **2016-2017 Bowl Pool**
 
-| *Last updated:  2017-01-10 09:58:21*
-| *Last bowl scored:  SUGAR BOWL (Oklahoma vs. Auburn)*
+| *Final standings*
 
-
-- `Rankings <rankings.html>`_ (`csv <rankings.csv>`__)
+- `Rankings <rankings.html>`_ (`csv <rankings.csv>`__) — tap a name to see that entry's picks
 - `Results <results.html>`_ (`csv <results.csv>`__)
 - `Picks <picks.html>`_ (`csv <picks.csv>`__)
 
-Analysis
+Points trajectories
+~~~~~~~~~~~~~~~~~~~
 
-- `Score distribution <scoresHistogram.png>`_
-- `Points Trajectories <pointsTrajectories.png>`_
-- `Rankings Trajectories <rankingsTrajectories.png>`_
+.. image:: pointsTrajectories.png
+   :alt: Points trajectories
+   :target: pointsTrajectories.png
+
+Rankings trajectories
+~~~~~~~~~~~~~~~~~~~~~
+
+.. image:: rankingsTrajectories.png
+   :alt: Rankings trajectories
+   :target: rankingsTrajectories.png
+
+Score distribution
+~~~~~~~~~~~~~~~~~~
+
+.. image:: scoresHistogram.png
+   :alt: Score distribution
+   :target: scoresHistogram.png
 

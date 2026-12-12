@@ -1,0 +1,49 @@
+**Yoda**
+
+| Rank 31 of 77 · 23.75 pts · max 23.75
+| `All rankings <../rankings.html>`__
+
+.. csv-table::
+   :header: "#", "Game", "Pick", "Pts"
+   :class: entrant
+
+   "1", "BOCA RATON BOWL (Marshall −10 vs. Northern Illinois)", "Northern Illinois", "✗"
+   "2", "POINSETTIA BOWL (San Diego State −2.5 vs. Navy)", "Navy", "✓ 1.25"
+   "3", "BAHAMAS BOWL (Western Kentucky −3 vs. Central Michigan)", "Central Michigan", "✗"
+   "4", "SHERATON HAWAII BOWL (Rice −2.5 vs. Fresno State)", "Fresno State", "✗"
+   "5", "HEART OF DALLAS (Louisiana Tech −6 vs. Illinois)", "Louisiana Tech", "✓ 1"
+   "6", "QUICK LANE BOWL (North Carolina −3 vs. Rutgers)", "North Carolina", "✗"
+   "7", "ST PETERSBURG BOWL (UCF −2 vs. NC State)", "NC State", "✓ 1.25"
+   "8", "MILITARY BOWL (Cincinnati −3 vs. Virginia Tech)", "Virginia Tech", "✓ 1.25"
+   "9", "SUN BOWL (Arizona State −7 vs. Duke)", "Duke", "✗"
+   "10", "INDEPENDENCE BOWL (Miami −3.5 vs. South Carolina)", "Miami", "✗"
+   "11", "PINSTRIPE BOWL (Boston College −2.5 vs. Penn State)", "Boston College", "✗"
+   "12", "HOLIDAY BOWL (USC −7 vs. Nebraska)", "USC", "✓ 1"
+   "13", "LIBERTY BOWL (West Virginia −3 vs. Texas A&M)", "Texas A&M", "✓ 1.25"
+   "14", "RUSSELL ATHLETIC BOWL (Oklahoma −3 vs. Clemson)", "Clemson", "✓ 1.25"
+   "15", "TEXAS BOWL (Arkasas −6.5 vs. Texas)", "Texas", "✗"
+   "16", "MUSIC CITY BOWL (LSU −7 vs. Notre Dame)", "LSU", "✗"
+   "17", "BELK BOWL (Georgia −6.5 vs. Louisville)", "Louisville", "✗"
+   "18", "FOSTER FARMS BOWL (Stanford −14 vs. Maryland)", "Stanford ★", "✓ 2"
+   "19", "CHICK-FIL-A BOWL (TCU −3 vs. Ole Miss)", "TCU", "✓ 1"
+   "20", "FIESTA BOWL (Arizona −3 vs. Boise State)", "Arizona", "✗"
+   "21", "ORANGE BOWL (Mississippi St −7 vs. Georgia Tech)", "Georgia Tech", "✓ 3"
+   "22", "OUTBACK BOWL (Auburn −6.5 vs. Wisconsin)", "Auburn", "✗"
+   "23", "COTTON BOWL (Baylor −2.5 vs. Michigan State)", "Baylor", "✗"
+   "24", "CITRUS BOWL (Missouri −5 vs. Minnesota)", "Missouri", "✓ 1"
+   "25", "ROSE BOWL (Oregon −9.5 vs. Florida State)", "Oregon ★", "✓ 3"
+   "26", "SUGAR BOWL (Alabama −9.5 vs. Ohio State)", "Alabama ★", "✗"
+   "27", "ARMED FORCES BOWL (Pittsburgh −3 vs. Houston)", "Pittsburgh", "✗"
+   "28", "TAXSLAYER.COM GATOR (Tennessee −3.5 vs. Iowa)", "Tennessee", "✓ 1"
+   "29", "ALAMO BOWL (UCLA −1.5 vs. Kansas State)", "Kansas State", "✗"
+   "30", "CACTUS BOWL (Washington −5.5 vs. Oklahoma State)", "Oklahoma State", "✓ 1.5"
+   "31", "BIRMINGHAM BOWL (Florida −6.5 vs. East Carolina)", "Florida", "✓ 1"
+   "32", "GODADDY.COM BOWL (Toledo −3.5 vs. Arkasas State)", "Arkasas State", "✗"
+   "B1", "Jameis goes for 300+ total yards", "N", "✗"
+   "B2", "Mariota goes for 325+ total yards", "Y", "✓ 1"
+   "B3", "Cooper goes for 120+ receiving", "N", "✓ 1"
+   "B4", "tOSU goes for 240+ rushing", "N", "✗"
+   "B5", "MNC Winner", "OR", "✗"
+   "T1", "Rose Bowl total points", "49", ""
+
+★ sure thing (+1 if it wins) · ✓ points won · ✗ missed · *out*: team already eliminated

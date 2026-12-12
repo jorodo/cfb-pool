@@ -1,0 +1,57 @@
+**Barkside Ballers (Wylie & Flapjack)**
+
+| Rank 1 of 22 · 46.75 pts · max 46.75
+| `All rankings <../rankings.html>`__
+
+.. csv-table::
+   :header: "#", "Game", "Pick", "Pts"
+   :class: entrant
+
+   "1", "Myrtle Beach Bowl (Georgia Southern −3.5 vs. Ohio)", "Ohio", "✓ 1.25"
+   "2", "New Orleans Bowl (Jacksonville State −3 vs. Louisiana Lafayette)", "Louisiana Lafayette", "✗"
+   "3", "Cure Bowl (Appalachian State −6.5 vs. Miami (OH))", "Appalachian State ★", "✓ 2"
+   "4", "New MexicoBowl (New Mexico State −3.5 vs. Fresno State)", "Fresno State", "✓ 1.25"
+   "5", "LA Bowl (UCLA −4 vs. Boise State)", "UCLA", "✓ 1"
+   "6", "Independence Bowl (Texas Tech −3 vs. California)", "California", "✗"
+   "7", "Famous Toastery Bowl (Old Dominion −2.5 vs. Western Kentucky)", "Western Kentucky", "✓ 1.25"
+   "8", "Frisco Bowl (UTSA −9.5 vs. Marshall)", "Marshall", "✗"
+   "9", "Boca Raton Bowl (Syracuse −4.5 vs. South Florida)", "South Florida", "✓ 1.5"
+   "10", "Gasparilla Bowl (UCF −4.5 vs. Georgia Tech)", "Georgia Tech", "✓ 1.5"
+   "11", "Camellia Bowl (Arkansas State −1.5 vs. Northern Illinois)", "Northern Illinois", "✓ 1"
+   "12", "Birmingham Bowl (Troy −7 vs. Duke)", "Duke", "✓ 1.5"
+   "13", "Armed Forces Bowl (James Madison −2.5 vs. Air Force)", "Air Force", "✓ 1.25"
+   "14", "IdahoPotato Bowl (Georgia State −2.5 vs. Utah State)", "Utah State", "✗"
+   "15", "68 Ventures Bowl (South Alabama −15.5 vs. Eastern Michigan)", "Eastern Michigan", "✗"
+   "16", "Las Vegas Bowl (Utah −7.5 vs. Northwestern)", "Northwestern", "✓ 2"
+   "17", "HawaiiBowl (San Jose State −9.5 vs. Coastal Carolina)", "Coastal Carolina", "✓ 2"
+   "18", "Quick Lane Bowl (Minnesota −5.5 vs. Bowling Green)", "Minnesota", "✓ 1"
+   "19", "First Responder Bowl (Texas State −4.5 vs. Rice)", "Texas State", "✓ 1"
+   "20", "Guaranteed Rate Bowl (Kansas −11.5 vs. UNLV)", "Kansas", "✓ 1"
+   "21", "Military Bowl (Virginia Tech −7.5 vs. Tulane)", "Tulane", "✗"
+   "22", "Duke's Mayo Bowl (West Virginia −3.5 vs. North Carolina)", "West Virginia", "✓ 1"
+   "23", "Holiday Bowl (Louisville −7.5 vs. USC)", "USC", "✓ 2"
+   "24", "TexasBowl (Texas A&M −3.5 vs. Oklahoma State)", "Oklahoma State", "✓ 1.25"
+   "25", "Fenway Bowl (SMU −10.5 vs. Boston College)", "Boston College", "✓ 2.5"
+   "26", "Pinstripe Bowl (Miami −3.5 vs. Rutgers)", "Rutgers", "✓ 1.25"
+   "27", "Pop-Tarts Bowl (Kansas State −3.5 vs. NC State)", "NC State", "✗"
+   "28", "Alamo Bowl (Arizona −3.5 vs. Oklahoma)", "Arizona", "✓ 1"
+   "29", "Gator Bowl (Clemson −7 vs. Kentucky)", "Kentucky", "✗"
+   "30", "Sun Bowl (Notre Dame −10.5 vs. Oregon State)", "Oregon State", "✗"
+   "31", "LibertyBowl (Iowa State −6.5 vs. Memphis)", "Memphis", "✓ 1.5"
+   "32", "Cotton Bowl (Ohio State −2.5 vs. Missouri)", "Missouri", "✓ 2.5"
+   "33", "Peach Bowl (Penn State −4.5 vs. Ole Miss)", "Ole Miss", "✓ 3"
+   "34", "Music City Bowl (Auburn −2.5 vs. Maryland)", "Maryland", "✓ 1.25"
+   "35", "Orange Bowl (Georgia −14 vs. Florida State)", "Georgia ★", "✓ 3"
+   "36", "Arizona Bowl (Toledo −1.5 vs. Wyoming)", "Wyoming", "✓ 1"
+   "37", "ReliaQuest Bowl (LSU −10.5 vs. Wisconsin)", "Wisconsin", "✗"
+   "38", "Fiesta Bowl (Oregon −15.5 vs. Liberty)", "Liberty", "✗"
+   "39", "Citrus Bowl (Tennessee −7 vs. Iowa)", "Iowa", "✗"
+   "40", "Rose Bowl (Michigan −1.5 vs. Alabama)", "Michigan", "✓ 2"
+   "41", "Sugar (Texas −4.5 vs. Washington)", "Texas ★", "✗"
+   "B1", "Who will win the National Championship?", "Michigan", "✓ 2"
+   "B2", "Will more than 62 total points be scored in the Sugar Bowl (Texas vs. Washington)?", "No", "✗"
+   "B3", "Will Michael Penix pass for more than 309 yards against Texas?", "No", "✗"
+   "B4", "Will more than 44 total points be scored in the Rose Bowl (Michigan vs. Alabama)?", "Yes", "✓ 1"
+   "B5", "Will Jalen Milroe have more than 234 yards of total offense against Michigan?", "Yes", "✗"
+
+★ sure thing (+1 if it wins) · ✓ points won · ✗ missed · *out*: team already eliminated

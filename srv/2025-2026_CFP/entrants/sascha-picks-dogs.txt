@@ -1,0 +1,25 @@
+**Sascha Picks Dogs**
+
+| Rank 14 of 27 · 9.5 pts · max 9.5
+| `All rankings <../rankings.html>`__
+
+.. csv-table::
+   :header: "#", "Game", "Pick", "Pts"
+   :class: entrant
+
+   "1", "CFP First Round (Oklahoma −1.5 vs. Alabama)", "Alabama", "✓ 2"
+   "2", "CFP First Round (Texas A&M −3.5 vs. Miami)", "Miami", "✓ 2.5"
+   "3", "CFP First Round (Ole Miss −17.5 vs. Tulane)", "Tulane", "✗"
+   "4", "CFP First Round (Oregon −21.5 vs. James Madison)", "James Madison", "✗"
+   "5", "CFP Quarterfinal (Cotton) (Ohio State vs. Miami)", "Miami", "✓ 3"
+   "6", "CFP Quarterfinal (Orange) (Texas Tech vs. Oregon)", "James Madison", "✗"
+   "7", "CFP Quarterfinal (Rose) (Indiana vs. Alabama)", "Alabama", "✗"
+   "8", "CFP Quarterfinal (Sugar) (Georgia vs. Ole Miss)", "Tulane", "✗"
+   "9", "CFP Semifinal (Fiesta) (Miami vs. Ole Miss)", "Tulane", "✗"
+   "10", "CFP Semifinal (Peach) (Oregon vs. Indiana)", "Alabama", "✗"
+   "11", "NATIONAL CHAMPIONSHIP (Indiana vs. Miami)", "Tulane", "out"
+   "B1", "How many TD's will Marcel Reed run for?", "0", "✓ 1"
+   "B2", "How many times will Carson Beck be sacked?", "1", "✗"
+   "B3", "Will JMU score more than 14 points?", "YES", "✓ 1"
+
+★ sure thing (+1 if it wins) · ✓ points won · ✗ missed · *out*: team already eliminated

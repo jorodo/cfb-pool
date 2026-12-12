@@ -1,10 +1,24 @@
 TODO:
 ~~~~~
 
- * Convert code to Python 3
+ * 2026-27, before sending the form (first game Tue Dec 15, 5:30 pm ET):
+   - input/2026-2027/season.toml: replace the placeholder `payment` line;
+     swap in your own 3 bonus questions; deadline is set to Dec 15 noon ET.
+   - Check the CFP bracket against the official one.  Seeds were inferred
+     from ESPN rankings (byes: Georgia, Utah, Notre Dame, Wake Forest).
+   - Then `make form` and run buildForm at script.google.com (README step 3).
 
- * Automate picks selection from participants (web form, Google forms?)
- 
- * Possibly use pandas instead of arrays.  I don't know it yet, but apparently
-   it is fitz for this kind of stuff.
+ * Before moving to the Linux box:
+   - Commit everything, including last season's uncommitted
+     input/2025-2026_CFP, _Non-CFP, and the bowlPickStrings files.
+   - `git config core.filemode false` clears the OneDrive mode-only changes.
+   - On Linux: `uv sync` (or `make PY=python3`).  No Python 2 or rst2html.
+   - Delete util/fill_out_bracket_picks.py (no longer needed).
 
+ * Done (Dec 2026): Python 3; Google Form picks (util/make_form.py +
+   util/parse_form.py); ESPN fetch of spreads and results; mobile-friendly
+   pages; regression tests (make check).
+
+ * Bonus answers are still entered by hand in bonusResults.csv.
+
+ * Possibly use pandas instead of arrays.

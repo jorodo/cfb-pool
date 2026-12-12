@@ -1,5 +1,6 @@
 .. csv-table:: 
-   :header: "ID", "Bowl Name", "Favorite", "Underdog", "Spread", #mamabear, Amanda, Bad New Bibby, Badgers, Bear in Law, Bugaroo, Gigi, MamaLonghorn, NIL, Sure Thing Shipley
+   :class: wide
+   :header: "ID", "Bowl Name", "Favorite", "Underdog", "Spread", "#mamabear", "Amanda", "Bad New Bibby", "Badgers", "Bear in Law", "Bugaroo", "Gigi", "MamaLonghorn", "NIL", "Sure Thing Shipley"
 
    "1", "National Championship", "Georgia", "TCU", "12.5", "2.0", "2.0", "0.0", "0.0", "0.0", "0.0", "2.0", "2.0", "0.0", "2.0"
    "B1", "Who will score the first touchdown?", " ", " ", " ", "1.0", "0.0", "0.0", "1.0", "1.0", "1.0", "1.0", "1.0", "1.0", "1.0"

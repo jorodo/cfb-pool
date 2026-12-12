@@ -1,0 +1,13 @@
+[project]
+name = "bowl-pool"
+version = "2026.12"
+description = "College football bowl pool: underdog-weighted scoring, rankings, and RST/HTML reports."
+requires-python = ">=3.11"
+dependencies = [
+    "numpy",
+    "matplotlib",
+    "docutils",
+]
+
+[tool.uv]
+package = false

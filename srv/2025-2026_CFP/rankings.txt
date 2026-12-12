@@ -1,0 +1,36 @@
+| *Final standings*
+| *Last bowl scored:  CFP Semifinal (Peach) (Oregon vs. Indiana)*
+
+.. csv-table::
+   :header: "#", "Entry", "Pts", "Max"
+   :class: rankings
+
+   "**1**", "`Down <entrants/down.html>`__", "**17.5**", "22.5"
+   "2", "`#MamaBear <entrants/mamabear.html>`__", "17", "22"
+   "**3**", "`Vibe-free since '73 <entrants/vibe-free-since-73.html>`__", "**16.5**", "21.5"
+   "**3**", "`Sherrone Moore's Bad Day <entrants/sherrone-moore-s-bad-day.html>`__", "**16.5**", "16.5"
+   "5", "`First Round SIL <entrants/first-round-sil.html>`__", "16", "16"
+   "**6**", "`Battered Austin Syndrome <entrants/battered-austin-syndrome.html>`__", "**14.5**", "14.5"
+   "7", "`Arandas legacy Year <entrants/arandas-legacy-year.html>`__", "14", "19"
+   "7", "`Eclipse <entrants/eclipse.html>`__", "14", "14"
+   "7", "`Not So New Guy <entrants/not-so-new-guy.html>`__", "14", "14"
+   "7", "`Upside <entrants/upside.html>`__", "14", "14"
+   "11", "`BlueOrRed <entrants/blueorred.html>`__", "12", "12"
+   "12", "`bugaroo <entrants/bugaroo.html>`__", "10", "10"
+   "12", "`Just Call Me Dr. <entrants/just-call-me-dr.html>`__", "10", "10"
+   "14", "`Barkside Ballers <entrants/barkside-ballers.html>`__", "9.5", "9.5"
+   "14", "`Sascha Picks Dogs <entrants/sascha-picks-dogs.html>`__", "9.5", "9.5"
+   "14", "`NoNND-Bo 2 <entrants/nonnd-bo-2.html>`__", "9.5", "9.5"
+   "14", "`Wisconsin shoud've been here <entrants/wisconsin-shoud-ve-been-here.html>`__", "9.5", "9.5"
+   "18", "`Dazed and Confoosballed <entrants/dazed-and-confoosballed.html>`__", "9", "9"
+   "19", "`Sierra LeCat Dowdle <entrants/sierra-lecat-dowdle.html>`__", "8.5", "8.5"
+   "19", "`Mama Dawg <entrants/mama-dawg.html>`__", "8.5", "8.5"
+   "19", "`Bearly Watching <entrants/bearly-watching.html>`__", "8.5", "8.5"
+   "19", "`Call Me An Optimist <entrants/call-me-an-optimist.html>`__", "8.5", "8.5"
+   "23", "`We Pay Players <entrants/we-pay-players.html>`__", "8", "8"
+   "24", "`NoNND-Bo 1 <entrants/nonnd-bo-1.html>`__", "7", "7"
+   "24", "`Game of Throws <entrants/game-of-throws.html>`__", "7", "7"
+   "26", "`Momma Longhorn <entrants/momma-longhorn.html>`__", "6", "6"
+   "**27**", "`The New Mendoza Line <entrants/the-new-mendoza-line.html>`__", "**3**", "3"
+
+*Max* is the most points an entry can still finish with.

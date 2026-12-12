@@ -1,38 +1,70 @@
 #
 # Makefile for bowl_pool
 # John R. Dowdle
-# Dec 30 2014
+# Dec 30 2014; Python 3 + season tools, December 2026
 #
+# Python runs through uv (pyproject.toml pins numpy, matplotlib, docutils);
+# override with `make PY=python3` on a machine with those installed.
+# main.py renders the HTML itself (docutils), so rst2html is not needed.
 #
+#   make test               score active pools  -> srv/test/   (preview)
+#   make site               score active pools  -> srv/
+#   make past               rebuild every pool, completed seasons too -> srv/
+#   make all                site, then copy srv/ to the GitHub Pages repo
+#   make check              regression + season round-trip tests
+#
+# Season workflow. A season (SEASON) holds the games and results; each pool
+# (POOL, e.g. 2026-2027_Family) has its own form, picks and standings:
+#   make fetch              ESPN bowls + spreads -> input/$(SEASON)/bowlResults.csv
+#   make form  POOL=...     Google Form script   -> input/$(POOL)/form/make_form.gs
+#   make forms              the form script for every pool of the season
+#   make picks POOL=...     form responses CSV   -> pick files (RESPONSES=path)
+#   make results            ESPN winners + CFP matchups -> bowlResults.csv
 #
 
-all:	
-	python2 main.py
-	rst2html srv/index.txt > srv/index.html
-	cp -r srv/* ~/code/jrd.spinodal.org/jorodo.github.io/bowl_pool/
+PY = uv run python
+SEASON = 2026-2027
+SEASONDIR = input/$(SEASON)
+POOLS = $(SEASON)_Family $(SEASON)_Dow $(SEASON)_Friends
+POOL = $(SEASON)_Family
+RESPONSES = input/$(POOL)/private/responses.csv
+SITE = ~/code/jrd.spinodal.org/jorodo.github.io/bowl_pool
 
-test:	
-	python2 main.py -d srv/test
-	rst2html srv/test/index.txt > srv/test/index.html
+all: site
+	cp -r srv/* $(SITE)/
 
-test-site:	
-	python2 main.py -d srv/test
-	rst2html srv/test/index.txt > srv/test/index.html
-	cp -r srv/test/* ~/code/jrd.spinodal.org/jorodo.github.io/bowl_pool/test/
+site:
+	$(PY) main.py
 
-test-site-2017-2018:	
-	cp input/2017-2018/bowlPicks.csv input/2017-2018/official/bowlPicks.csv
-	cp input/2017-2018/TPRPicks/bowlPicks.csv input/2017-2018/bowlPicks.csv
-	python2 main.py -d srv/test
-	rst2html srv/test/index.txt > srv/test/index.html
-	cp -r srv/test/* ~/code/jrd.spinodal.org/jorodo.github.io/bowl_pool/test/
-	cp input/2017-2018/official/bowlPicks.csv input/2017-2018/bowlPicks.csv
+past:
+	$(PY) main.py --all
 
+test:
+	$(PY) main.py -d srv/test
+
+test-site: test
+	cp -r srv/test/* $(SITE)/test/
+
+check:
+	$(PY) tests/run_tests.py
+
+fetch:
+	$(PY) util/fetch_espn.py $(SEASONDIR)
+
+form:
+	$(PY) util/make_form.py input/$(POOL)
+
+forms:
+	for p in $(POOLS); do $(PY) util/make_form.py input/$$p || exit 1; done
+
+picks:
+	$(PY) util/parse_form.py input/$(POOL) $(RESPONSES)
+
+results:
+	$(PY) util/update_results.py $(SEASONDIR)
+
+# Only the preview output: srv/ holds every past season's published pages.
 clean:
-	rm srv/*.*
-	rm -rf srv/test/*
+	rm -rf srv/test
 
-clobber:
-	rm *.pyc srv/*
-	rm -rf srv/*
-
+.PHONY: all site past test test-site check fetch form forms picks results clean

@@ -1,19 +1,25 @@
-| *Last updated:  2023-01-09 21:40:39*
+| *Final standings*
 | *Last bowl scored:  Rose Bowl (Utah vs. Penn State)*
 
-| 1. **Amanda 35.0**
-| 2. **GlamKam 31.25**
-| 3. **Sure Thing Shipley 30.0**
-| 4. Badgers 29.75
-| 5. Bugaroo 29.0
-| 6. #mamabear 28.25
-| 7. bopper 27.75
-| 8. MamaLonghorn 27.25
-| 8. NIL 27.25
-| 10. Bear-in-Law 26.75
-| 11. Bad News Bibby 25.75
-| 12. Aggie Austin 25.5
-| 13. blue orred 24.25
-| 14. W2D2 22.75
-| 15. D-bo 22.5
-| 16. **Gigi 17.0**
+.. csv-table::
+   :header: "#", "Entry", "Pts", "Max"
+   :class: rankings
+
+   "1", "`Amanda <entrants/amanda.html>`__", "35", "35"
+   "2", "`GlamKam <entrants/glamkam.html>`__", "31.25", "31.25"
+   "3", "`Sure Thing Shipley <entrants/sure-thing-shipley.html>`__", "30", "30"
+   "4", "`Badgers <entrants/badgers.html>`__", "29.75", "29.75"
+   "5", "`Bugaroo <entrants/bugaroo.html>`__", "29", "29"
+   "6", "`#mamabear <entrants/mamabear.html>`__", "28.25", "28.25"
+   "7", "`bopper <entrants/bopper.html>`__", "27.75", "27.75"
+   "8", "`MamaLonghorn <entrants/mamalonghorn.html>`__", "27.25", "27.25"
+   "8", "`NIL <entrants/nil.html>`__", "27.25", "27.25"
+   "10", "`Bear-in-Law <entrants/bear-in-law.html>`__", "26.75", "26.75"
+   "11", "`Bad News Bibby <entrants/bad-news-bibby.html>`__", "25.75", "25.75"
+   "12", "`Aggie Austin <entrants/aggie-austin.html>`__", "25.5", "25.5"
+   "13", "`blue orred <entrants/blue-orred.html>`__", "24.25", "24.25"
+   "14", "`W2D2 <entrants/w2d2.html>`__", "22.75", "22.75"
+   "15", "`D-bo <entrants/d-bo.html>`__", "22.5", "22.5"
+   "16", "`Gigi <entrants/gigi.html>`__", "17", "17"
+
+*Max* is the most points an entry can still finish with.

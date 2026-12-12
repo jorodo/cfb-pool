@@ -1,0 +1,29 @@
+**2025-2026_CFP Bowl Pool**
+
+| *Final standings*
+
+- `Rankings <rankings.html>`_ (`csv <rankings.csv>`__) — tap a name to see that entry's picks
+- `Results <results.html>`_ (`csv <results.csv>`__)
+- `Picks <picks.html>`_ (`csv <picks.csv>`__)
+
+Points trajectories
+~~~~~~~~~~~~~~~~~~~
+
+.. image:: pointsTrajectories.png
+   :alt: Points trajectories
+   :target: pointsTrajectories.png
+
+Rankings trajectories
+~~~~~~~~~~~~~~~~~~~~~
+
+.. image:: rankingsTrajectories.png
+   :alt: Rankings trajectories
+   :target: rankingsTrajectories.png
+
+Score distribution
+~~~~~~~~~~~~~~~~~~
+
+.. image:: scoresHistogram.png
+   :alt: Score distribution
+   :target: scoresHistogram.png
+

@@ -1,0 +1,25 @@
+**#MamaBear**
+
+| Rank 2 of 27 · 17 pts · max 22
+| `All rankings <../rankings.html>`__
+
+.. csv-table::
+   :header: "#", "Game", "Pick", "Pts"
+   :class: entrant
+
+   "1", "CFP First Round (Oklahoma −1.5 vs. Alabama)", "Alabama", "✓ 2"
+   "2", "CFP First Round (Texas A&M −3.5 vs. Miami)", "Texas A&M", "✗"
+   "3", "CFP First Round (Ole Miss −17.5 vs. Tulane)", "Ole Miss", "✓ 2"
+   "4", "CFP First Round (Oregon −21.5 vs. James Madison)", "Oregon", "✓ 2"
+   "5", "CFP Quarterfinal (Cotton) (Ohio State vs. Miami)", "Ohio State", "✗"
+   "6", "CFP Quarterfinal (Orange) (Texas Tech vs. Oregon)", "Texas Tech", "✗"
+   "7", "CFP Quarterfinal (Rose) (Indiana vs. Alabama)", "Indiana", "✓ 3"
+   "8", "CFP Quarterfinal (Sugar) (Georgia vs. Ole Miss)", "Ole Miss", "✓ 3"
+   "9", "CFP Semifinal (Fiesta) (Miami vs. Ole Miss)", "Ohio State", "✗"
+   "10", "CFP Semifinal (Peach) (Oregon vs. Indiana)", "Indiana", "✓ 4"
+   "11", "NATIONAL CHAMPIONSHIP (Indiana vs. Miami)", "Indiana", ""
+   "B1", "How many TD's will Marcel Reed run for?", "0", "✓ 1"
+   "B2", "How many times will Carson Beck be sacked?", "3", "✗"
+   "B3", "Will JMU score more than 14 points?", "NO", "✗"
+
+★ sure thing (+1 if it wins) · ✓ points won · ✗ missed · *out*: team already eliminated

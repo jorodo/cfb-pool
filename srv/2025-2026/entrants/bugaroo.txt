@@ -1,0 +1,55 @@
+**bugaroo**
+
+| Rank 16 of 27 · 28.75 pts · max 28.75
+| `All rankings <../rankings.html>`__
+
+.. csv-table::
+   :header: "#", "Game", "Pick", "Pts"
+   :class: entrant
+
+   "1", "MYRTLE BEACH BOWL (Western Michigan −4.5 vs. Kennesaw State)", "Kennesaw State", "✗"
+   "2", "UNION HOME MORTGAGE GASPARILLA BOWL (NC State −6 vs. Memphis)", "NC State", "✓ 1"
+   "3", "CFP First Round (Oklahoma −1.5 vs. Alabama)", "Alabama", "✓ 2"
+   "4", "CFP First Round (Texas A&M −3.5 vs. Miami)", "Texas A&M", "✗"
+   "5", "CFP First Round (Ole Miss −17.5 vs. Tulane)", "Ole Miss", "✓ 2"
+   "6", "CFP First Round (Oregon −21.5 vs. James Madison)", "Oregon", "✓ 2"
+   "7", "FAMOUS IDAHO POTATO BOWL (Utah State −3 vs. Washington State)", "Utah State", "✗"
+   "8", "BUSH'S BOCA RATON BOWL (Louisville −8.5 vs. Toledo)", "Louisville", "✓ 1"
+   "9", "NEW ORLEANS BOWL (Western Kentucky −4 vs. Southern Miss)", "Western Kentucky", "✓ 1"
+   "10", "SCOOTER'S COFFEE FRISCO BOWL (UNLV −4.5 vs. Ohio (Bobcats))", "UNLV", "✗"
+   "11", "SHERATON HAWAIʻI BOWL (California −1.5 vs. Hawaii)", "California", "✗"
+   "12", "GAMEABOVE SPORTS BOWL (Northwestern −10.5 vs. Central Michigan)", "Northwestern ★", "✓ 2"
+   "13", "RATE BOWL (Minnesota −2.5 vs. New Mexico)", "New Mexico", "✗"
+   "14", "FIRST RESPONDER BOWL (UTSA −8.5 vs. Florida International)", "UTSA", "✓ 1"
+   "15", "MILITARY BOWL (Pittsburgh −4.5 vs. East Carolina)", "Pittsburgh", "✗"
+   "16", "PINSTRIPE BOWL (Clemson −4.5 vs. Penn State)", "Clemson", "✗"
+   "17", "FENWAY BOWL (Army −6.5 vs. Uconn)", "Uconn", "✗"
+   "18", "SNOOP DOG ARIZONA BOWL (Fresno State −3.5 vs. Miami (OH))", "Fresno State", "✓ 1"
+   "19", "POP-TARTS BOWL (BYU −4.5 vs. Georgia Tech)", "Georgia Tech", "✗"
+   "20", "NEW MEXICO BOWL (North Texas −3.5 vs. San Diego State)", "North Texas", "✓ 1"
+   "21", "GATOR BOWL (Missouri −6.5 vs. Virginia)", "Missouri", "✗"
+   "22", "TEXAS BOWL (Houston −3 vs. LSU)", "LSU", "✗"
+   "23", "BIRMINGHAM BOWL (Georgia Southern −4 vs. Appalachain State)", "Georgia Southern", "✓ 1"
+   "24", "INDEPENDENCE BOWL (Louisiana Tech −6.5 vs. Coastal Carolina)", "Louisiana Tech", "✓ 1"
+   "25", "MUSIC CITY BOWL (Tennessee −4.5 vs. Illiniois)", "Tennessee", "✗"
+   "26", "ALAMO BOWL (USC −6.5 vs. TCU)", "USC", "✗"
+   "27", "RELIAQUEST BOWL (Vanderbilt −5.5 vs. Iowa)", "Vanderbilt", "✗"
+   "28", "SUN BOWL (Duke −1.5 vs. Arizona State)", "Duke", "✓ 1"
+   "29", "CITRUS BOWL (Texas −7.5 vs. Michigan)", "Texas", "✓ 1"
+   "30", "LAS VEGAS BOWL (Utah −16.5 vs. Nebraska)", "Utah ★", "✓ 2"
+   "31", "CFP Quarterfinal (Cotton) (Ohio State vs. Miami)", "Ohio State", "✗"
+   "32", "CFP Quarterfinal (Orange) (Texas Tech vs. Oregon)", "Texas Tech", "✗"
+   "33", "CFP Quarterfinal (Rose) (Indiana vs. Alabama)", "Indiana", "✓ 3"
+   "34", "CFP Quarterfinal (Sugar) (Georgia vs. Ole Miss)", "Georgia", "✗"
+   "35", "ARMED FORCES BOWL (Texas State −10.5 vs. Rice)", "Texas State ★", "✓ 2"
+   "36", "LIBERTY BOWL (Cincinnati −4.5 vs. Navy)", "Navy", "✓ 1.5"
+   "37", "DUKE'S MAYO BOWL (Mississippi State −2.5 vs. Wake Forest)", "Mississippi State", "✗"
+   "38", "HOLIDAY BOWL (Arizona −3 vs. SMU)", "SMU", "✓ 1.25"
+   "39", "CFP Semifinal (Fiesta) (Miami vs. Ole Miss)", "Ohio State", "✗"
+   "40", "CFP Semifinal (Peach) (Oregon vs. Indiana)", "Texas Tech", "✗"
+   "41", "NATIONAL CHAMPIONSHIP (Indiana vs. Miami)", "Texas Tech", "✗"
+   "B1", "How many TD's will Marcel Reed run for?", "2", "✗"
+   "B2", "How many times will Carson Beck be sacked?", "1", "✗"
+   "B3", "Will JMU score more than 14 points?", "YES", "✓ 1"
+
+★ sure thing (+1 if it wins) · ✓ points won · ✗ missed · *out*: team already eliminated

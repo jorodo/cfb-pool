@@ -1,0 +1,53 @@
+
+● You can test the form from start to finish without touching the real season files.
+
+  Test the Google Form
+
+  1. Build the form. Run make form, which writes input/2026-2027/form/make_form.gs. Then:
+     - Go to script.google.com and start a new project.
+     - Paste the file in, save, run buildForm and approve the prompt.
+     - The log shows two links: one for editing the form and one to send out.
+  2. Submit a few test entries. Open the link you'd send out and fill it in 2–3 times. Use different entry
+     names and try some edge cases:
+     - an underdog pick
+     - picking only 2 sure things (Google should block this, since it requires exactly 3)
+     - a bonus answer
+     - editing a response afterwards with the edit link from the confirmation email
+
+     The form collects email addresses, so each test needs an email address.
+  3. Check the parser against a copy, not the real season folder. make picks writes pick files into
+     input/2026-2027/. Download the responses CSV (Responses tab → Download responses (.csv)), then run:
+  cp -r input/2026-2027 tmp/formtest
+  uv run python util/parse_form.py tmp/formtest ~/Downloads/<responses>.csv
+  uv run python main.py -i tmp -p formtest -d tmp/srv
+     - parse_form.py should either write the pick files or list each problem it found.
+     - main.py builds a preview site in tmp/srv/formtest/, so you can see how the test entries display.
+     - Add --allow-late if you're testing after the deadline in season.toml.
+  4. Clean up before sending the real form. On the Responses tab, delete all responses. If you prefer, rebuild
+     the form with buildForm to get a fresh one. Delete tmp/formtest and tmp/srv too.
+
+  I haven't run these commands myself. Step 3 is the one worth watching: if parse_form.py complains about the
+  test entries, paste the output here.
+
+  Commit and push
+
+  Your command works for small changes later on:
+  git commit -am "notes" && git push origin master
+
+  It won't work for this first commit, though, because -a only picks up files git already tracks. All the new
+  files would be left out: pyproject.toml, uv.lock, bowlpool.css, CLAUDE.md, tests/, the new util/*.py scripts,
+  and input/2026-2027/. So this time:
+  git status                      # review what's there first
+  git add -A
+  git status                      # make sure nothing unwanted is staged
+  git commit -m "Python 3 port, ESPN spreads, form tools, mobile site"
+  git push origin master
+
+  Before you run git add -A, delete or ignore the scratch files so they don't get committed:
+  - tmp/
+  - srv/tests/
+  - .playwright-cli/
+  - util/2023-2024/*.old and util/2023-2024/input.bkup/
+
+  The private/ folders are already ignored, so names and emails stay out. I can tidy up those leftovers and add
+  them to .gitignore for you first if you like.

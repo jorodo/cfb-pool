@@ -1,0 +1,57 @@
+**Still a Beaver Believer**
+
+| Rank 59 of 71 · 27 pts · max 27
+| `All rankings <../rankings.html>`__
+
+.. csv-table::
+   :header: "#", "Game", "Pick", "Pts"
+   :class: entrant
+
+   "1", "New Orleans Bowl (Troy −6.5 vs. North Texas)", "Troy", "✓ 1"
+   "2", "Cure Bowl (Western Kentucky −6 vs. Georgia State)", "Georgia State", "✓ 1.5"
+   "3", "Las Vegas Bowl (Oregon −7.5 vs. Boise State)", "Boise State", "✓ 2"
+   "4", "New Mexico Bowl (Colorado State −5.5 vs. Marshall)", "Marshall", "✓ 1.5"
+   "5", "Camellia Bowl (Arkansas State −3.5 vs. Middle Tennessee State)", "Arkansas State", "✗"
+   "6", "Boca Raton Bowl (Florida Atlantic −22.5 vs. Akron)", "Florida Atlantic", "✓ 1"
+   "7", "Frisco Bowl (Southern Methodist −5 vs. Louisiana Tech)", "Southern Methodist", "✗"
+   "8", "Bahamas Bowl (Ohio −7.5 vs. Alabama Birmingham (UAB))", "Alabama Birmingham (UAB)", "✗"
+   "9", "Famous Idaho Potato Bowl (Wyoming −1 vs. Central Michigan)", "Central Michigan", "✗"
+   "10", "Gasparila Bowl (Temple −7 vs. Florida Internation (FIU))", "Temple", "✓ 1"
+   "11", "Birmingham Bowl (University South Florida (USF) −2.5 vs. Texas Tech)", "University South Florida (USF)", "✓ 1"
+   "12", "Armed Forces Bowl (San Diego State −7 vs. Army)", "Army", "✓ 1.5"
+   "13", "Dollar General Bowl (Toledo −7.5 vs. Appalachain State)", "Toledo", "✗"
+   "14", "Hawaii Bowl (Houston −2.5 vs. Fresno State)", "Fresno State", "✓ 1.25"
+   "15", "Heart of Dallas (Utah −7 vs. West Virginia)", "Utah", "✓ 1"
+   "16", "Quick Lane Bowl (Duke −4.5 vs. Northern Illinois)", "Duke", "✓ 1"
+   "17", "Cactus Bowl (Kansas State −2.5 vs. UCLA)", "Kansas State", "✓ 1"
+   "18", "Indpendence Bowl (Florida State −15.5 vs. Southern Miss)", "Florida State ★", "✓ 2"
+   "19", "New Era Pinstripe Bowl (Iowa −3 vs. Boston College)", "Boston College", "✗"
+   "20", "Foster Farms (Arizona −3.5 vs. Purdue)", "Arizona", "✗"
+   "21", "Texas Bowl (Missouri −3 vs. Texas)", "Missouri", "✗"
+   "22", "Military Bowl (Virginia −1.5 vs. Navy)", "Navy", "✓ 1"
+   "23", "Camping World Bowl (Oklahoma State −5.5 vs. Virginia Tech)", "Virginia Tech", "✗"
+   "24", "Alamo Bowl (Texas Christian (TCU) −2.5 vs. Stanford)", "Stanford", "✗"
+   "25", "Holiday Bowl (Washington State −3 vs. Michigan State)", "Washington State", "✗"
+   "26", "Belk Bowl (Wake Forest −3 vs. Texas A&M)", "Wake Forest", "✓ 1"
+   "27", "Sun Bowl (North Carolina State −6 vs. Arizona State)", "North Carolina State", "✓ 1"
+   "28", "Music City Bowl (Northwestern −7 vs. Kentucky)", "Northwestern ★", "✓ 2"
+   "29", "Arizona Bowl (New Mexico State −4 vs. Utah State)", "New Mexico State", "✓ 1"
+   "30", "Cotton Bowl (Ohio State −7 vs. Southern Cal (USC))", "Southern Cal (USC)", "✗"
+   "31", "TaxSlayer Bowl (Louisville −6.5 vs. Mississippi State)", "Louisville", "✗"
+   "32", "Liberty Bowl (Memphis −3.5 vs. Iowa State)", "Memphis", "✗"
+   "33", "Fiesta Bowl (Penn State −2.5 vs. Washington)", "Penn State", "✓ 2"
+   "34", "Orange Bowl (Wisconsin −6.5 vs. Miami)", "Miami", "✗"
+   "35", "Outback Bowl (Michigan −7.5 vs. South Carolina)", "Michigan ★", "✗"
+   "36", "Peach Bowl (Auburn −9.5 vs. University Central Florida (UCF))", "Auburn", "✗"
+   "37", "Citrus Bowl (Lousiana State (LSU) −3 vs. Notre Dame)", "Notre Dame", "✓ 1.25"
+   "38", "Rose Bowl (playoff semifinal) (Georgia −2 vs. Oklahoma)", "Oklahoma", "✗"
+   "39", "Sugar Bowl (playoff semifinal) (Alabama −2.5 vs. Clemson)", "Clemson", "✗"
+   "B1", "Who will win the National Championship game (2pts)?", "Oklahoma", "✗"
+   "B2", "Will South Carolina recover a Michigan fumble  in the Outback bowl?", "No", "✗"
+   "B3", "Will JT Barrett (Ohio State) score more touchdowns (running and passing (and receiving)) than Sam Donald (USC)?", "No", "✗"
+   "B4", "Will Dante Pettis have more than 20 yards in punt return yardage?", "No", "✓ 1"
+   "B5", "Will Clemson gain 345 yards of offense against Alabama?", "Yes", "✗"
+   "B6", "Will Baker Mayfield have more than 325 yards passing against Georgia?", "Yes", "✗"
+   "T1", "Tie Breaker:  How many points will be scored by all four teams total in the semifinal games", "120", ""
+
+★ sure thing (+1 if it wins) · ✓ points won · ✗ missed · *out*: team already eliminated
