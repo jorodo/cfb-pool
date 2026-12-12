@@ -1,0 +1,11 @@
+# The family pool. Games, points, bonus questions and tiebreakers come from
+# ../season.toml; keys set here override it.
+#
+# No entry fee: Lewis and John fund the charity donations, so the form and
+# the instruction sheet say nothing about money.
+
+season = "2026-2027"
+title = "2026-27 Family Bowl Pool"
+
+# Shown on the instruction sheet under Prizes.
+prize_note = "Prizes are donations to charity. See Lewis's email for the prizes and charities."

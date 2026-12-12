@@ -5,8 +5,8 @@
 // The execution log prints the edit link and the link to send to entrants.
 
 const POOL = {
-  "title": "2026-27 Bowl Pool: Dow co-workers Picks",
-  "description": "Picks due Tuesday, Dec 15, 12:00 pm ET. Send $10 per entry to John before the first game.\n\nPick the winner of every game (47 total).\n• A correct pick on the favorite earns the game's points: 1 per bowl, 2 for bowls Dec 31–Jan 2, and 2/3/4/5 for the playoff first round/quarterfinals/semifinals/championship.\n• A correct underdog pick earns more, by spread: <2: ×1, 2–4: ×1.25, 4–7.5: ×1.5, 7.5–10.5: ×2, 10.5–14: ×2.5, 14+: ×3.\n• Choose 3 sure things among the non-playoff bowls: +1 each if that pick wins.\n• Playoff: pick the whole bracket now, one page at a time. Each page offers only the teams you have advanced. Games after the first round have no spread.\n\n$10 per entry; the pot pays the top 3 (50% / 30% / 20%), ties split. You can edit your picks until the deadline using the link in your confirmation email.",
+  "title": "2026-27 Delinquents Bowl Pool Picks",
+  "description": "Picks due Tuesday, Dec 15, 12:00 pm ET. Send $10 per entry to John before the first game.\n\nPick the winner of every game (47 total).\n• A correct pick on the favorite earns the game's points: 1 per bowl, 2 for bowls Dec 31–Jan 2, and 2/3/4/5 for the playoff first round/quarterfinals/semifinals/championship.\n• A correct underdog pick earns more, by spread: <2: ×1, 2–4: ×1.25, 4–7.5: ×1.5, 7.5–10.5: ×2, 10.5–14: ×2.5, 14+: ×3.\n• Choose 3 sure things among the non-playoff bowls: +1 each if that pick wins.\n• Playoff: pick the whole bracket now, one page at a time. Each page offers only the teams you have advanced. Games after the first round have no spread.\n\nPrizes:\n• Bowls: the non-playoff bowls, your 3 sure things, and bonus questions B1, B4.\n• CFP: the playoff games, and bonus questions B2, B3, B5, B6, B7.\n• Combined: everything: every game, sure thing and bonus question.\n• Tiebreaker for CFP and Combined: total points scored by both teams in the CFP National Championship (closest guess wins).\n• Tiebreaker for Bowls: total points scored by both teams in the Citrus Bowl (Oklahoma vs. Wisconsin) (closest guess wins).\n\n$10 per entry. The pot is split among the prize winners: Bowls 25%, CFP 25%, Combined 50%. If the tiebreaker is tied too, the tied entries split that prize. You can edit your picks until the deadline using the link in your confirmation email.",
   "sections": [
     {
       "title": "Bowl games",
@@ -349,7 +349,7 @@ const POOL = {
   "bonus": [
     {
       "title": "B1. How many of the 36 non-playoff bowls will the underdog win?",
-      "help": "1 pt",
+      "help": "1 pt · counts toward Bowls and Combined",
       "choices": [
         "12 or fewer",
         "13-15",
@@ -360,7 +360,7 @@ const POOL = {
     },
     {
       "title": "B2. How many of the 4 CFP first-round games will the road team win?",
-      "help": "1 pt",
+      "help": "1 pt · counts toward CFP and Combined",
       "choices": [
         "0",
         "1",
@@ -371,11 +371,62 @@ const POOL = {
     },
     {
       "title": "B3. Will the national championship be decided by 7 points or fewer?",
-      "help": "1 pt",
+      "help": "1 pt · counts toward CFP and Combined",
       "choices": [
         "Yes",
         "No"
       ]
+    },
+    {
+      "title": "B4. Will USC hold Ole Miss to under 434.5 total offensive yards? (Las Vegas Bowl)",
+      "help": "1 pt · counts toward Bowls and Combined",
+      "choices": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "title": "B5. How many times will Arch Manning be sacked vs. Boise State? (CFP first round)",
+      "help": "1 pt · counts toward CFP and Combined",
+      "choices": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4 or more"
+      ]
+    },
+    {
+      "title": "B6. How many touchdowns will Gio Lopez score in the CFP Quarterfinal? (Rose Bowl)",
+      "help": "1 pt · counts toward CFP and Combined",
+      "choices": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4 or more"
+      ]
+    },
+    {
+      "title": "B7. How many quarters will Georgia shut out their opponent in the CFP Quarterfinal? (Peach Bowl)",
+      "help": "1 pt · counts toward CFP and Combined",
+      "choices": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    }
+  ],
+  "tiebreakers": [
+    {
+      "title": "T1. Tiebreaker: Total points scored by both teams in the CFP National Championship",
+      "help": "A whole number. Used only to break a tie on points: the closest guess wins."
+    },
+    {
+      "title": "T2. Tiebreaker: Total points scored by both teams in the Citrus Bowl (Oklahoma vs. Wisconsin)",
+      "help": "A whole number. Used only to break a tie on points: the closest guess wins."
     }
   ],
   "bracket": [
@@ -2608,7 +2659,7 @@ function buildForm() {
     });
   });
 
-  form.addPageBreakItem().setTitle('Sure things and bonus questions');
+  form.addPageBreakItem().setTitle('Sure things, bonus questions and tiebreakers');
   const st = form.addCheckboxItem().setTitle(POOL.sureThings.title)
       .setHelpText(POOL.sureThings.help)
       .setChoiceValues(POOL.sureThings.choices).setRequired(true);
@@ -2619,6 +2670,13 @@ function buildForm() {
   POOL.bonus.forEach(function (q) {
     form.addMultipleChoiceItem().setTitle(q.title).setHelpText(q.help)
         .setChoiceValues(q.choices).setRequired(true);
+  });
+
+  POOL.tiebreakers.forEach(function (q) {
+    form.addTextItem().setTitle(q.title).setHelpText(q.help).setRequired(true)
+        .setValidation(FormApp.createTextValidation()
+            .setHelpText('Enter a whole number, e.g. 52.')
+            .requireWholeNumber().build());
   });
 
   // The playoff bracket: one section per step and per combination of earlier

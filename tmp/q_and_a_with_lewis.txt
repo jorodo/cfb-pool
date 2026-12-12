@@ -1,0 +1,36 @@
+
+Thoughts/responses:
+
+1. Lets have a family exclusive bracket.  I'll send an email to the family detailing prizes, charities, etc. like normal.  You can follow-up with the google sheet link and applicable instructions (you will need to remove the $10/bracket and pool instructions)
+
+2. I have no preference on when the spreads are frozen
+
+3. Should we include a tiebreaker question? JRD: Yes.  probably total points scored in the CFP final for the overall and CFP tiebreaker.  something else for the bowls.
+
+4. Other than a change with how the CFP picks are scored/tracked, is the scoring system essentially the same as it has been in the past?  JRD:  yes, same scoring, will be explained on the master .pdf description sheet.
+
+5. Can you easily provide the following:
+
+Max points for regular bowl games if all favorites are selected
+Max points for regular bowl games if all underdogs are selected
+Max CFP points if all correct CFP picks are made
+
+JRD: yes, we can list these totals on the master .pdf description sheet.
+
+6. Can you work in these bonus questions and confirm that these would bring us to a total of 10 max points for sure thing/bonuses.
+
+Will USC hold Ole Miss to under 434.5 total offensive yards?
+
+How many times will Arch Manning be sacked vs. Boise State?
+
+How many touchdowns will Gio Lopez score in the CFP Quarterfinal?
+
+How many quarters will Georgia shut out their opponent in the CFP Quarterfinal?
+
+7. Will this system be able to provide updated dashboards if desired?  I can't remember all the details included in Connie's dashboards last year, but I remember liking them :)
+
+JRD:  yes, let me know the details.  but also, connie, take charge here too.  I think folks preferred the spreadsheet stuff.
+
+8. If Connie is able, should we build out her system as a double check on scoring like you did last year?
+
+yes for sure.  most folks like excel more.  i'm the only one that loathes the main MS office products (word, powerpoint, excel).

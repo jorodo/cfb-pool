@@ -13,10 +13,12 @@ Windows copy is for development and previews.
 - `util/common.py`: the column layout of `bowlResults.csv`. It has no header row.
   `bowl_pool.py` reads columns 1-7; the utilities use 8-11.
 - `input/<season>/season.toml`: points, entry fee, payouts, deadline, bonus
-  questions. From 2026-27 a season has several pools (`input/<season>_<Pool>/`),
-  each a season.toml naming the season plus its own form, picks and pages.
-  Games, results and bonus answers live once, in the season folder
-  (`common.games_dir`).
+  questions, prizes, tiebreakers. From 2026-27 a season has pools as
+  subfolders (`input/2026-2027/family/`, `.../delinquents/`), each a
+  season.toml naming the season plus its own form, sheet, picks and pages.
+  Games, results, bonus and tiebreaker answers live once, in the season
+  folder (`common.games_dir`). Each `[[prize]]` (bowls, cfp, combined) gets its
+  own standings, built by `main.py` from filtered copies of the pool's inputs.
 
 ## Build
 
@@ -35,6 +37,8 @@ make check                                        # tests; run after any change
 - `make clean` only removes `srv/test/`. `srv/<season>/` holds the published
   pages of past seasons. `make site` skips completed seasons; `make past`
   rebuilds them (layout changes only; `make check` pins their scores).
+- TeX Live is in Cygwin: `make sheets` builds the instruction PDFs with
+  `/c/cygwin64/bin` on the PATH (it calls `pdftex -fmt=pdflatex`).
 - Shell quirk: an `rtk` hook rewrites `grep`/`head`/`find`. Use the Grep/Glob
   tools, or `command -p grep`.
 
@@ -52,14 +56,18 @@ make check                                        # tests; run after any change
   which is how bracket picks made before a matchup existed score correctly.
   `bowlPicks.csv` is written only for older tools.
 - **Names and emails stay private.** Form responses and `entrants.csv` live in
-  `input/<season>/private/`, which is git-ignored. Only entry names are
+  `input/<pool>/private/`, which is git-ignored (`input/**/private/`). Only entry names are
   published.
 - The form and the parser share their question titles through `util/common.py`
-  (`game_title`, `bonus_title`, `sure_thing_title`, `bracket_title`). Change
+  (`game_title`, `bonus_title`, `sure_thing_title`, `bracket_title`,
+  `tiebreak_title`). Change
   them together, then rebuild the form. The playoff is a bracket built from
   branching sections (`bracket_sections`); the parser rejects any entry whose
   picks are not a consistent bracket.
-- **Unlisted pools** (`unlisted = true`) are off the front page and noindex,
+- **Unlisted pools** (`unlisted = true`) are off the season page and noindex,
   not private: the URL is the only protection.
+- **The Family pool never mentions money** (no fee; Lewis and John fund the
+  donations privately). Keep fee and payout wording conditional on
+  `entry_fee`.
 - Keep the site simple: RST in, HTML out, one stylesheet, no JavaScript. Check
   pages at a phone width (390 px) after layout changes.

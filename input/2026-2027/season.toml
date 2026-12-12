@@ -1,16 +1,17 @@
-# 2026-2027 bowl pool settings.
+# 2026-2027 bowl pool settings, shared by every pool this season.
+#
+# Each pool is a subfolder (family/, delinquents/) with its own season.toml
+# that sets `season = "2026-2027"` and overrides what differs (title, fee,
+# payouts, payment). Games, results, bonus and tiebreaker answers live here.
 #
 # util/fetch_espn.py uses [espn] and [points] to write bowlResults.csv.
-# util/make_form.py uses everything here to write the Google Form script.
-# util/parse_form.py uses [bonus] to write bonusResults.csv.
+# util/make_form.py and util/make_sheet.py use everything here.
+# util/parse_form.py uses [[bonus]] and [[tiebreaker]].
 
 name = "2026-2027"
 title = "2026-27 Bowl Pool"
-entry_fee = 10                 # dollars per entry
-payouts = [0.50, 0.30, 0.20]   # share of the pot for 1st, 2nd, 3rd; ties split the combined places
 picks_due = "Tuesday, Dec 15, 12:00 pm ET"   # shown on the form; first game kicks off Dec 15, 5:30 pm ET
 picks_due_iso = "2026-12-15T12:00:00-05:00"  # parse_form.py flags entries submitted after this
-payment = "Send $10 per entry to John before the first game."   # shown on the form; edit me
 sure_things = 3                # exactly this many, non-CFP bowls only; +1 each if the pick wins
 
 [espn]
@@ -25,15 +26,40 @@ cfp_quarterfinal = 3
 cfp_semifinal = 4
 cfp_championship = 5
 
+# Three prizes, each with its own standings. `games` is BOWL (non-playoff
+# bowls), CFP (the playoff) or ALL. Sure things count with their bowls; a
+# bonus question counts toward the prize it names and toward combined.
+# `tiebreaker` names a [[tiebreaker]] below: among entries tied on points,
+# the guess closest to the answer ranks first.
+
+[[prize]]
+id = "bowls"
+title = "Bowls"
+games = "BOWL"
+tiebreaker = "T2"
+
+[[prize]]
+id = "cfp"
+title = "CFP"
+games = "CFP"
+tiebreaker = "T1"
+
+[[prize]]
+id = "combined"
+title = "Combined"
+games = "ALL"
+tiebreaker = "T1"
+
 # Bonus questions are multiple choice, so the answers parse exactly.
 # `after_game` is the game number (row ID in bowlResults.csv) after which the
-# answer is known; the trajectory plots add the points at that game.
-# Edit freely before running `make form`.
+# answer is known: the question is scored, and added to the plots, from then.
+# 3 sure things + 7 bonus points = 10 points outside the game picks.
 
 [[bonus]]
 id = "B1"
 question = "How many of the 36 non-playoff bowls will the underdog win?"
 points = 1
+prize = "bowls"
 after_game = "last-bowl"
 choices = ["12 or fewer", "13-15", "16-18", "19-21", "22 or more"]
 
@@ -41,6 +67,7 @@ choices = ["12 or fewer", "13-15", "16-18", "19-21", "22 or more"]
 id = "B2"
 question = "How many of the 4 CFP first-round games will the road team win?"
 points = 1
+prize = "cfp"
 after_game = "last-cfp-first-round"
 choices = ["0", "1", "2", "3", "4"]
 
@@ -48,5 +75,51 @@ choices = ["0", "1", "2", "3", "4"]
 id = "B3"
 question = "Will the national championship be decided by 7 points or fewer?"
 points = 1
+prize = "cfp"
 after_game = "championship"
 choices = ["Yes", "No"]
+
+[[bonus]]
+id = "B4"
+question = "Will USC hold Ole Miss to under 434.5 total offensive yards? (Las Vegas Bowl)"
+points = 1
+prize = "bowls"
+after_game = 36
+choices = ["Yes", "No"]
+
+[[bonus]]
+id = "B5"
+question = "How many times will Arch Manning be sacked vs. Boise State? (CFP first round)"
+points = 1
+prize = "cfp"
+after_game = 8
+choices = ["0", "1", "2", "3", "4 or more"]
+
+[[bonus]]
+id = "B6"
+question = "How many touchdowns will Gio Lopez score in the CFP Quarterfinal? (Rose Bowl)"
+points = 1
+prize = "cfp"
+after_game = 40
+choices = ["0", "1", "2", "3", "4 or more"]
+
+[[bonus]]
+id = "B7"
+question = "How many quarters will Georgia shut out their opponent in the CFP Quarterfinal? (Peach Bowl)"
+points = 1
+prize = "cfp"
+after_game = 39
+choices = ["0", "1", "2", "3", "4"]
+
+# Tiebreakers: a whole-number guess on the form; enter the answer in
+# tiebreakResults.csv (this folder) when the game is final.
+
+[[tiebreaker]]
+id = "T1"
+question = "Total points scored by both teams in the CFP National Championship"
+after_game = "championship"
+
+[[tiebreaker]]
+id = "T2"
+question = "Total points scored by both teams in the Citrus Bowl (Oklahoma vs. Wisconsin)"
+after_game = 41

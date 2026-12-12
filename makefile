@@ -14,10 +14,11 @@
 #   make check              regression + season round-trip tests
 #
 # Season workflow. A season (SEASON) holds the games and results; each pool
-# (POOL, e.g. 2026-2027_Family) has its own form, picks and standings:
+# (POOL, e.g. 2026-2027/family) has its own form, picks and standings:
 #   make fetch              ESPN bowls + spreads -> input/$(SEASON)/bowlResults.csv
 #   make form  POOL=...     Google Form script   -> input/$(POOL)/form/make_form.gs
 #   make forms              the form script for every pool of the season
+#   make sheets             instruction sheet (.tex, and .pdf if pdflatex) -> input/$(POOL)/sheet/
 #   make picks POOL=...     form responses CSV   -> pick files (RESPONSES=path)
 #   make results            ESPN winners + CFP matchups -> bowlResults.csv
 #
@@ -25,8 +26,8 @@
 PY = uv run python
 SEASON = 2026-2027
 SEASONDIR = input/$(SEASON)
-POOLS = $(SEASON)_Family $(SEASON)_Dow $(SEASON)_Friends
-POOL = $(SEASON)_Family
+POOLS = $(SEASON)/family $(SEASON)/delinquents
+POOL = $(SEASON)/family
 RESPONSES = input/$(POOL)/private/responses.csv
 SITE = ~/code/jrd.spinodal.org/jorodo.github.io/bowl_pool
 
@@ -57,6 +58,9 @@ form:
 forms:
 	for p in $(POOLS); do $(PY) util/make_form.py input/$$p || exit 1; done
 
+sheets:
+	for p in $(POOLS); do $(PY) util/make_sheet.py input/$$p || exit 1; done
+
 picks:
 	$(PY) util/parse_form.py input/$(POOL) $(RESPONSES)
 
@@ -67,4 +71,4 @@ results:
 clean:
 	rm -rf srv/test
 
-.PHONY: all site past test test-site check fetch form forms picks results clean
+.PHONY: all site past test test-site check fetch form forms sheets picks results clean

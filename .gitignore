@@ -11,5 +11,5 @@ __pycache__/
 .venv/
 .playwright-cli/
 # names and emails from the pick form; raw ESPN downloads
-input/*/private/
+input/**/private/
 input/*/espn/

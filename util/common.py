@@ -36,10 +36,11 @@ def _own_toml(folder):
 def load_season(folder):
     """Settings for a season folder or a pool folder.
 
-    A pool (one of several groups playing the same season) has its own
-    folder whose season.toml names the season, `season = "2026-2027"`. The
-    season's settings are the defaults and the pool's keys override them
-    (title, entry_fee, payouts, payment, unlisted, highlight, ...).
+    A pool (one of several groups playing the same season) is a subfolder
+    of the season, input/2026-2027/family/, whose season.toml names the
+    season, `season = "2026-2027"`. The season's settings are the defaults
+    and the pool's keys override them (title, entry_fee, payouts, payment,
+    unlisted, highlight, ...).
     """
     own = _own_toml(folder)
     if "season" not in own:
@@ -48,20 +49,101 @@ def load_season(folder):
 
 
 def games_dir(folder):
-    """The folder holding bowlResults.csv, dogScoreBonus.csv and bonusResults.csv.
+    """The folder holding bowlResults.csv, dogScoreBonus.csv, bonusResults.csv
+    and tiebreakResults.csv.
 
     A pool shares these with its season, so a result entered once counts in
-    every pool.
+    every pool. The season is the pool's parent folder (or, for an older
+    layout, a sibling folder of that name).
     """
+    folder = Path(folder)
     own = _own_toml(folder)
-    return Path(folder).parent / own["season"] if "season" in own else Path(folder)
+    if "season" not in own:
+        return folder
+    return folder.parent if folder.parent.name == own["season"] else folder.parent / own["season"]
 
 
 def season_pools(season_dir):
-    """The pool folders that play this season (siblings naming it in season.toml)."""
+    """The pool folders that play this season (subfolders naming it in season.toml)."""
     season_dir = Path(season_dir)
-    return sorted(d for d in season_dir.parent.iterdir()
+    if not season_dir.is_dir():
+        return []
+    return sorted(d for d in season_dir.iterdir()
                   if d.is_dir() and _own_toml(d).get("season") == season_dir.name)
+
+
+# ---- prizes and tiebreakers ----------------------------------------------
+#
+# A season can award separate prizes on subsets of the games, each with its
+# own standings page: e.g. "bowls" (the non-playoff bowls), "cfp" (the
+# playoff) and "combined" (everything). Sure things are bowl picks, so they
+# count wherever their bowl does; each bonus question names its prize.
+
+def prize_game_ids(games, prize):
+    """Ids of the games a prize scores: prize["games"] is BOWL, CFP or ALL."""
+    which = prize.get("games", "ALL")
+    if which == "BOWL":
+        return [g["id"] for g in games if g["round"] == "BOWL"]
+    if which == "CFP":
+        return [g["id"] for g in games if g["round"] in CFP_ROUNDS]
+    return [g["id"] for g in games]
+
+
+def prize_has_bonus(prize, bonus):
+    """Does this bonus question count toward this prize? Combined counts all."""
+    return prize.get("games", "ALL") == "ALL" or bonus.get("prize") == prize["id"]
+
+
+def prize_lines(season):
+    """One plain-text line per prize: what it counts."""
+    bonus = season.get("bonus", [])
+    out = []
+    for p in season.get("prize", []):
+        ids = [b["id"] for b in bonus if prize_has_bonus(p, b)]
+        which = p.get("games", "ALL")
+        if which == "BOWL":
+            what = f"the non-playoff bowls, your {season['sure_things']} sure things"
+        elif which == "CFP":
+            what = "the playoff games"
+        else:
+            what = "everything: every game, sure thing and bonus question"
+            ids = []
+        if ids:
+            what += f", and bonus questions {', '.join(ids)}"
+        out.append(f"{p['title']}: {what}.")
+    return out
+
+
+def money_line(season):
+    """The entry fee and how the pot is split, or '' for a pool without a fee."""
+    fee = season.get("entry_fee")
+    if not fee:
+        return ""
+    pay = season.get("payouts") or {}
+    if isinstance(pay, dict):
+        split = ", ".join(f"{p['title']} {round(100 * pay.get(p['id'], 0))}%"
+                          for p in season.get("prize", []))
+        return (f"${fee} per entry. The pot is split among the prize winners: {split}. "
+                "If the tiebreaker is tied too, the tied entries split that prize.")
+    shares = " / ".join(f"{round(100 * x)}%" for x in pay)
+    return f"${fee} per entry; the pot pays the top {len(pay)} ({shares}), ties split."
+
+
+def tiebreak_title(t):
+    return f"{t['id']}. Tiebreaker: {t['question']}"
+
+
+def read_tiebreak_answers(season_dir):
+    """{tiebreaker id: number or None} from tiebreakResults.csv (id, question, answer)."""
+    path = Path(season_dir) / "tiebreakResults.csv"
+    out = {}
+    if path.exists():
+        with open(path, encoding="utf-8-sig", newline="") as f:
+            for r in csv.reader(f):
+                if r and r[0].strip():
+                    a = r[2].strip() if len(r) > 2 else ""
+                    out[r[0].strip()] = float(a) if a not in ("", "None") else None
+    return out
 
 
 def read_games(path):
@@ -275,6 +357,8 @@ def resolve_after_game(games, key):
     """Map a season.toml `after_game` value to a game id."""
     if isinstance(key, int):
         return key
+    if isinstance(key, str) and key.isdigit():
+        return int(key)
     if key == "last-bowl":
         return max(g["id"] for g in games if g["round"] == "BOWL")
     if key == "last-cfp-first-round":

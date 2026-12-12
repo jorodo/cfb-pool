@@ -24,8 +24,8 @@ from datetime import datetime
 from pathlib import Path
 
 from common import (bonus_title, bracket_sections, bracket_steps, bracket_title, dog_multiplier,
-                    fmt_spread, game_title, games_dir, load_season, pick_choices,
-                    read_dog_bonus, read_games, sure_thing_title)
+                    fmt_spread, game_title, games_dir, load_season, money_line, pick_choices,
+                    prize_lines, read_dog_bonus, read_games, sure_thing_title, tiebreak_title)
 
 ROUND_NAMES = {"R1": "first round", "QF": "quarterfinal", "SF": "semifinal",
                "NC": "championship"}
@@ -63,8 +63,7 @@ def rules(season, games, table):
     bands = ", ".join(
         f"{'<' + fmt_spread(hi_) if lo_ == 0 else (fmt_spread(lo_) + '+' if hi_ == float('inf') else fmt_spread(lo_) + '–' + fmt_spread(hi_))}: ×{pts(m)}"
         for lo_, hi_, m in table)
-    shares = " / ".join(f"{round(100 * x)}%" for x in season["payouts"])
-    return "\n".join([
+    lines = [
         f"Picks due {season['picks_due']}. {season.get('payment', '')}".strip(),
         "",
         f"Pick the winner of every game ({len(games)} total).",
@@ -77,11 +76,18 @@ def rules(season, games, table):
         "+1 each if that pick wins.",
         "• Playoff: pick the whole bracket now, one page at a time. Each page offers only the "
         "teams you have advanced. Games after the first round have no spread.",
-        "",
-        f"${season['entry_fee']} per entry; the pot pays the top {len(season['payouts'])} "
-        f"({shares}), ties split. You can edit your picks until the deadline using the link "
-        "in your confirmation email.",
-    ])
+    ]
+    if season.get("prize"):
+        lines += ["", "Prizes:"] + [f"• {line}" for line in prize_lines(season)]
+    for t in season.get("tiebreaker", []):
+        users = [x["title"] for x in season.get("prize", []) if x.get("tiebreaker") == t["id"]]
+        lines.append(f"• Tiebreaker for {' and '.join(users) or 'ties'}: {t['question'][:1].lower() + t['question'][1:]}"
+                     " (closest guess wins).")
+    lines.append("")
+    money = money_line(season)
+    lines.append((money + " " if money else "") + "You can edit your picks until the deadline "
+                 "using the link in your confirmation email.")
+    return "\n".join(lines)
 
 
 def bracket_payload(games, table):
@@ -101,6 +107,12 @@ def bracket_payload(games, table):
                     "question": bracket_title(games, step),
                     "choices": [{"label": label, "next": nxt} for label, _, nxt in s["options"]]})
     return out
+
+
+def bonus_help(season, b):
+    unit = "pt" if float(b["points"]) == 1 else "pts"
+    prize = next((x["title"] for x in season.get("prize", []) if x["id"] == b.get("prize")), None)
+    return f"{pts(b['points'])} {unit}" + (f" · counts toward {prize} and Combined" if prize else "")
 
 
 def build_payload(season_dir):
@@ -125,8 +137,11 @@ def build_payload(season_dir):
                        "count": season["sure_things"],
                        "help": "Your pick in each of these bowls earns +1 if it wins.",
                        "choices": [game_title(g) for g in games if g["round"] == "BOWL"]},
-        "bonus": [{"title": bonus_title(b), "help": f"{pts(b['points'])} pt",
+        "bonus": [{"title": bonus_title(b), "help": bonus_help(season, b),
                    "choices": b["choices"]} for b in season.get("bonus", [])],
+        "tiebreakers": [{"title": tiebreak_title(t),
+                         "help": "A whole number. Used only to break a tie on points: the "
+                                 "closest guess wins."} for t in season.get("tiebreaker", [])],
         "bracket": bracket,
     }
     return payload
@@ -164,7 +179,7 @@ function buildForm() {
     });
   });
 
-  form.addPageBreakItem().setTitle('Sure things and bonus questions');
+  form.addPageBreakItem().setTitle('Sure things, bonus questions and tiebreakers');
   const st = form.addCheckboxItem().setTitle(POOL.sureThings.title)
       .setHelpText(POOL.sureThings.help)
       .setChoiceValues(POOL.sureThings.choices).setRequired(true);
@@ -175,6 +190,13 @@ function buildForm() {
   POOL.bonus.forEach(function (q) {
     form.addMultipleChoiceItem().setTitle(q.title).setHelpText(q.help)
         .setChoiceValues(q.choices).setRequired(true);
+  });
+
+  POOL.tiebreakers.forEach(function (q) {
+    form.addTextItem().setTitle(q.title).setHelpText(q.help).setRequired(true)
+        .setValidation(FormApp.createTextValidation()
+            .setHelpText('Enter a whole number, e.g. 52.')
+            .requireWholeNumber().build());
   });
 
   // The playoff bracket: one section per step and per combination of earlier

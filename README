@@ -7,19 +7,26 @@ Setup (Python 3 via uv):  `uv sync`, then `make check` to run the tests.
 Season workflow
 ---------------
 
-A season (input/<season>/) holds the games, spreads, results and bonus
-answers.  Several pools can play the same season (family, co-workers,
-friends): each pool is its own folder, input/<season>_<Pool>/, with a short
-season.toml that names the season (`season = "2026-2027"`) and overrides any
-setting (title, entry_fee, payouts, payment).  Each pool gets its own form,
-picks and standings page; results are entered once, in the season.  A pool
-with `unlisted = true` is left off the front page and marked noindex, but
-anyone with its link can open it, so give it a folder name that is hard to
-guess.
+A season (input/<season>/) holds the games, spreads, results, and bonus and
+tiebreaker answers.  Several pools can play the same season: each pool is a
+subfolder, e.g. input/2026-2027/family/ and input/2026-2027/delinquents/,
+with a short season.toml that names the season (`season = "2026-2027"`) and
+overrides any setting (title, entry_fee, payouts, payment, prize_note).  Each
+pool gets its own form, instruction sheet, picks and pages; results are
+entered once, in the season.
+
+A season's [[prize]] entries split each pool into separate standings, e.g.
+bowls (non-playoff bowls and sure things), cfp (the playoff) and combined
+(everything); each bonus question names the prize it counts toward, and each
+prize can name a [[tiebreaker]] (closest guess wins among entries tied on
+points).  The site nests the same way: srv/2026-2027/ links the pools,
+srv/2026-2027/family/ links its prizes, srv/2026-2027/family/bowls/ is one
+prize's standings.  A pool with `unlisted = true` is left off the season page
+and marked noindex, but anyone with its link can open it.
 
  1. Make input/<season>/ with season.toml (copy last year's and edit) and
-    dogScoreBonus.csv, and a folder per pool.  Add the pools to BOWL_POOLS in
-    main.py, and set SEASON and POOLS in the makefile.
+    dogScoreBonus.csv, and a subfolder per pool.  Add the season to
+    BOWL_POOLS in main.py, and set SEASON and POOLS in the makefile.
 
  2. `make fetch`: ESPN bowls, kickoffs, and spreads go to bowlResults.csv.
     Check the CFP bracket it prints against the official one, and the point
@@ -41,12 +48,15 @@ guess.
     `make picks POOL=<pool>`.  It validates every answer, including that each
     bracket is consistent, and writes the pick files; if anything is wrong it
     lists the problems and writes nothing.  `make test` previews the site in
-    srv/test/.
+    srv/test/.  `make sheets` writes each pool's instruction sheet,
+    input/<pool>/sheet/instructions.tex and .pdf (scoring, prizes, bonus
+    questions, point totals, and every game with its spread and points).
 
  5. During the season: `make results` fills in winners (and CFP matchups)
     from ESPN, then `make site` (or `make all` to publish).  Bonus answers go
     in the season's bonusResults.csv by hand (replace None with the winning
-    choice).
+    choice), and tiebreaker answers in its tiebreakResults.csv (replace None
+    with the number).
 
 `make past` rebuilds every pool, completed seasons included, after a change
 to the page layout.  `make check` confirms their scores still match.

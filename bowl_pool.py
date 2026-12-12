@@ -121,6 +121,11 @@ class BowlPool():
         self._dogScoreFileName = os.path.join(input_dir,dogScoreFileName)
         self._highlightList = highlightList
         self._final = False   # completed season: say so instead of a rebuild timestamp
+        self._keepIds = False  # number games by column 1 of bowlResults.csv, not 1..n
+        self._idList = []
+        # Tiebreaker: (question, answer or None, {entry: guess}). Among entries
+        # tied on points, the guess closest to the answer ranks first.
+        self._tiebreak = None
         self._nBowls = None
         self._nBonus = None
         self._nTeams = None
@@ -173,6 +178,7 @@ class BowlPool():
     def _parseResultsFile(self):
         """Load the bowl info and results (columns 1-7; extras are ignored)."""
         for i, line_data in enumerate(_readRows(self._bowlResultsFileName)):
+            self._idList.append(line_data[0])
             self._bowlList.append(line_data[1])
             self._spreadList.append(float(line_data[2]))
             self._favList.append(line_data[3])
@@ -310,6 +316,16 @@ class BowlPool():
                 if pick not in [fav,dog]:
                     self._validPicksArray[i,j] = 0
         
+    def _gameId(self, i):
+        return self._idList[i] if self._keepIds else i + 1
+
+    def _tiebreakDistance(self, teamName):
+        """How far the entry's tiebreaker guess is from the answer (0 if unused)."""
+        if not self._tiebreak or self._tiebreak[1] is None:
+            return 0.
+        guess = self._tiebreak[2].get(teamName)
+        return abs(guess - self._tiebreak[1]) if guess is not None else float('inf')
+
     def _rankTeams(self):
         results_list = []
         for j in range(self._nTeams):
@@ -317,17 +333,22 @@ class BowlPool():
             results_list.append((teamName,self._scoreTotals[j]))
 
         self._sortedScoresList = sorted(results_list, key=itemgetter(1), reverse=True)
+        if self._tiebreak and self._tiebreak[1] is not None:
+            self._sortedScoresList.sort(key=lambda t: (-t[1], self._tiebreakDistance(t[0])))
         rank = 1
         pvsScore = 0.
+        pvsDist = 0.
         self._rankingsList = [None for i in range(self._nTeams)]
         for i in range(self._nTeams):
             teamName = self._sortedScoresList[i][0]
             teamIndex = self._getTeamIndex(teamName)
             score = self._sortedScoresList[i][1]
+            dist = self._tiebreakDistance(teamName)
             if i > 0:
-                if score < pvsScore: rank = i+1
+                if score < pvsScore or dist > pvsDist: rank = i+1
             self._rankingsList[teamIndex] = rank
             pvsScore = score
+            pvsDist = dist
 
     def _getTrajectories(self, pointsTrajectories, rankingsTrajectories):
         resultsIdxs = self._resultsIdxs
@@ -422,14 +443,21 @@ class BowlPool():
         else:
             fout.write('| *Last updated:  %s*\n'%today.strftime(fmt))
         fout.write('| *Last bowl scored:  %s*\n'%self.lastBowlScored())
-        if entryFee and payoutShares:
+        if entryFee and payoutShares and len(payoutShares) == 1:
+            pot, _ = self.computePayouts(entryFee, payoutShares)
+            fout.write('| *Prize:  %s (%d%% of the %s pot, %d entries × $%s)*\n'%(
+                _money(pot*payoutShares[0]), round(100*payoutShares[0]), _money(pot),
+                self._nTeams, entryFee))
+        elif entryFee and payoutShares:
             pot, _ = self.computePayouts(entryFee, payoutShares)
             places = ' · '.join('%s %s'%(p, _money(pot*x)) for p, x in
                                 zip(['1st', '2nd', '3rd', '4th', '5th'], payoutShares))
             fout.write('| *Pot:  %s (%d entries) · %s · ties split*\n'%(
                 _money(pot), self._nTeams, places))
         fout.write('\n')
-        header = '"#", "Entry", "Pts", "Max"' + (', "Prize"' if showPrize else '')
+        showTB = bool(self._tiebreak)
+        header = '"#", "Entry", "Pts", "Max"' + (', "TB"' if showTB else '') \
+            + (', "Prize"' if showPrize else '')
         fout.write('.. csv-table::\n')
         fout.write('   :header: %s\n'%header)
         fout.write('   :class: rankings\n')
@@ -448,11 +476,21 @@ class BowlPool():
             else:
                 rankCell, ptsCell = str(rank), _fmtPts(score)
             row = [rankCell, link, ptsCell, _fmtPts(maxPts[j])]
+            if showTB:
+                guess = self._tiebreak[2].get(teamName)
+                row.append(_fmtPts(guess) if guess is not None else '')
             if showPrize:
                 row.append(_money(prizes[j]) if prizes[j] else '')
             fout.write('   %s\n'%', '.join(_q(x) for x in row))
         fout.write('\n')
         fout.write('*Max* is the most points an entry can still finish with.\n')
+        if showTB:
+            question, answer = self._tiebreak[0], self._tiebreak[1]
+            fout.write('\n*TB* is the tiebreaker guess: %s. %s\n'%(
+                _rstEscape(question),
+                'Answer: %s; among entries tied on points, the closest guess ranks first.'
+                %_fmtPts(answer) if answer is not None else
+                'Among entries tied on points, the closest guess ranks first.'))
         fout.close()
 
     def writeScoreTotalsCSVFile(self):
@@ -483,7 +521,7 @@ class BowlPool():
         fout.write('   :header: %s\n'%headerString)
         fout.write('\n')
         for i in range(self._nBowls):
-            fout.write('   "%s", "%s", "%s", "%s", "%s"'%(i+1, self._bowlList[i],
+            fout.write('   "%s", "%s", "%s", "%s", "%s"'%(self._gameId(i), self._bowlList[i],
                                                           self._favList[i],
                                                           self._dogList[i],
                                                           self._spreadList[i]))
@@ -516,7 +554,7 @@ class BowlPool():
         fout.write('%s\n'%headerString)
         fout.write('\n')
         for i in range(self._nBowls):
-            fout.write('%s,%s,%s,%s,%s'%(i+1, self._bowlList[i],
+            fout.write('%s,%s,%s,%s,%s'%(self._gameId(i), self._bowlList[i],
                                          self._favList[i],
                                          self._dogList[i],
                                          self._spreadList[i]))
@@ -551,7 +589,7 @@ class BowlPool():
         fout.write('\n')
         # for i in range(self._nResults):
         for i in self._resultsIdxs:
-            fout.write('   "%s", "%s", "%s", "%s", "%s"'%(i+1, self._bowlList[i],
+            fout.write('   "%s", "%s", "%s", "%s", "%s"'%(self._gameId(i), self._bowlList[i],
                                                           self._favList[i],
                                                           self._dogList[i],
                                                           self._spreadList[i]))
@@ -593,7 +631,7 @@ class BowlPool():
         fout.write('%s\n'%headerString)
         # for i in range(self._nResults):
         for i in self._resultsIdxs:
-            fout.write('%s,%s,%s,%s,%s'%(i+1, self._bowlList[i],
+            fout.write('%s,%s,%s,%s,%s'%(self._gameId(i), self._bowlList[i],
                                          self._favList[i],
                                          self._dogList[i],
                                          self._spreadList[i]))
@@ -704,7 +742,7 @@ class BowlPool():
                     ptsCell = 'out'
                 else:
                     ptsCell = ''
-                fout.write('   %s\n'%', '.join(_q(x) for x in (i + 1, game, pickCell, ptsCell)))
+                fout.write('   %s\n'%', '.join(_q(x) for x in (self._gameId(i), game, pickCell, ptsCell)))
             for i in range(self._nBonus):
                 answer = self._bonusPicksArray[i][j]
                 if i in self._bonusResultsIdxs and self._bonusBowlList[i] in played:

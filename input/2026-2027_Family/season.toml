@@ -1,6 +1,0 @@
-# A pool playing the 2026-2027 season: games, spreads, results, points and bonus
-# questions come from input/2026-2027/season.toml. Any key set here overrides it
-# (entry_fee, payouts, payment, picks_due, highlight, ...).
-
-season = "2026-2027"
-title = "2026-27 Bowl Pool: Family"

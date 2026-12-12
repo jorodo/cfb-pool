@@ -1,0 +1,14 @@
+# The Delinquents pool (friends, Dow folks and others). Games, points, bonus
+# questions and tiebreakers come from ../season.toml; keys set here override it.
+
+season = "2026-2027"
+title = "2026-27 Delinquents Bowl Pool"
+entry_fee = 10                 # dollars per entry
+payment = "Send $10 per entry to John before the first game."   # shown on the form; edit me
+
+# Share of the pot for each prize's winner. A tie on points goes to the
+# tiebreaker; if that is tied too, the tied entries split the prize.
+[payouts]
+combined = 0.50
+bowls = 0.25
+cfp = 0.25
