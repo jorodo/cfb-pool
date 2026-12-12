@@ -23,7 +23,7 @@
 #   make results            ESPN winners + CFP matchups -> bowlResults.csv
 #
 
-PY = uv run python
+PY ?= $(if $(shell command -v uv 2>/dev/null),uv run python,python3)
 SEASON = 2026-2027
 SEASONDIR = input/$(SEASON)
 POOLS = $(SEASON)/family $(SEASON)/delinquents
