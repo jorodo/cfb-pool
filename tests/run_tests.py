@@ -67,7 +67,7 @@ def fake_responses(payload, n, rng):
     st_title = payload["sureThings"]["title"]
     qs = [q for s in payload["sections"] for q in s["questions"]]
     bracket = payload["bracket"]
-    header = ["Timestamp", "Email Address", "Entry name", "Your name"] + \
+    header = ["Timestamp", "Email Address"] + [q["title"] for q in payload["about"]] + \
         [q["title"] for q in qs] + [st_title] + [b["title"] for b in payload["bonus"]] + \
         [t["title"] for t in payload["tiebreakers"]] + [s["question"] for s in bracket]
     first = len(header) - len(bracket)
@@ -84,7 +84,7 @@ def fake_responses(payload, n, rng):
             path[where[key] - first] = c["label"]
             key = c["next"]
         rows.append([f"2026/12/1{k % 5} 3:13:06 PM EST", f"p{k}@example.com",
-                     f"Entry, \"{k}\"" if k == 0 else f"Entry {k:02d}", f"Person {k}"]
+                     f"Entry, \"{k}\"" if k == 0 else f"Entry {k:02d}", f"Person {k}", f"Charity {k}"]
                     + [rng.choice(q["choices"]) for q in qs] + [", ".join(sts)]
                     + [rng.choice(b["choices"]) for b in payload["bonus"]]
                     + [str(rng.randint(20, 80)) for _ in payload["tiebreakers"]] + path)
@@ -123,7 +123,7 @@ def season_round_trip(tmp):
     header = rows[0]
     st_col = header.index(payload["sureThings"]["title"])
     bad = [list(r) for r in rows]
-    bad[3][4] = "Not A Team"                       # invalid pick
+    bad[3][2 + len(payload["about"])] = "Not A Team"  # invalid pick (first game)
     bad[4][st_col] = bad[4][st_col].split(", ")[0]  # 1 sure thing
     # Row 5: swap in a semifinal answer from a section for other quarterfinal
     # winners, as if the form had let them pick a team they knocked out.
@@ -148,6 +148,10 @@ def season_round_trip(tmp):
     write_rows(pool / "responses.csv", rows)
     r = run("util/parse_form.py", pool, pool / "responses.csv")
     check(r.returncode == 0, "good responses parse " + r.stderr[-300:])
+    with open(pool / "private" / "entrants.csv", encoding="utf-8") as f:
+        people = list(csv.DictReader(f))
+    check(len(people) == 12 and all(p["charity"].startswith("Charity ") for p in people),
+          "each entrant's preferred charity is kept in private/entrants.csv")
     with open(pool / "bowlPickStrings.csv", encoding="utf-8") as f:
         picks = list(csv.reader(f))
     check(len(picks[0]) == 12 and 'Entry, "0"' in picks[0], "12 entries, odd names survive")

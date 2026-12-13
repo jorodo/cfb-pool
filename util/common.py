@@ -353,6 +353,11 @@ def sure_thing_title(n):
     return f"Sure things: pick exactly {n} bowls"
 
 
+ENTRY_TITLE = "Entry name"
+NAME_TITLE = "Your name"
+CHARITY_TITLE = "Preferred charity"
+
+
 def resolve_after_game(games, key):
     """Map a season.toml `after_game` value to a game id."""
     if isinstance(key, int):

@@ -19,7 +19,7 @@ Otherwise this writes, in the pool folder:
     tiebreakPicks.csv     each entry's tiebreaker guesses (if the season has tiebreakers)
     bonusResults.csv      only if missing, in the season folder (bonus answers go there later)
     tiebreakResults.csv   only if missing, in the season folder (tiebreaker answers go there)
-    private/entrants.csv  entry name, real name, email, submission time
+    private/entrants.csv  entry name, real name, email, charity, submission time
 
 When an entry name is submitted more than once, the latest submission is
 kept. Submissions after `picks_due_iso` are reported; add --allow-late to
@@ -33,7 +33,7 @@ import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-from common import (bonus_title, bracket_errors, bracket_labels, bracket_steps, bracket_title,
+from common import (CHARITY_TITLE, ENTRY_TITLE, NAME_TITLE, bonus_title, bracket_errors, bracket_labels, bracket_steps, bracket_title,
                     game_title, games_dir, load_season, pick_choices, read_games,
                     resolve_after_game, sure_thing_title, tiebreak_title)
 
@@ -101,7 +101,7 @@ def main():
     errors, warnings = [], []
     col = {}
     for key, title in ([("Timestamp", "Timestamp"), ("email", "Email Address"),
-                        ("entry", "Entry name"), ("name", "Your name"),
+                        ("entry", ENTRY_TITLE), ("name", NAME_TITLE),
                         ("st", sure_thing_title(n_st))]
                        + [(g["id"], game_title(g)) for g in asked]
                        + [(b["id"], bonus_title(b)) for b in bonus]
@@ -117,6 +117,11 @@ def main():
                           "(was the form rebuilt after a change?)")
     if errors:
         sys.exit("error:\n  " + "\n  ".join(errors))
+
+    col["charity"] = find_column(header, CHARITY_TITLE)
+    if col["charity"] is None:
+        warnings.append(f"no {CHARITY_TITLE!r} column (form built before it was added); "
+                        "charities left blank")
 
     choices = {g["id"]: pick_choices(games, g["id"]) for g in games}
     bowl_ids = {g["id"] for g in games if g["round"] == "BOWL"}
@@ -166,6 +171,9 @@ def main():
             if not re.fullmatch(r"\d+", a):
                 errors.append(f"{where}: {t['id']} tiebreaker {a!r} is not a whole number")
             guesses[t["id"]] = a
+        charity = " ".join(r[col["charity"]].split()) if col["charity"] is not None else ""
+        if col["charity"] is not None and not charity:
+            warnings.append(f"{where}: no preferred charity")
         key = entry.casefold()
         if key in entries:
             warnings.append(f"{where}: entry name repeats row {entries[key]['line']}; keeping the later one")
@@ -173,7 +181,8 @@ def main():
                 continue
         entries[key] = {"line": line, "entry": entry, "when": when, "picks": picks,
                         "st": set(st_ids), "bonus": answers, "tb": guesses,
-                        "name": r[col["name"]].strip(), "email": r[col["email"]].strip()}
+                        "name": r[col["name"]].strip(), "email": r[col["email"]].strip(),
+                        "charity": charity}
 
     for w in warnings:
         print("warning:", w)
@@ -202,8 +211,8 @@ def main():
                     resolve_after_game(games, b["after_game"])] for b in bonus])
     (season_dir / "private").mkdir(exist_ok=True)
     write_csv(season_dir / "private" / "entrants.csv",
-              [["entry", "name", "email", "submitted"]]
-              + [[e["entry"], e["name"], e["email"],
+              [["entry", "name", "email", "charity", "submitted"]]
+              + [[e["entry"], e["name"], e["email"], e["charity"],
                   e["when"].isoformat() if e["when"] else ""] for e in E])
     print(f"wrote picks for {len(E)} entries to {season_dir}")
 

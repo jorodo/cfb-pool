@@ -23,7 +23,8 @@ import json
 from datetime import datetime
 from pathlib import Path
 
-from common import (bonus_title, bracket_sections, bracket_steps, bracket_title, dog_multiplier,
+from common import (CHARITY_TITLE, ENTRY_TITLE, NAME_TITLE, bonus_title,
+                    bracket_sections,bracket_steps, bracket_title, dog_multiplier,
                     fmt_spread, game_title, games_dir, load_season, money_line, pick_choices,
                     prize_lines, read_dog_bonus, read_games, sure_thing_title, tiebreak_title)
 
@@ -143,6 +144,14 @@ def build_payload(season_dir):
                          "help": "A whole number. Used only to break a tie on points: the "
                                  "closest guess wins."} for t in season.get("tiebreaker", [])],
         "bracket": bracket,
+        "about": [
+            {"title": ENTRY_TITLE, "help": "Shown on the public leaderboard. Pick something fun; "
+                                           "use a different name for each entry."},
+            {"title": NAME_TITLE, "help": "Private: used only to sort out payouts."
+             if season.get("entry_fee") else "Private: so we know whose entry this is."},
+            {"title": CHARITY_TITLE, "help": "If this entry wins a prize, the donation goes to "
+                                             "this charity. Private: not shown on the site."},
+        ],
     }
     return payload
 
@@ -164,12 +173,9 @@ function buildForm() {
       .setProgressBar(true)
       .setConfirmationMessage('Picks received. Use the edit link in your email to change them before the deadline.');
 
-  form.addTextItem().setTitle('Entry name')
-      .setHelpText('Shown on the public leaderboard. Pick something fun; use a different name for each entry.')
-      .setRequired(true);
-  form.addTextItem().setTitle('Your name')
-      .setHelpText('Private: used only to sort out payouts.')
-      .setRequired(true);
+  POOL.about.forEach(function (q) {
+    form.addTextItem().setTitle(q.title).setHelpText(q.help).setRequired(true);
+  });
 
   POOL.sections.forEach(function (section) {
     form.addPageBreakItem().setTitle(section.title).setHelpText(section.help);

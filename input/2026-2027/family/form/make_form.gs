@@ -2633,6 +2633,20 @@ const POOL = {
         }
       ]
     }
+  ],
+  "about": [
+    {
+      "title": "Entry name",
+      "help": "Shown on the public leaderboard. Pick something fun; use a different name for each entry."
+    },
+    {
+      "title": "Your name",
+      "help": "Private: so we know whose entry this is."
+    },
+    {
+      "title": "Preferred charity",
+      "help": "If this entry wins a prize, the donation goes to this charity. Private: not shown on the site."
+    }
   ]
 };
 
@@ -2644,12 +2658,9 @@ function buildForm() {
       .setProgressBar(true)
       .setConfirmationMessage('Picks received. Use the edit link in your email to change them before the deadline.');
 
-  form.addTextItem().setTitle('Entry name')
-      .setHelpText('Shown on the public leaderboard. Pick something fun; use a different name for each entry.')
-      .setRequired(true);
-  form.addTextItem().setTitle('Your name')
-      .setHelpText('Private: used only to sort out payouts.')
-      .setRequired(true);
+  POOL.about.forEach(function (q) {
+    form.addTextItem().setTitle(q.title).setHelpText(q.help).setRequired(true);
+  });
 
   POOL.sections.forEach(function (section) {
     form.addPageBreakItem().setTitle(section.title).setHelpText(section.help);
