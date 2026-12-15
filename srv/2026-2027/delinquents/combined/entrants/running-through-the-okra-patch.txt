@@ -1,6 +1,6 @@
 **Running through the Okra Patch**
 
-| Rank 1 of 16 · 0 pts · max 97.5
+| Rank 1 of 17 · 0 pts · max 97.5
 | `All rankings <../rankings.html>`__
 
 .. csv-table::

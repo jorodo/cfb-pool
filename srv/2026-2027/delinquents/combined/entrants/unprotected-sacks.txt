@@ -1,6 +1,6 @@
 **Unprotected Sacks**
 
-| Rank 1 of 16 · 0 pts · max 94
+| Rank 1 of 17 · 0 pts · max 94
 | `All rankings <../rankings.html>`__
 
 .. csv-table::

@@ -1,9 +1,9 @@
 **2026-27 Delinquents Bowl Pool: Bowls**
 
-| *Last updated:  2026-12-15 15:50:15*
+| *Last updated:  2026-12-15 15:58:01*
 | *Last bowl scored:  none yet*
 | *Games scored:  0 of 36*
-| *Prize:  $40 (25% of the $160 pot)*
+| *Prize:  $42.50 (25% of the $170 pot)*
 
 - `Rankings <rankings.html>`_ (`csv <rankings.csv>`__) — tap a name to see that entry's picks
 - `Results <results.html>`_ (`csv <results.csv>`__)

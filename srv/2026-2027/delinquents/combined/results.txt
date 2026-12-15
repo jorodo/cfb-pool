@@ -1,8 +1,8 @@
 .. csv-table:: 
    :class: wide
-   :header: "ID", "Bowl Name", "Favorite", "Underdog", "Spread", "501c-3 and the Write Offs", "Arch Enemas", "Boilermaker Undertaker", "Bowl Movement", "Darth Spiers", "Double T", "Inconceivable!", "Joey Freshwater Fertility Clinic", "Kiffin's Kweef of Konfidence", "Lincoln Riley's Belly Tat", "Micturate & Celebrate", "Mudd Butt", "My name is Inigo", "Running through the Okra Patch", "The Bowl-tzmann Distribution", "Unprotected Sacks"
+   :header: "ID", "Bowl Name", "Favorite", "Underdog", "Spread", "501c-3 and the Write Offs", "Arch Enemas", "Boilermaker Undertaker", "Bowl Movement", "Darth Spiers", "Double T", "Inconceivable!", "Joey Freshwater Fertility Clinic", "Kiffin's Kweef of Konfidence", "Lincoln Riley's Belly Tat", "Micturate & Celebrate", "Mudd Butt", "My name is Inigo", "Running through the Okra Patch", "The Bowl-tzmann Distribution", "The Italian Stallion", "Unprotected Sacks"
 
-   "**Totals**", " ", " ", " ", " ", "**0.0**", "**0.0**", "**0.0**", "**0.0**", "**0.0**", "**0.0**", "**0.0**", "**0.0**", "**0.0**", "**0.0**", "**0.0**", "**0.0**", "**0.0**", "**0.0**", "**0.0**", "**0.0**"
+   "**Totals**", " ", " ", " ", " ", "**0.0**", "**0.0**", "**0.0**", "**0.0**", "**0.0**", "**0.0**", "**0.0**", "**0.0**", "**0.0**", "**0.0**", "**0.0**", "**0.0**", "**0.0**", "**0.0**", "**0.0**", "**0.0**", "**0.0**"
 
 \* *Includes sure thing bowl bonus point*
 

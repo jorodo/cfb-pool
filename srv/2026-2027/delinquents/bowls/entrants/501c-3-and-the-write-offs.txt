@@ -1,6 +1,6 @@
 **501c-3 and the Write Offs**
 
-| Rank 1 of 16 · 0 pts · max 57.5
+| Rank 1 of 17 · 0 pts · max 57.5
 | `All rankings <../rankings.html>`__
 
 .. csv-table::

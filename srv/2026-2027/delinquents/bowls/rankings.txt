@@ -1,6 +1,6 @@
-| *Last updated:  2026-12-15 15:50:14*
+| *Last updated:  2026-12-15 15:58:00*
 | *Last bowl scored:  none yet*
-| *Prize:  $40 (25% of the $160 pot, 16 entries × $10)*
+| *Prize:  $42.50 (25% of the $170 pot, 17 entries × $10)*
 
 .. csv-table::
    :header: "#", "Entry", "Pts", "Max", "TB"
@@ -21,6 +21,7 @@
    "1", "`My name is Inigo <entrants/my-name-is-inigo.html>`__", "0", "50.5", "42"
    "1", "`Running through the Okra Patch <entrants/running-through-the-okra-patch.html>`__", "0", "58.5", "34"
    "1", "`The Bowl-tzmann Distribution <entrants/the-bowl-tzmann-distribution.html>`__", "0", "59.25", "38"
+   "1", "`The Italian Stallion <entrants/the-italian-stallion.html>`__", "0", "60.75", "69"
    "1", "`Unprotected Sacks <entrants/unprotected-sacks.html>`__", "0", "55", "42"
 
 *Max* is the most points an entry can still finish with.

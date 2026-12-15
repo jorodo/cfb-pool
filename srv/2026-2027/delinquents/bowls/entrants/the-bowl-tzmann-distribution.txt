@@ -1,6 +1,6 @@
 **The Bowl-tzmann Distribution**
 
-| Rank 1 of 16 · 0 pts · max 59.25
+| Rank 1 of 17 · 0 pts · max 59.25
 | `All rankings <../rankings.html>`__
 
 .. csv-table::
