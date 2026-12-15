@@ -1,0 +1,31 @@
+**2026-27 Family Bowl Pool: CFP**
+
+| *Last updated:  2026-12-15 16:04:28*
+| *Last bowl scored:  none yet*
+| *Games scored:  0 of 11*
+
+- `Rankings <rankings.html>`_ (`csv <rankings.csv>`__) — tap a name to see that entry's picks
+- `Results <results.html>`_ (`csv <results.csv>`__)
+- `Picks <picks.html>`_ (`csv <picks.csv>`__)
+
+Points trajectories
+~~~~~~~~~~~~~~~~~~~
+
+.. image:: pointsTrajectories.png
+   :alt: Points trajectories
+   :target: pointsTrajectories.png
+
+Rankings trajectories
+~~~~~~~~~~~~~~~~~~~~~
+
+.. image:: rankingsTrajectories.png
+   :alt: Rankings trajectories
+   :target: rankingsTrajectories.png
+
+Score distribution
+~~~~~~~~~~~~~~~~~~
+
+.. image:: scoresHistogram.png
+   :alt: Score distribution
+   :target: scoresHistogram.png
+

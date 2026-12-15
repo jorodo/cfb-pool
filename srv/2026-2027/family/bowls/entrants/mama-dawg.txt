@@ -1,0 +1,49 @@
+**Mama Dawg**
+
+| Rank 1 of 21 · 0 pts · max 55.25
+| `All rankings <../rankings.html>`__
+
+.. csv-table::
+   :header: "#", "Game", "Pick", "Pts"
+   :class: entrant
+
+   "1", "IS4S Salute to Veterans Bowl (Tulsa −7 vs. Kennesaw State)", "Tulsa", ""
+   "2", "Frisco Football Classic (North Texas −11.5 vs. Buffalo)", "Buffalo", ""
+   "3", "TransPerfect San Juan Bowl (Fresno State −5.5 vs. South Alabama)", "Fresno State", ""
+   "4", "CURE Auto Insurance Boca Raton Bowl (UConn −3 vs. Florida Atlantic)", "Florida Atlantic", ""
+   "5", "Union Home Mortgage Gasparilla Bowl (Alabama −13.5 vs. Cincinnati)", "Cincinnati", ""
+   "10", "Myrtle Beach Bowl (App State −3 vs. Middle Tennessee)", "App State ★", ""
+   "11", "Famous Idaho Potato Bowl (Texas State −12.5 vs. Western Michigan)", "Texas State", ""
+   "12", "Sanders Grossman Law Puerto Rico Bowl (Delaware −3 vs. Miami (OH))", "Miami (OH)", ""
+   "13", "StaffDNA Cure Bowl (Georgia Southern −7.5 vs. Toledo)", "Georgia Southern", ""
+   "14", "Radiance Technologies Independence Bowl (Washington −5.5 vs. Arizona State)", "Washington", ""
+   "15", "AWM New Orleans Bowl (Louisiana −2.5 vs. Jacksonville State)", "Louisiana", ""
+   "16", "Lockheed Martin Armed Forces Bowl (Air Force −7.5 vs. UTSA)", "Air Force", ""
+   "17", "San Diego County Credit Union Poinsettia Bowl (Oregon State −2.5 vs. Stanford)", "Oregon State", ""
+   "18", "Frisco Bowl (Liberty −3 vs. New Mexico)", "New Mexico", ""
+   "19", "Isleta New Mexico Bowl (Wyoming −2.5 vs. Tulane)", "Tulane", ""
+   "20", "Sheraton Hawaiʻi Bowl (UNLV −1.5 vs. San Diego State)", "UNLV ★", ""
+   "21", "Bad Boy Mowers Pinstripe Bowl (Northwestern −1.5 vs. Virginia)", "Northwestern", ""
+   "22", "Wasabi Fenway Bowl (James Madison −3 vs. Pittsburgh)", "James Madison", ""
+   "23", "Duke's Mayo Bowl (North Carolina −6 vs. Illinois)", "North Carolina", ""
+   "24", "68 Ventures Bowl (Marshall −2.5 vs. Central Michigan)", "Central Michigan", ""
+   "25", "Cactus Bowl (UCF −3.5 vs. Minnesota)", "UCF", ""
+   "26", "Freedom Mortgage Military Bowl (Virginia Tech −3.5 vs. Army)", "Virginia Tech", ""
+   "27", "The Onion Holiday Bowl (Arizona −4.5 vs. Duke)", "Duke", ""
+   "28", "JLab Birmingham Bowl (South Carolina −11.5 vs. East Carolina)", "South Carolina", ""
+   "29", "Pop-Tarts Bowl (Clemson −1.5 vs. Oklahoma State)", "Clemson", ""
+   "30", "Valero Alamo Bowl (Oregon −4 vs. Houston)", "Oregon ★", ""
+   "31", "TaxSlayer Gator Bowl (Auburn −7.5 vs. Louisville)", "Auburn", ""
+   "32", "Liberty Mutual Music City Bowl (Kentucky −3 vs. Penn State)", "Kentucky", ""
+   "34", "ReliaQuest Bowl (Florida −3 vs. Nebraska)", "Florida", ""
+   "35", "Old El Paso Sun Bowl (UCLA −4.5 vs. SMU)", "UCLA", ""
+   "36", "Las Vegas Bowl (Ole Miss −1.5 vs. USC)", "Ole Miss", ""
+   "37", "Kinder's Texas Bowl (Missouri −3.5 vs. Baylor)", "Baylor", ""
+   "41", "Ethos Citrus Bowl (Oklahoma −4 vs. Wisconsin)", "Oklahoma", ""
+   "42", "SERVPRO First Responder Bowl (Louisiana Tech −1.5 vs. Memphis)", "Louisiana Tech", ""
+   "43", "Snoop Dogg Arizona Bowl (North Dakota State −10.5 vs. Ohio)", "North Dakota State", ""
+   "44", "AutoZone Liberty Bowl (LSU −6.5 vs. Iowa State)", "Iowa State", ""
+   "B1", "How many of the 36 non-playoff bowls will the underdog win?", "12 or fewer", ""
+   "B4", "Will USC hold Ole Miss to under 434.5 total offensive yards? (Las Vegas Bowl)", "Yes", ""
+
+★ sure thing (+1 if it wins) · ✓ points won · ✗ missed · *out*: team already eliminated

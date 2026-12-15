@@ -13,3 +13,6 @@ __pycache__/
 # names and emails from the pick form; raw ESPN downloads
 input/**/private/
 input/*/espn/
+# Google Form downloads (names, emails) dropped into a pool folder by hand;
+# they belong in input/<pool>/private/.
+input/**/*Bowl Pool Picks*.csv

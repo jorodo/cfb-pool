@@ -1,0 +1,27 @@
+**D-bo**
+
+| Rank 1 of 21 · 0 pts · max 38
+| `All rankings <../rankings.html>`__
+
+.. csv-table::
+   :header: "#", "Game", "Pick", "Pts"
+   :class: entrant
+
+   "6", "CFP First Round (at BYU) (BYU −1.5 vs. Indiana)", "Indiana", ""
+   "7", "CFP First Round (at Tennessee) (Tennessee −4 vs. Iowa)", "Tennessee", ""
+   "8", "CFP First Round (at Texas) (Texas −20.5 vs. Boise State)", "Texas", ""
+   "9", "CFP First Round (at Miami) (Miami −7 vs. Texas Tech)", "Miami", ""
+   "33", "CFP Quarterfinal (Fiesta) (Utah vs. Miami/Texas Tech)", "Miami", ""
+   "38", "CFP Quarterfinal (Cotton) (Notre Dame vs. Tennessee/Iowa)", "Tennessee", ""
+   "39", "CFP Quarterfinal (Peach) (Georgia vs. BYU/Indiana)", "Georgia", ""
+   "40", "CFP Quarterfinal (Rose) (Wake Forest vs. Texas/Boise State)", "Wake Forest", ""
+   "45", "CFP Semifinal (Peach/Rose winners) (Peach winner vs. Rose winner)", "Georgia", ""
+   "46", "CFP Semifinal (Fiesta/Cotton winners) (Fiesta winner vs. Cotton winner)", "Miami", ""
+   "47", "CFP National Championship (Peach/Rose winner vs. Fiesta/Cotton winner)", "Georgia", ""
+   "B2", "How many of the 4 CFP first-round games will the road team win?", "0", ""
+   "B3", "Will the national championship be decided by 7 points or fewer?", "No", ""
+   "B5", "How many times will Arch Manning be sacked vs. Boise State? (CFP first round)", "2", ""
+   "B6", "How many touchdowns will Gio Lopez score in the CFP Quarterfinal? (Rose Bowl)", "0", ""
+   "B7", "How many quarters will Georgia shut out their opponent in the CFP Quarterfinal? (Peach Bowl)", "2", ""
+
+★ sure thing (+1 if it wins) · ✓ points won · ✗ missed · *out*: team already eliminated
