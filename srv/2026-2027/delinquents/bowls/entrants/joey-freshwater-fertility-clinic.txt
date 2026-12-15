@@ -1,6 +1,6 @@
 **Joey Freshwater Fertility Clinic**
 
-| Rank 1 of 17 · 0 pts · max 55.75
+| Rank 1 of 18 · 0 pts · max 55.75
 | `All rankings <../rankings.html>`__
 
 .. csv-table::

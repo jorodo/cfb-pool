@@ -1,12 +1,13 @@
-| *Last updated:  2026-12-15 16:04:26*
+| *Last updated:  2026-12-15 16:46:02*
 | *Last bowl scored:  none yet*
-| *Prize:  $42.50 (25% of the $170 pot, 17 entries × $10)*
+| *Prize:  $45 (25% of the $180 pot, 18 entries × $10)*
 
 .. csv-table::
    :header: "#", "Entry", "Pts", "Max", "TB"
    :class: rankings
 
    "1", "`501c-3 and the Write Offs <entrants/501c-3-and-the-write-offs.html>`__", "0", "57.5", "35"
+   "1", "`Ags Eating Season <entrants/ags-eating-season.html>`__", "0", "54.5", "27"
    "1", "`Arch Enemas <entrants/arch-enemas.html>`__", "0", "49.75", "38"
    "1", "`Boilermaker Undertaker <entrants/boilermaker-undertaker.html>`__", "0", "51.25", "37"
    "1", "`Bowl Movement <entrants/bowl-movement.html>`__", "0", "57.5", "42"

@@ -1,9 +1,9 @@
 **2026-27 Delinquents Bowl Pool: CFP**
 
-| *Last updated:  2026-12-15 16:04:27*
+| *Last updated:  2026-12-15 16:46:02*
 | *Last bowl scored:  none yet*
 | *Games scored:  0 of 11*
-| *Prize:  $42.50 (25% of the $170 pot)*
+| *Prize:  $45 (25% of the $180 pot)*
 
 - `Rankings <rankings.html>`_ (`csv <rankings.csv>`__) — tap a name to see that entry's picks
 - `Results <results.html>`_ (`csv <results.csv>`__)
