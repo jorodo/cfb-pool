@@ -1,4 +1,4 @@
-| *Last updated:  2026-12-15 13:00:12*
+| *Last updated:  2026-12-15 15:50:15*
 | *Last bowl scored:  none yet*
 | *Prize:  $80 (50% of the $160 pot, 16 entries × $10)*
 
@@ -10,7 +10,7 @@
    "1", "`Arch Enemas <entrants/arch-enemas.html>`__", "0", "87.75", "49"
    "1", "`Boilermaker Undertaker <entrants/boilermaker-undertaker.html>`__", "0", "90.25", "48"
    "1", "`Bowl Movement <entrants/bowl-movement.html>`__", "0", "95.5", "48"
-   "1", "`Darth Spiers <entrants/darth-spiers.html>`__", "0", "92.25", "42"
+   "1", "`Darth Spiers <entrants/darth-spiers.html>`__", "0", "91.25", "42"
    "1", "`Double T <entrants/double-t.html>`__", "0", "94.5", "55"
    "1", "`Inconceivable! <entrants/inconceivable.html>`__", "0", "88.25", "40"
    "1", "`Joey Freshwater Fertility Clinic <entrants/joey-freshwater-fertility-clinic.html>`__", "0", "93.75", "60"
