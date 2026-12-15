@@ -1,8 +1,14 @@
 **2026-27 Bowl Pool**
 
-| *Last updated:  2026-12-13 12:15:06*
+| *Last updated:  2026-12-15 13:00:12*
 
 - `2026-27 Delinquents Bowl Pool <delinquents/index.html>`__
+
+  - `Bowls <delinquents/bowls/index.html>`__
+
+  - `CFP <delinquents/cfp/index.html>`__
+
+  - `Combined <delinquents/combined/index.html>`__
 
 - `2026-27 Family Bowl Pool <family/index.html>`__
 

@@ -1,0 +1,28 @@
+| *Last updated:  2026-12-15 13:00:11*
+| *Last bowl scored:  none yet*
+| *Prize:  $40 (25% of the $160 pot, 16 entries × $10)*
+
+.. csv-table::
+   :header: "#", "Entry", "Pts", "Max", "TB"
+   :class: rankings
+
+   "1", "`501c-3 and the Write Offs <entrants/501c-3-and-the-write-offs.html>`__", "0", "38", "38"
+   "1", "`Arch Enemas <entrants/arch-enemas.html>`__", "0", "38", "49"
+   "1", "`Boilermaker Undertaker <entrants/boilermaker-undertaker.html>`__", "0", "39", "48"
+   "1", "`Bowl Movement <entrants/bowl-movement.html>`__", "0", "38", "48"
+   "1", "`Darth Spiers <entrants/darth-spiers.html>`__", "0", "40", "42"
+   "1", "`Double T <entrants/double-t.html>`__", "0", "38", "55"
+   "1", "`Inconceivable! <entrants/inconceivable.html>`__", "0", "38", "40"
+   "1", "`Joey Freshwater Fertility Clinic <entrants/joey-freshwater-fertility-clinic.html>`__", "0", "38", "60"
+   "1", "`Kiffin's Kweef of Konfidence <entrants/kiffin-s-kweef-of-konfidence.html>`__", "0", "38", "55"
+   "1", "`Lincoln Riley's Belly Tat <entrants/lincoln-riley-s-belly-tat.html>`__", "0", "38", "50"
+   "1", "`Micturate & Celebrate <entrants/micturate-celebrate.html>`__", "0", "40", "56"
+   "1", "`Mudd Butt <entrants/mudd-butt.html>`__", "0", "38", "48"
+   "1", "`My name is Inigo <entrants/my-name-is-inigo.html>`__", "0", "38", "42"
+   "1", "`Running through the Okra Patch <entrants/running-through-the-okra-patch.html>`__", "0", "39", "45"
+   "1", "`The Bowl-tzmann Distribution <entrants/the-bowl-tzmann-distribution.html>`__", "0", "39", "47"
+   "1", "`Unprotected Sacks <entrants/unprotected-sacks.html>`__", "0", "39", "65"
+
+*Max* is the most points an entry can still finish with.
+
+*TB* is the tiebreaker guess: Total points scored by both teams in the CFP National Championship. Among entries tied on points, the closest guess ranks first.

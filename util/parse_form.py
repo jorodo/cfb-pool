@@ -100,7 +100,7 @@ def main():
 
     errors, warnings = [], []
     col = {}
-    for key, title in ([("Timestamp", "Timestamp"), ("email", "Email Address"),
+    for key, title in ([("Timestamp", "Timestamp"),
                         ("entry", ENTRY_TITLE), ("name", NAME_TITLE),
                         ("st", sure_thing_title(n_st))]
                        + [(g["id"], game_title(g)) for g in asked]
@@ -115,6 +115,12 @@ def main():
         if not cols:
             errors.append(f"missing column {bracket_title(games, step)!r} "
                           "(was the form rebuilt after a change?)")
+    # Google names the collected email "Email Address" or, for verified
+    # (signed-in) responders, "Username".
+    col["email"] = next((k for k in (find_column(header, t) for t in ("Email Address", "Username"))
+                         if k is not None), None)
+    if col["email"] is None:
+        errors.append("missing column 'Email Address' (or 'Username')")
     if errors:
         sys.exit("error:\n  " + "\n  ".join(errors))
 
@@ -156,7 +162,7 @@ def main():
             picks.update(known[answers[0]])
         if bracket_ok:
             errors += [f"{where}: bracket: {e}" for e in bracket_errors(games, picks)]
-        st_ids = [int(x) for x in re.findall(r"(?:^|, )(\d+)\. ", r[col["st"]])]
+        st_ids = [int(x) for x in re.findall(r"(?:^|, |;\s*)(\d+)\. ", r[col["st"]])]  # Google joins with ", " or ";"
         if len(set(st_ids)) != n_st or not set(st_ids) <= bowl_ids:
             errors.append(f"{where}: needs exactly {n_st} non-playoff sure things, got {st_ids}")
         answers = {}

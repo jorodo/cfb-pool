@@ -161,6 +161,18 @@ def season_round_trip(tmp):
         mine = {g["id"]: picks[1 + i][j] for i, g in enumerate(games)}
         ok &= not bracket_errors(games, mine)
     check(ok, "every parsed entry is a consistent bracket")
+
+    # The same answers as some exports write them: the email column titled
+    # "Username" (verified sign-in) and checkbox answers joined with ";".
+    before = {f: (pool / f).read_text(encoding="utf-8")
+              for f in ("bowlPickStrings.csv", "bowlPicksSureThing.csv")}
+    alt = [["Username" if h == "Email Address" else h for h in rows[0]]] + \
+        [r[:st_col] + [r[st_col].replace(", ", ";")] + r[st_col + 1:] for r in rows[1:]]
+    write_rows(pool / "responses_alt.csv", alt)
+    r = run("util/parse_form.py", pool, pool / "responses_alt.csv")
+    check(r.returncode == 0 and all((pool / f).read_text(encoding="utf-8") == t
+                                    for f, t in before.items()),
+          "a 'Username' column and ';'-joined sure things parse the same " + r.stderr[-300:])
     check((pool / "tiebreakPicks.csv").exists() and (inp / "tiebreakResults.csv").exists(),
           "tiebreaker guesses saved; tiebreakResults.csv created in the season")
 

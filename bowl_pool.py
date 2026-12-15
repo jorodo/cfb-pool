@@ -875,6 +875,33 @@ class BowlPool():
         fig.savefig(os.path.join(self._output_dir,'rankingsTrajectories.png'))
         fig.clf()
     
+    def plotPlaceholders(self):
+        """
+        Before any game is final: the three plots as empty, labelled axes,
+        so the page has its final layout. Scoring a game replaces them.
+
+        """
+        note = 'No games final yet'
+        for png, size, xlabel, ylabel, xmax in [
+                ('pointsTrajectories.png', (10, 5), 'Bowl Game Number', 'Total Points', self._nBowls),
+                ('rankingsTrajectories.png', (10, 5), 'Bowl Game Number', 'Ranking', self._nBowls),
+                ('scoresHistogram.png', None, 'Total Points', 'Number of Teams', None)]:
+            fig = plt.figure(figsize=size)
+            ax = fig.add_subplot(111)
+            if size:
+                ax.set_position([0.1, 0.1, 0.5, 0.8])
+            ax.set_yticks([])
+            if xmax:
+                ax.set_xlim(1, xmax)
+            else:
+                ax.set_xticks([])
+            ax.set_xlabel(xlabel)
+            ax.set_ylabel(ylabel)
+            ax.text(0.5, 0.5, note, transform=ax.transAxes, ha='center',
+                    va='center', color='0.5', fontsize=14)
+            fig.savefig(os.path.join(self._output_dir, png))
+            plt.close(fig)
+
     # ---- end plots and analysis ---------------------------------------------
 
     

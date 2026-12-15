@@ -116,7 +116,7 @@ def write_pool_index(B, title, settings, output_dir, final=False, shares=None):
         f.write('- `Results <results.html>`_ (`csv <results.csv>`__)\n')
         f.write('- `Picks <picks.html>`_ (`csv <picks.csv>`__)\n')
         f.write('\n')
-        if PERFORM_ANALYSIS and B._nResults:
+        if PERFORM_ANALYSIS:
             for name, png in [('Points trajectories', 'pointsTrajectories.png'),
                               ('Rankings trajectories', 'rankingsTrajectories.png'),
                               ('Score distribution', 'scoresHistogram.png')]:
@@ -170,10 +170,13 @@ def score(input_dir, output_dir, name, title, settings, files=None, final=False,
         B.plotScoresHistogram(NBINS)
         # Plot the highlighted entries, or the current top 10 if none are set.
         B.plotTrajectories(highlights or [t for t, _ in B._sortedScoresList[:10]])
+    elif PERFORM_ANALYSIS:
+        B.plotPlaceholders()
     if verbose:
         for team in highlights:
             B.printPicks(team)
-    B.checkSTBowls()
+    if B._stbArray.any():   # the CFP prize has no sure things to check
+        B.checkSTBowls()
 
     write_pool_index(B, title, settings, output_dir, final=final, shares=shares)
     for txt in [output_dir / 'index.txt', output_dir / 'rankings.txt',
