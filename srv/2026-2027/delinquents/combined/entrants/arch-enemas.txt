@@ -1,14 +1,14 @@
 **Arch Enemas**
 
-| Rank 1 of 18 · 0 pts · max 87.75
+| Rank 5 of 20 · 2 pts · max 87.75
 | `All rankings <../rankings.html>`__
 
 .. csv-table::
    :header: "#", "Game", "Pick", "Pts"
    :class: entrant
 
-   "1", "IS4S Salute to Veterans Bowl (Tulsa −7 vs. Kennesaw State)", "Tulsa", ""
-   "2", "Frisco Football Classic (North Texas −11.5 vs. Buffalo)", "North Texas", ""
+   "1", "IS4S Salute to Veterans Bowl (Tulsa −7 vs. Kennesaw State)", "Tulsa", "✓ 1"
+   "2", "Frisco Football Classic (North Texas −11.5 vs. Buffalo)", "North Texas", "✓ 1"
    "3", "TransPerfect San Juan Bowl (Fresno State −5.5 vs. South Alabama)", "Fresno State", ""
    "4", "CURE Auto Insurance Boca Raton Bowl (UConn −3 vs. Florida Atlantic)", "UConn", ""
    "5", "Union Home Mortgage Gasparilla Bowl (Alabama −13.5 vs. Cincinnati)", "Alabama ★", ""

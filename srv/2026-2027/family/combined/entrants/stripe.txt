@@ -1,14 +1,14 @@
 **Stripe**
 
-| Rank 1 of 21 · 0 pts · max 88.25
+| Rank 2 of 23 · 3 pts · max 88.25
 | `All rankings <../rankings.html>`__
 
 .. csv-table::
    :header: "#", "Game", "Pick", "Pts"
    :class: entrant
 
-   "1", "IS4S Salute to Veterans Bowl (Tulsa −7 vs. Kennesaw State)", "Tulsa", ""
-   "2", "Frisco Football Classic (North Texas −11.5 vs. Buffalo)", "North Texas ★", ""
+   "1", "IS4S Salute to Veterans Bowl (Tulsa −7 vs. Kennesaw State)", "Tulsa", "✓ 1"
+   "2", "Frisco Football Classic (North Texas −11.5 vs. Buffalo)", "North Texas ★", "✓ 2"
    "3", "TransPerfect San Juan Bowl (Fresno State −5.5 vs. South Alabama)", "Fresno State", ""
    "4", "CURE Auto Insurance Boca Raton Bowl (UConn −3 vs. Florida Atlantic)", "UConn", ""
    "5", "Union Home Mortgage Gasparilla Bowl (Alabama −13.5 vs. Cincinnati)", "Alabama ★", ""

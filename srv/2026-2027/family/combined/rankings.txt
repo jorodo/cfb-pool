@@ -1,31 +1,33 @@
-| *Last updated:  2026-12-15 16:46:04*
-| *Last bowl scored:  none yet*
+| *Last updated:  2026-12-16 15:01:29*
+| *Last bowl scored:  Frisco Football Classic (North Texas vs. Buffalo)*
 
 .. csv-table::
    :header: "#", "Entry", "Pts", "Max", "TB"
    :class: rankings
 
-   "1", "`#NonnaBear <entrants/nonnabear.html>`__", "0", "91.5", "49"
-   "1", "`AI Have a Feeling <entrants/ai-have-a-feeling.html>`__", "0", "92.75", "52"
-   "1", "`Anyone but georgia <entrants/anyone-but-georgia.html>`__", "0", "94.5", "51"
-   "1", "`Arch Support <entrants/arch-support.html>`__", "0", "87.75", "49"
-   "1", "`Baby Got Bowl Picks <entrants/baby-got-bowl-picks.html>`__", "0", "103.75", "59"
-   "1", "`Battle of the Bots <entrants/battle-of-the-bots.html>`__", "0", "93.25", "45"
-   "1", "`Claw <entrants/claw.html>`__", "0", "88.5", "38"
-   "1", "`D-bo <entrants/d-bo.html>`__", "0", "87", "41"
-   "1", "`ForAunt <entrants/foraunt.html>`__", "0", "88.25", "49"
-   "1", "`GlamKam <entrants/glamkam.html>`__", "0", "90.75", "52"
-   "1", "`I like them French fried potaters <entrants/i-like-them-french-fried-potaters.html>`__", "0", "89.75", "55"
-   "1", "`kylodog <entrants/kylodog.html>`__", "0", "109", "54"
-   "1", "`Mama Dawg <entrants/mama-dawg.html>`__", "0", "93.25", "41"
-   "1", "`Mohawk <entrants/mohawk.html>`__", "0", "88.5", "38"
-   "1", "`New Dad #1 <entrants/new-dad-1.html>`__", "0", "89.5", "56"
-   "1", "`ooragub <entrants/ooragub.html>`__", "0", "93.25", "54"
-   "1", "`Sascha Picks Dogs <entrants/sascha-picks-dogs.html>`__", "0", "115", "60"
-   "1", "`Shot in the Dark <entrants/shot-in-the-dark.html>`__", "0", "98", "64"
-   "1", "`Stripe <entrants/stripe.html>`__", "0", "88.25", "40"
-   "1", "`The Midnight Muncher <entrants/the-midnight-muncher.html>`__", "0", "92.5", "43"
-   "1", "`Vibe Picked <entrants/vibe-picked.html>`__", "0", "87.75", "48"
+   "1", "`The Midnight Muncher <entrants/the-midnight-muncher.html>`__", "4", "92.5", "43"
+   "2", "`#NonnaBear <entrants/nonnabear.html>`__", "3", "91.5", "49"
+   "2", "`Anyone but georgia <entrants/anyone-but-georgia.html>`__", "3", "94.5", "51"
+   "2", "`Claw <entrants/claw.html>`__", "3", "88.5", "38"
+   "2", "`Mohawk <entrants/mohawk.html>`__", "3", "88.5", "38"
+   "2", "`Stripe <entrants/stripe.html>`__", "3", "88.25", "40"
+   "2", "`Vibe Picked <entrants/vibe-picked.html>`__", "3", "87.75", "48"
+   "8", "`AI Have a Feeling <entrants/ai-have-a-feeling.html>`__", "2", "90.25", "52"
+   "8", "`Arch Support <entrants/arch-support.html>`__", "2", "87.75", "49"
+   "8", "`D-bo <entrants/d-bo.html>`__", "2", "87", "41"
+   "8", "`Dave’s closing ceremony <entrants/dave-s-closing-ceremony.html>`__", "2", "94.75", "65"
+   "8", "`ForAunt <entrants/foraunt.html>`__", "2", "88.25", "49"
+   "8", "`GlamKam <entrants/glamkam.html>`__", "2", "90.75", "52"
+   "8", "`I like them French fried potaters <entrants/i-like-them-french-fried-potaters.html>`__", "2", "89.75", "55"
+   "8", "`Mama longhorn <entrants/mama-longhorn.html>`__", "2", "93.25", "71"
+   "8", "`New Dad #1 <entrants/new-dad-1.html>`__", "2", "89.5", "56"
+   "8", "`ooragub <entrants/ooragub.html>`__", "2", "93.25", "54"
+   "18", "`Baby Got Bowl Picks <entrants/baby-got-bowl-picks.html>`__", "1", "101.25", "59"
+   "18", "`Battle of the Bots <entrants/battle-of-the-bots.html>`__", "1", "91.75", "45"
+   "18", "`Mama Dawg <entrants/mama-dawg.html>`__", "1", "90.75", "41"
+   "18", "`Shot in the Dark <entrants/shot-in-the-dark.html>`__", "1", "96.5", "64"
+   "22", "`kylodog <entrants/kylodog.html>`__", "0", "103", "54"
+   "22", "`Sascha Picks Dogs <entrants/sascha-picks-dogs.html>`__", "0", "110", "60"
 
 *Max* is the most points an entry can still finish with.
 

@@ -1,8 +1,8 @@
 **2026-27 Family Bowl Pool: Combined**
 
-| *Last updated:  2026-12-15 16:46:04*
-| *Last bowl scored:  none yet*
-| *Games scored:  0 of 47*
+| *Last updated:  2026-12-16 15:01:29*
+| *Last bowl scored:  Frisco Football Classic (North Texas vs. Buffalo)*
+| *Games scored:  2 of 47*
 
 - `Rankings <rankings.html>`_ (`csv <rankings.csv>`__) — tap a name to see that entry's picks
 - `Results <results.html>`_ (`csv <results.csv>`__)

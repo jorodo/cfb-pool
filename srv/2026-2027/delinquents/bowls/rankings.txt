@@ -1,29 +1,31 @@
-| *Last updated:  2026-12-15 16:46:02*
-| *Last bowl scored:  none yet*
-| *Prize:  $45 (25% of the $180 pot, 18 entries × $10)*
+| *Last updated:  2026-12-16 15:01:25*
+| *Last bowl scored:  Frisco Football Classic (North Texas vs. Buffalo)*
+| *Prize:  $50 (25% of the $200 pot, 20 entries × $10)*
 
 .. csv-table::
-   :header: "#", "Entry", "Pts", "Max", "TB"
+   :header: "#", "Entry", "Pts", "Max", "TB", "Prize"
    :class: rankings
 
-   "1", "`501c-3 and the Write Offs <entrants/501c-3-and-the-write-offs.html>`__", "0", "57.5", "35"
-   "1", "`Ags Eating Season <entrants/ags-eating-season.html>`__", "0", "54.5", "27"
-   "1", "`Arch Enemas <entrants/arch-enemas.html>`__", "0", "49.75", "38"
-   "1", "`Boilermaker Undertaker <entrants/boilermaker-undertaker.html>`__", "0", "51.25", "37"
-   "1", "`Bowl Movement <entrants/bowl-movement.html>`__", "0", "57.5", "42"
-   "1", "`Darth Spiers <entrants/darth-spiers.html>`__", "0", "52.25", "42"
-   "1", "`Double T <entrants/double-t.html>`__", "0", "56.5", "58"
-   "1", "`Inconceivable! <entrants/inconceivable.html>`__", "0", "50.25", "40"
-   "1", "`Joey Freshwater Fertility Clinic <entrants/joey-freshwater-fertility-clinic.html>`__", "0", "55.75", "30"
-   "1", "`Kiffin's Kweef of Konfidence <entrants/kiffin-s-kweef-of-konfidence.html>`__", "0", "50.75", "40"
-   "1", "`Lincoln Riley's Belly Tat <entrants/lincoln-riley-s-belly-tat.html>`__", "0", "56.25", "46"
-   "1", "`Micturate & Celebrate <entrants/micturate-celebrate.html>`__", "0", "60.75", "45"
-   "1", "`Mudd Butt <entrants/mudd-butt.html>`__", "0", "50.75", "45"
-   "1", "`My name is Inigo <entrants/my-name-is-inigo.html>`__", "0", "50.5", "42"
-   "1", "`Running through the Okra Patch <entrants/running-through-the-okra-patch.html>`__", "0", "58.5", "34"
-   "1", "`The Bowl-tzmann Distribution <entrants/the-bowl-tzmann-distribution.html>`__", "0", "59.25", "38"
-   "1", "`The Italian Stallion <entrants/the-italian-stallion.html>`__", "0", "60.75", "69"
-   "1", "`Unprotected Sacks <entrants/unprotected-sacks.html>`__", "0", "55", "42"
+   "1", "`Darth Spiers <entrants/darth-spiers.html>`__", "4", "52.25", "42", "$50"
+   "2", "`Inconceivable! <entrants/inconceivable.html>`__", "3", "50.25", "40", ""
+   "2", "`My name is Inigo <entrants/my-name-is-inigo.html>`__", "3", "50.5", "42", ""
+   "2", "`The Bowl-tzmann Distribution <entrants/the-bowl-tzmann-distribution.html>`__", "3", "59.25", "38", ""
+   "5", "`501c-3 and the Write Offs <entrants/501c-3-and-the-write-offs.html>`__", "2", "57.5", "35", ""
+   "5", "`Ags Eating Season <entrants/ags-eating-season.html>`__", "2", "54.5", "27", ""
+   "5", "`Arch Enemas <entrants/arch-enemas.html>`__", "2", "49.75", "38", ""
+   "5", "`Bowl Movement <entrants/bowl-movement.html>`__", "2", "57.5", "42", ""
+   "5", "`Double T <entrants/double-t.html>`__", "2", "56.5", "58", ""
+   "5", "`Joey Freshwater Fertility Clinic <entrants/joey-freshwater-fertility-clinic.html>`__", "2", "55.75", "30", ""
+   "5", "`Kiffin's Kweef of Konfidence <entrants/kiffin-s-kweef-of-konfidence.html>`__", "2", "50.75", "40", ""
+   "5", "`Micturate & Celebrate <entrants/micturate-celebrate.html>`__", "2", "57.25", "45", ""
+   "5", "`Mudd Butt <entrants/mudd-butt.html>`__", "2", "50.75", "45", ""
+   "5", "`Running through the Okra Patch <entrants/running-through-the-okra-patch.html>`__", "2", "58.5", "34", ""
+   "5", "`The Italian Stallion <entrants/the-italian-stallion.html>`__", "2", "60.75", "69", ""
+   "5", "`The Ultimate Warrior <entrants/the-ultimate-warrior.html>`__", "2", "59", "45", ""
+   "5", "`Unprotected Sacks <entrants/unprotected-sacks.html>`__", "2", "55", "42", ""
+   "18", "`Boilermaker Undertaker <entrants/boilermaker-undertaker.html>`__", "1", "49.75", "37", ""
+   "18", "`Lincoln Riley's Belly Tat <entrants/lincoln-riley-s-belly-tat.html>`__", "1", "53.75", "46", ""
+   "20", "`Fourth & Long Shots <entrants/fourth-long-shots.html>`__", "0", "66.5", "32", ""
 
 *Max* is the most points an entry can still finish with.
 

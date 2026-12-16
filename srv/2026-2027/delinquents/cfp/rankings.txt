@@ -1,6 +1,6 @@
-| *Last updated:  2026-12-15 16:46:02*
+| *Last updated:  2026-12-16 15:01:26*
 | *Last bowl scored:  none yet*
-| *Prize:  $45 (25% of the $180 pot, 18 entries × $10)*
+| *Prize:  $50 (25% of the $200 pot, 20 entries × $10)*
 
 .. csv-table::
    :header: "#", "Entry", "Pts", "Max", "TB"
@@ -13,6 +13,7 @@
    "1", "`Bowl Movement <entrants/bowl-movement.html>`__", "0", "38", "48"
    "1", "`Darth Spiers <entrants/darth-spiers.html>`__", "0", "39", "42"
    "1", "`Double T <entrants/double-t.html>`__", "0", "38", "55"
+   "1", "`Fourth & Long Shots <entrants/fourth-long-shots.html>`__", "0", "38", "42"
    "1", "`Inconceivable! <entrants/inconceivable.html>`__", "0", "38", "40"
    "1", "`Joey Freshwater Fertility Clinic <entrants/joey-freshwater-fertility-clinic.html>`__", "0", "38", "60"
    "1", "`Kiffin's Kweef of Konfidence <entrants/kiffin-s-kweef-of-konfidence.html>`__", "0", "38", "55"
@@ -23,6 +24,7 @@
    "1", "`Running through the Okra Patch <entrants/running-through-the-okra-patch.html>`__", "0", "39", "45"
    "1", "`The Bowl-tzmann Distribution <entrants/the-bowl-tzmann-distribution.html>`__", "0", "39", "47"
    "1", "`The Italian Stallion <entrants/the-italian-stallion.html>`__", "0", "38", "69"
+   "1", "`The Ultimate Warrior <entrants/the-ultimate-warrior.html>`__", "0", "38", "45"
    "1", "`Unprotected Sacks <entrants/unprotected-sacks.html>`__", "0", "39", "65"
 
 *Max* is the most points an entry can still finish with.

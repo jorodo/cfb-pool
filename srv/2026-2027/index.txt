@@ -1,20 +1,20 @@
 **2026-27 Bowl Pool**
 
-| *Last updated:  2026-12-15 16:46:05*
+| *Last updated:  2026-12-16 15:01:30*
 
 - `2026-27 Delinquents Bowl Pool <delinquents/index.html>`__
 
-  - `Bowls <delinquents/bowls/index.html>`__
+  - `Bowls <delinquents/bowls/index.html>`__ — leader: Darth Spiers (4)
 
   - `CFP <delinquents/cfp/index.html>`__
 
-  - `Combined <delinquents/combined/index.html>`__
+  - `Combined <delinquents/combined/index.html>`__ — leader: Darth Spiers (4)
 
 - `2026-27 Family Bowl Pool <family/index.html>`__
 
-  - `Bowls <family/bowls/index.html>`__
+  - `Bowls <family/bowls/index.html>`__ — leader: The Midnight Muncher (4)
 
   - `CFP <family/cfp/index.html>`__
 
-  - `Combined <family/combined/index.html>`__
+  - `Combined <family/combined/index.html>`__ — leader: The Midnight Muncher (4)
 
