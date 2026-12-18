@@ -1,6 +1,6 @@
 **Darth Spiers**
 
-| Rank 1 of 20 · 0 pts · max 39
+| Rank 1 of 20 · 0 pts · max 40
 | `All rankings <../rankings.html>`__
 
 .. csv-table::
@@ -10,7 +10,7 @@
    "6", "CFP First Round (at BYU) (BYU −1.5 vs. Indiana)", "Indiana", ""
    "7", "CFP First Round (at Tennessee) (Tennessee −4 vs. Iowa)", "Iowa", ""
    "8", "CFP First Round (at Texas) (Texas −20.5 vs. Boise State)", "Texas", ""
-   "9", "CFP First Round (at Miami) (Miami −7 vs. Texas Tech)", "Miami", ""
+   "9", "CFP First Round (at Miami) (Miami −7 vs. Texas Tech)", "Texas Tech", ""
    "33", "CFP Quarterfinal (Fiesta) (Utah vs. Miami/Texas Tech)", "Utah", ""
    "38", "CFP Quarterfinal (Cotton) (Notre Dame vs. Tennessee/Iowa)", "Notre Dame", ""
    "39", "CFP Quarterfinal (Peach) (Georgia vs. BYU/Indiana)", "Georgia", ""

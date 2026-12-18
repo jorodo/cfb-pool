@@ -1,6 +1,6 @@
 **Darth Spiers**
 
-| Rank 1 of 20 · 4 pts · max 91.25
+| Rank 3 of 20 · 4 pts · max 89.5
 | `All rankings <../rankings.html>`__
 
 .. csv-table::
@@ -9,13 +9,13 @@
 
    "1", "IS4S Salute to Veterans Bowl (Tulsa −7 vs. Kennesaw State)", "Tulsa ★", "✓ 2"
    "2", "Frisco Football Classic (North Texas −11.5 vs. Buffalo)", "North Texas ★", "✓ 2"
-   "3", "TransPerfect San Juan Bowl (Fresno State −5.5 vs. South Alabama)", "South Alabama", ""
-   "4", "CURE Auto Insurance Boca Raton Bowl (UConn −3 vs. Florida Atlantic)", "Florida Atlantic", ""
+   "3", "TransPerfect San Juan Bowl (Fresno State −5.5 vs. South Alabama)", "South Alabama", "✗"
+   "4", "CURE Auto Insurance Boca Raton Bowl (UConn −3 vs. Florida Atlantic)", "Florida Atlantic", "✗"
    "5", "Union Home Mortgage Gasparilla Bowl (Alabama −13.5 vs. Cincinnati)", "Alabama", ""
    "6", "CFP First Round (at BYU) (BYU −1.5 vs. Indiana)", "Indiana", ""
    "7", "CFP First Round (at Tennessee) (Tennessee −4 vs. Iowa)", "Iowa", ""
    "8", "CFP First Round (at Texas) (Texas −20.5 vs. Boise State)", "Texas", ""
-   "9", "CFP First Round (at Miami) (Miami −7 vs. Texas Tech)", "Miami", ""
+   "9", "CFP First Round (at Miami) (Miami −7 vs. Texas Tech)", "Texas Tech", ""
    "10", "Myrtle Beach Bowl (App State −3 vs. Middle Tennessee)", "Middle Tennessee", ""
    "11", "Famous Idaho Potato Bowl (Texas State −12.5 vs. Western Michigan)", "Texas State", ""
    "12", "Sanders Grossman Law Puerto Rico Bowl (Delaware −3 vs. Miami (OH))", "Miami (OH)", ""

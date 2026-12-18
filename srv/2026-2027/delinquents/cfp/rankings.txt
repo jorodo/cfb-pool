@@ -1,4 +1,4 @@
-| *Last updated:  2026-12-16 15:01:26*
+| *Last updated:  2026-12-18 14:12:33*
 | *Last bowl scored:  none yet*
 | *Prize:  $50 (25% of the $200 pot, 20 entries × $10)*
 
@@ -11,7 +11,7 @@
    "1", "`Arch Enemas <entrants/arch-enemas.html>`__", "0", "38", "49"
    "1", "`Boilermaker Undertaker <entrants/boilermaker-undertaker.html>`__", "0", "39", "48"
    "1", "`Bowl Movement <entrants/bowl-movement.html>`__", "0", "38", "48"
-   "1", "`Darth Spiers <entrants/darth-spiers.html>`__", "0", "39", "42"
+   "1", "`Darth Spiers <entrants/darth-spiers.html>`__", "0", "40", "42"
    "1", "`Double T <entrants/double-t.html>`__", "0", "38", "55"
    "1", "`Fourth & Long Shots <entrants/fourth-long-shots.html>`__", "0", "38", "42"
    "1", "`Inconceivable! <entrants/inconceivable.html>`__", "0", "38", "40"

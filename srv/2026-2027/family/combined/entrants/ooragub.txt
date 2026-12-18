@@ -1,6 +1,6 @@
 **ooragub**
 
-| Rank 8 of 23 · 2 pts · max 93.25
+| Rank 17 of 24 · 2 pts · max 89.5
 | `All rankings <../rankings.html>`__
 
 .. csv-table::
@@ -9,8 +9,8 @@
 
    "1", "IS4S Salute to Veterans Bowl (Tulsa −7 vs. Kennesaw State)", "Tulsa", "✓ 1"
    "2", "Frisco Football Classic (North Texas −11.5 vs. Buffalo)", "North Texas", "✓ 1"
-   "3", "TransPerfect San Juan Bowl (Fresno State −5.5 vs. South Alabama)", "South Alabama", ""
-   "4", "CURE Auto Insurance Boca Raton Bowl (UConn −3 vs. Florida Atlantic)", "Florida Atlantic ★", ""
+   "3", "TransPerfect San Juan Bowl (Fresno State −5.5 vs. South Alabama)", "South Alabama", "✗"
+   "4", "CURE Auto Insurance Boca Raton Bowl (UConn −3 vs. Florida Atlantic)", "Florida Atlantic ★", "✗"
    "5", "Union Home Mortgage Gasparilla Bowl (Alabama −13.5 vs. Cincinnati)", "Alabama", ""
    "6", "CFP First Round (at BYU) (BYU −1.5 vs. Indiana)", "Indiana", ""
    "7", "CFP First Round (at Tennessee) (Tennessee −4 vs. Iowa)", "Iowa", ""

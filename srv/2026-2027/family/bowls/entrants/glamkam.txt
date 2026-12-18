@@ -1,6 +1,6 @@
 **GlamKam**
 
-| Rank 8 of 23 · 2 pts · max 51.75
+| Rank 12 of 24 · 3 pts · max 50.25
 | `All rankings <../rankings.html>`__
 
 .. csv-table::
@@ -9,8 +9,8 @@
 
    "1", "IS4S Salute to Veterans Bowl (Tulsa −7 vs. Kennesaw State)", "Tulsa", "✓ 1"
    "2", "Frisco Football Classic (North Texas −11.5 vs. Buffalo)", "North Texas", "✓ 1"
-   "3", "TransPerfect San Juan Bowl (Fresno State −5.5 vs. South Alabama)", "South Alabama", ""
-   "4", "CURE Auto Insurance Boca Raton Bowl (UConn −3 vs. Florida Atlantic)", "UConn", ""
+   "3", "TransPerfect San Juan Bowl (Fresno State −5.5 vs. South Alabama)", "South Alabama", "✗"
+   "4", "CURE Auto Insurance Boca Raton Bowl (UConn −3 vs. Florida Atlantic)", "UConn", "✓ 1"
    "5", "Union Home Mortgage Gasparilla Bowl (Alabama −13.5 vs. Cincinnati)", "Alabama", ""
    "10", "Myrtle Beach Bowl (App State −3 vs. Middle Tennessee)", "Middle Tennessee", ""
    "11", "Famous Idaho Potato Bowl (Texas State −12.5 vs. Western Michigan)", "Texas State", ""

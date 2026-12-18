@@ -1,12 +1,12 @@
 **2026-27 Family Bowl Pool**
 
-| *Last updated:  2026-12-16 15:01:30*
-| *23 entries*
+| *Last updated:  2026-12-18 14:12:37*
+| *24 entries*
 
 .. csv-table::
    :header: "Prize", "Counts", "Games scored", "Leader"
    :class: rankings
 
-   "`Bowls <bowls/index.html>`__", "Non-playoff bowls, sure things, bowl bonus questions", "2 of 36", "The Midnight Muncher (4)"
+   "`Bowls <bowls/index.html>`__", "Non-playoff bowls, sure things, bowl bonus questions", "4 of 36", "Claw, D-bo, Mohawk, Stripe, The Midnight Muncher, Vibe Picked (5)"
    "`CFP <cfp/index.html>`__", "Playoff games, CFP bonus questions", "0 of 11", ""
-   "`Combined <combined/index.html>`__", "Everything", "2 of 47", "The Midnight Muncher (4)"
+   "`Combined <combined/index.html>`__", "Everything", "4 of 47", "Claw, D-bo, Mohawk, Stripe, The Midnight Muncher, Vibe Picked (5)"

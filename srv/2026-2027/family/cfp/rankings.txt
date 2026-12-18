@@ -1,4 +1,4 @@
-| *Last updated:  2026-12-16 15:01:28*
+| *Last updated:  2026-12-18 14:12:35*
 | *Last bowl scored:  none yet*
 
 .. csv-table::
@@ -27,6 +27,7 @@
    "1", "`Shot in the Dark <entrants/shot-in-the-dark.html>`__", "0", "43", "64"
    "1", "`Stripe <entrants/stripe.html>`__", "0", "38", "40"
    "1", "`The Midnight Muncher <entrants/the-midnight-muncher.html>`__", "0", "39", "43"
+   "1", "`Thingo-ba-dingo <entrants/thingo-ba-dingo.html>`__", "0", "39", "51"
    "1", "`Vibe Picked <entrants/vibe-picked.html>`__", "0", "38", "48"
 
 *Max* is the most points an entry can still finish with.

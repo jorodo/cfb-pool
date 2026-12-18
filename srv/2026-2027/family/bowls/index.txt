@@ -1,8 +1,8 @@
 **2026-27 Family Bowl Pool: Bowls**
 
-| *Last updated:  2026-12-16 15:01:28*
-| *Last bowl scored:  Frisco Football Classic (North Texas vs. Buffalo)*
-| *Games scored:  2 of 36*
+| *Last updated:  2026-12-18 14:12:35*
+| *Last bowl scored:  CURE Auto Insurance Boca Raton Bowl (UConn vs. Florida Atlantic)*
+| *Games scored:  4 of 36*
 
 - `Rankings <rankings.html>`_ (`csv <rankings.csv>`__) — tap a name to see that entry's picks
 - `Results <results.html>`_ (`csv <results.csv>`__)

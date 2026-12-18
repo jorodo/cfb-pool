@@ -1,6 +1,6 @@
 **Anyone but georgia**
 
-| Rank 2 of 23 · 3 pts · max 56.5
+| Rank 7 of 24 · 4 pts · max 54.25
 | `All rankings <../rankings.html>`__
 
 .. csv-table::
@@ -9,8 +9,8 @@
 
    "1", "IS4S Salute to Veterans Bowl (Tulsa −7 vs. Kennesaw State)", "Tulsa", "✓ 1"
    "2", "Frisco Football Classic (North Texas −11.5 vs. Buffalo)", "North Texas ★", "✓ 2"
-   "3", "TransPerfect San Juan Bowl (Fresno State −5.5 vs. South Alabama)", "Fresno State", ""
-   "4", "CURE Auto Insurance Boca Raton Bowl (UConn −3 vs. Florida Atlantic)", "Florida Atlantic ★", ""
+   "3", "TransPerfect San Juan Bowl (Fresno State −5.5 vs. South Alabama)", "Fresno State", "✓ 1"
+   "4", "CURE Auto Insurance Boca Raton Bowl (UConn −3 vs. Florida Atlantic)", "Florida Atlantic ★", "✗"
    "5", "Union Home Mortgage Gasparilla Bowl (Alabama −13.5 vs. Cincinnati)", "Alabama", ""
    "10", "Myrtle Beach Bowl (App State −3 vs. Middle Tennessee)", "App State", ""
    "11", "Famous Idaho Potato Bowl (Texas State −12.5 vs. Western Michigan)", "Western Michigan", ""
